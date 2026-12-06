@@ -3,9 +3,61 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Armonia Land Life — Terenuri, case și proprietăți selectate. Descoperă spațiul potrivit stilului tău de viață." />
   <title>Armonia Land Life | armonia.llc</title>
 </head>
 <body>
-  <h1>Armonia Land Life</h1>
+  <header>
+    <a href="#top">Armonia Land Life</a>
+    <nav aria-label="Navigare principală">
+      <ul>
+        <li><a href="#proprietati">Proprietăți</a></li>
+        <li><a href="#despre">Despre</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section id="hero">
+      <h1>Armonia Land Life</h1>
+      <p>Terenuri, case și proprietăți atent alese, conectate cu natura și liniștea de care ai nevoie.</p>
+      <a href="#proprietati">Vezi proprietățile</a>
+    </section>
+
+    <section id="proprietati" aria-labelledby="titlu-proprietati">
+      <h2 id="titlu-proprietati">Proprietăți disponibile</h2>
+
+      <div id="filtre" role="region" aria-label="Filtrare proprietăți">
+        <!-- Filtrele (ex: tip proprietate, zonă, buget) vor fi generate sau conectate aici -->
+        <button type="button" data-filter="toate">Toate</button>
+        <button type="button" data-filter="teren">Terenuri</button>
+        <button type="button" data-filter="casa">Case</button>
+      </div>
+
+      <div id="lista-proprietati">
+        <!-- Cardurile proprietăților vor fi încărcate aici -->
+      </div>
+    </section>
+
+    <section id="despre" aria-labelledby="titlu-despre">
+      <h2 id="titlu-despre">Despre Armonia Land Life</h2>
+      <p>Selectăm proprietăți cu potențial real, acte clare și acces facil, pentru proiecte rezidențiale sau investiții pe termen lung.</p>
+    </section>
+
+    <section id="contact" aria-labelledby="titlu-contact">
+      <h2 id="titlu-contact">Contact</h2>
+      <p>Email: <a href="mailto:acasa@armonia.llc">acasa@armonia.llc</a></p>
+      <p>
+        <a href="https://wa.me/40765521983" target="_blank" rel="noopener noreferrer">
+          Scrie-ne pe WhatsApp
+        </a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="an-curent">2026</span> Armonia Land Life (armonia.llc). Toate drepturile rezervate.</p>
+  </footer>
 </body>
 </html>
