@@ -842,7 +842,7 @@
           </p>
 
           <p>
-            <strong>Terenurile nu sunt bune pentru parcuri de aventură, pentru tabere de recreere pe munte, pentru activități tematice!</strong>
+            <strong>Terenurile sunt bune pentru parcuri de aventură, pentru tabere de recreere pe munte, pentru activități tematice!</strong>
           </p>
 
           <p>
@@ -1095,6 +1095,11 @@
 
     const audioPlayer = new Audio();
     audioPlayer.loop = true;
+    audioPlayer.preload = "auto";
+
+    audioPlayer.addEventListener("error", () => {
+      btnAudio.textContent = "Audio indisponibil";
+    });
 
     let toateProprietatile = [];
     let filtruActiv = "toate";
@@ -1119,6 +1124,7 @@
       audioPlayer.pause();
       audioPlayer.currentTime = 0;
       audioPlayer.removeAttribute("src");
+      audioPlayer.load();
     }
 
     function deschideGalerie(prop) {
@@ -1134,6 +1140,7 @@
       opresteAudio();
       if (prop.melodie) {
         audioPlayer.src = prop.melodie;
+        audioPlayer.load();
         btnAudio.style.display = "inline-flex";
         btnAudio.textContent = "Oprește muzica";
         audioPlayer.play().catch(() => {
@@ -1174,7 +1181,7 @@
         audioPlayer.play().then(() => {
           btnAudio.textContent = "Oprește muzica";
         }).catch(() => {
-          btnAudio.textContent = "Oprește muzica";
+          btnAudio.textContent = "Audio indisponibil";
         });
       }
     });
