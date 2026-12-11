@@ -44,18 +44,19 @@
 
   <style>
     :root {
-      --bg: #1e2b24;
-      --surface: #27382f;
-      --surface-soft: #32473c;
-      --text: #f3efe6;
-      --muted: #c6d1c8;
-      --accent: #c88a4b;
-      --accent-dark: #b37435;
-      --whatsapp: #499e70;
-      --whatsapp-dark: #38825a;
-      --border: #3d5447;
+      --bg: #f6efe2;
+      --surface: #fffdf8;
+      --surface-soft: #eef5e9;
+      --text: #3a3127;
+      --muted: #675b4e;
+      --accent: #d47a38;
+      --accent-dark: #b86325;
+      --leaf: #2f7d57;
+      --whatsapp: #2e8b57;
+      --whatsapp-dark: #236e43;
+      --border: #e3d7c3;
       --radius: 14px;
-      --shadow: 0 10px 28px rgba(15, 24, 19, 0.28);
+      --shadow: 0 10px 26px rgba(122, 92, 54, 0.1);
     }
 
     * {
@@ -69,9 +70,10 @@
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: var(--bg);
+      background: linear-gradient(180deg, #faf3e4 0%, #f3ead8 55%, #edf4e7 100%);
       color: var(--text);
       line-height: 1.6;
+      min-height: 100vh;
     }
 
     img {
@@ -80,7 +82,7 @@
     }
 
     a {
-      color: var(--muted);
+      color: var(--leaf);
     }
 
     .skip-link {
@@ -94,7 +96,7 @@
       left: 10px;
       z-index: 1000;
       background: var(--accent);
-      color: #fff8ee;
+      color: #fffdf8;
       padding: 8px 14px;
       border-radius: 8px;
     }
@@ -108,7 +110,7 @@
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(30, 43, 36, 0.94);
+      background: rgba(255, 250, 240, 0.94);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
     }
@@ -131,12 +133,13 @@
       font-weight: 700;
       font-size: 1.1rem;
       letter-spacing: -0.01em;
-      color: #f7f3ea;
+      color: #2f5e47;
     }
 
     .brand-domain {
       font-size: 0.78rem;
       color: var(--accent);
+      font-weight: 600;
     }
 
     .nav-list {
@@ -152,7 +155,7 @@
     .nav-list a {
       text-decoration: none;
       color: var(--muted);
-      font-weight: 500;
+      font-weight: 600;
     }
 
     .nav-list a:hover {
@@ -175,7 +178,7 @@
       letter-spacing: 0.08em;
       font-size: 0.78rem;
       font-weight: 700;
-      color: var(--accent);
+      color: var(--leaf);
       margin: 0 0 10px;
     }
 
@@ -184,7 +187,7 @@
       line-height: 1.15;
       letter-spacing: -0.02em;
       margin: 0 0 16px;
-      color: #f8f4ec;
+      color: #2f5241;
     }
 
     .hero-subtitle {
@@ -195,7 +198,7 @@
     }
 
     .hero-subtitle strong {
-      color: #f8f4ec;
+      color: var(--text);
     }
 
     .hero-actions {
@@ -221,7 +224,7 @@
 
     .btn-primary {
       background: var(--accent);
-      color: #fffaf2;
+      color: #fffdf8;
     }
 
     .btn-primary:hover {
@@ -230,7 +233,7 @@
 
     .btn-secondary {
       background: var(--surface);
-      color: #f3efe6;
+      color: var(--text);
       border-color: var(--border);
     }
 
@@ -270,7 +273,7 @@
     }
 
     .highlights-list strong {
-      color: #f8f4ec;
+      color: #2f5e47;
     }
 
     .highlights-list span {
@@ -292,7 +295,7 @@
       line-height: 1.2;
       letter-spacing: -0.015em;
       margin: 0 0 10px;
-      color: #f8f4ec;
+      color: #2f5241;
     }
 
     .section-description {
@@ -320,7 +323,7 @@
 
     .filter-btn.is-active {
       background: var(--accent);
-      color: #fffaf2;
+      color: #fffdf8;
       border-color: var(--accent);
     }
 
@@ -366,7 +369,7 @@
 
     .property-badge {
       background: var(--surface-soft);
-      color: var(--accent);
+      color: var(--leaf);
       padding: 3px 10px;
       border-radius: 999px;
       font-weight: 700;
@@ -379,7 +382,7 @@
       margin: 0;
       font-size: 1.15rem;
       line-height: 1.3;
-      color: #f8f4ec;
+      color: var(--text);
     }
 
     .property-price {
@@ -419,13 +422,14 @@
       border: 1px solid var(--border);
       border-radius: var(--radius);
       padding: 22px;
+      box-shadow: var(--shadow);
     }
 
     .benefit-card h3,
     .contact-item h3 {
       margin: 0 0 8px;
       font-size: 1.05rem;
-      color: #f8f4ec;
+      color: #2f5e47;
     }
 
     .benefit-card p,
@@ -442,7 +446,7 @@
     }
 
     .about-content strong {
-      color: #f8f4ec;
+      color: var(--text);
     }
 
     .contact-channels {
@@ -467,7 +471,7 @@
     }
 
     .footer-brand strong {
-      color: #f8f4ec;
+      color: #2f5e47;
     }
 
     @media (max-width: 820px) {
@@ -484,7 +488,7 @@
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="Armonia Land Life — Acasă">
         <span class="brand-name">Armonia Land Life</span>
-        <span class="brand-domain">armonia.llc · v2</span>
+        <span class="brand-domain">armonia.llc · v3</span>
       </a>
 
       <nav class="site-nav" aria-label="Navigare principală">
@@ -623,120 +627,4 @@
               <a
                 class="btn btn-whatsapp"
                 id="whatsapp-contact-link"
-                href="https://wa.me/40765521983?text=Bun%C4%83%2C%20doresc%20mai%20multe%20detalii%20despre%20ofertele%20Armonia%20Land%20Life."
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Scrie pe WhatsApp
-              </a>
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p class="footer-brand">
-        <strong>Armonia Land Life</strong> — armonia.llc · <a href="mailto:acasa@armonia.llc">acasa@armonia.llc</a>
-      </p>
-      <p class="footer-copy">
-        &copy; <span id="an-curent">2026</span> Armonia Land Life. Toate drepturile rezervate.
-      </p>
-    </div>
-  </footer>
-
-  <script>
-    const WHATSAPP_NUMBER = "40765521983";
-
-    const listEl = document.getElementById("lista-proprietati");
-    const filterButtons = document.querySelectorAll(".filter-btn");
-    const generalWaLink = document.getElementById("whatsapp-contact-link");
-
-    let toateProprietatile = [];
-    let filtruActiv = "toate";
-
-    if (generalWaLink) {
-      const msg = encodeURIComponent("Bună, doresc mai multe detalii despre ofertele Armonia Land Life.");
-      generalWaLink.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`;
-    }
-
-    function etichetaTip(tip) {
-      if (tip === "teren") return "Teren";
-      if (tip === "casa") return "Casă";
-      return tip || "Proprietate";
-    }
-
-    function randareProprietati() {
-      const filtrate =
-        filtruActiv === "toate"
-          ? toateProprietatile
-          : toateProprietatile.filter((item) => item.tip === filtruActiv);
-
-      if (!filtrate.length) {
-        listEl.innerHTML = "<p>Nu există proprietăți în această categorie momentan.</p>";
-        return;
-      }
-
-      listEl.innerHTML = filtrate
-        .map((prop) => {
-          const textWa = encodeURIComponent(
-            `Bună, mă interesează proprietatea "${prop.titlu}" (${prop.zona} — ${prop.pret}). Îmi puteți oferi mai multe detalii?`
-          );
-          const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${textWa}`;
-
-          return `
-            <article class="property-card">
-              <img class="property-image" src="${prop.imagine}" alt="${prop.titlu}" loading="lazy" />
-              <div class="property-body">
-                <div class="property-meta">
-                  <span class="property-badge">${etichetaTip(prop.tip)}</span>
-                  <span>${prop.zona || ""}</span>
-                </div>
-                <h3 class="property-title">${prop.titlu}</h3>
-                <div class="property-price">${prop.pret || ""}</div>
-                <p class="property-desc">${prop.descriere || ""}</p>
-                <div class="property-footer">
-                  <small>${prop.suprafata || ""}</small>
-                  <a class="btn btn-whatsapp" href="${waUrl}" target="_blank" rel="noopener noreferrer">
-                    WhatsApp
-                  </a>
-                </div>
-              </div>
-            </article>
-          `;
-        })
-        .join("");
-    }
-
-    filterButtons.forEach((btn) => {
-      btn.addEventListener("click", () => {
-        filtruActiv = btn.dataset.filter;
-
-        filterButtons.forEach((b) => {
-          const isSelected = b === btn;
-          b.classList.toggle("is-active", isSelected);
-          b.setAttribute("aria-pressed", String(isSelected));
-        });
-
-        randareProprietati();
-      });
-    });
-
-    fetch("./proprietati.json")
-      .then((res) => {
-        if (!res.ok) throw new Error("Nu s-a putut încărca proprietati.json");
-        return res.json();
-      })
-      .then((data) => {
-        toateProprietatile = Array.isArray(data) ? data : [];
-        randareProprietati();
-      })
-      .catch(() => {
-        listEl.innerHTML =
-          "<p>Proprietățile nu au putut fi încărcate acum. Verifică dacă fișierul <code>proprietati.json</code> există în repository.</p>";
-      });
-  </script>
-</body>
-</html>
+                href="
