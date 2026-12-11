@@ -1072,7 +1072,7 @@
           <button type="button" class="btn" id="galerie-next">Următor →</button>
         </div>
         <span class="gallery-counter" id="galerie-contor">1 / 1</span>
-        <button type="button" class="btn" id="galerie-audio-btn" style="display:none;">Pauză muzică</button>
+        <button type="button" class="btn" id="galerie-audio-btn" style="display:none;">Oprește muzica</button>
       </div>
     </div>
   </div>
@@ -1135,9 +1135,9 @@
       if (prop.melodie) {
         audioPlayer.src = prop.melodie;
         btnAudio.style.display = "inline-flex";
-        btnAudio.textContent = "Pauză muzică";
+        btnAudio.textContent = "Oprește muzica";
         audioPlayer.play().catch(() => {
-          btnAudio.textContent = "Pornește muzica";
+          btnAudio.textContent = "Oprește muzica";
         });
       } else {
         btnAudio.style.display = "none";
@@ -1167,13 +1167,15 @@
     });
 
     btnAudio.addEventListener("click", () => {
-      if (audioPlayer.paused) {
-        audioPlayer.play().then(() => {
-          btnAudio.textContent = "Pauză muzică";
-        }).catch(() => {});
-      } else {
+      if (!audioPlayer.paused) {
         audioPlayer.pause();
-        btnAudio.textContent = "Pornește muzica";
+        btnAudio.textContent = "Repornește muzica";
+      } else {
+        audioPlayer.play().then(() => {
+          btnAudio.textContent = "Oprește muzica";
+        }).catch(() => {
+          btnAudio.textContent = "Oprește muzica";
+        });
       }
     });
 
