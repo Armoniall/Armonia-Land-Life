@@ -1,0 +1,22 @@
+[
+  {
+    "id": "prop-01",
+    "titlu": "Teren intravilan cu deschidere la pădure",
+    "tip": "teren",
+    "zona": "Făget / Timiș",
+    "pret": "38.500 €",
+    "suprafata": "1.200 mp",
+    "descriere": "Parcelă plană, acces facil pe drum pietruit, ideală pentru casă de vacanță sau locuință permanentă în natură.",
+    "imagine": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "prop-02",
+    "titlu": "Casă individuală luminoasă cu curte generoasă",
+    "tip": "casa",
+    "zona": "Ghiroda / Timiș",
+    "pret": "169.000 €",
+    "suprafata": "145 mp utili / 520 mp teren",
+    "descriere": "Construcție modernă cu 4 camere, terasă acoperită, gazon amenajat și zonă liniștită la câteva minute de oraș.",
+    "imagine": "https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=900&q=80"
+  }
+]
