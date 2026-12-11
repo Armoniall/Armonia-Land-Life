@@ -60,7 +60,6 @@
 
     * {
       box-sizing: border-box;
-      color: var(--text);
     }
 
     html {
@@ -70,7 +69,7 @@
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: var(--bg);
+      background-color: var(--bg);
       color: var(--text);
       line-height: 1.6;
     }
@@ -105,7 +104,6 @@
       margin: 0 auto;
     }
 
-    /* Header */
     .site-header {
       position: sticky;
       top: 0;
@@ -161,7 +159,6 @@
       color: var(--accent);
     }
 
-    /* Hero */
     .hero {
       padding: 64px 0 48px;
     }
@@ -219,7 +216,7 @@
       border: 1px solid transparent;
       cursor: pointer;
       font-size: 0.95rem;
-      transition: background-color 0.2s ease, transform 0.15s ease;
+      transition: background-color 0.2s ease;
     }
 
     .btn-primary {
@@ -281,7 +278,6 @@
       font-size: 0.92rem;
     }
 
-    /* Sections */
     .section {
       padding: 64px 0;
     }
@@ -304,7 +300,6 @@
       margin: 0;
     }
 
-    /* Filters */
     .filters-bar {
       display: flex;
       flex-wrap: wrap;
@@ -329,7 +324,6 @@
       border-color: var(--accent);
     }
 
-    /* Properties grid & cards */
     .properties-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
@@ -372,3 +366,377 @@
 
     .property-badge {
       background: var(--surface-soft);
+      color: var(--accent);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-weight: 700;
+      text-transform: uppercase;
+      font-size: 0.72rem;
+      letter-spacing: 0.05em;
+    }
+
+    .property-title {
+      margin: 0;
+      font-size: 1.15rem;
+      line-height: 1.3;
+      color: #f8f4ec;
+    }
+
+    .property-price {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .property-desc {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.94rem;
+      flex: 1;
+    }
+
+    .property-footer {
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .property-footer small {
+      color: var(--muted);
+    }
+
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .benefit-card,
+    .contact-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+
+    .benefit-card h3,
+    .contact-item h3 {
+      margin: 0 0 8px;
+      font-size: 1.05rem;
+      color: #f8f4ec;
+    }
+
+    .benefit-card p,
+    .contact-item p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .about-content {
+      max-width: 68ch;
+      display: grid;
+      gap: 12px;
+      color: var(--muted);
+    }
+
+    .about-content strong {
+      color: #f8f4ec;
+    }
+
+    .contact-channels {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0;
+      background: var(--surface);
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .footer-brand strong {
+      color: #f8f4ec;
+    }
+
+    @media (max-width: 820px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#continut-principal">Sari la conținutul principal</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Armonia Land Life — Acasă">
+        <span class="brand-name">Armonia Land Life</span>
+        <span class="brand-domain">armonia.llc · v2</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navigare principală">
+        <ul class="nav-list">
+          <li><a href="#proprietati">Proprietăți</a></li>
+          <li><a href="#avantaje">De ce noi</a></li>
+          <li><a href="#despre">Despre</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="continut-principal" class="site-main">
+    <section class="hero" aria-labelledby="hero-titlu">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <p class="eyebrow">Proprietăți &amp; Terenuri</p>
+          <h1 id="hero-titlu">Spații gândite pentru echilibru, natură și viață liniștită</h1>
+          <p class="hero-subtitle">
+            La <strong>Armonia Land Life</strong> reunim terenuri și case verificate, potrivite atât pentru locuire permanentă, cât și pentru investiții pe termen lung.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#proprietati">Explorează proprietățile</a>
+            <a class="btn btn-secondary" href="#contact">Discută cu noi</a>
+          </div>
+        </div>
+
+        <aside class="hero-highlights" aria-label="Repere rapide">
+          <ul class="highlights-list">
+            <li>
+              <strong>Acte verificate</strong>
+              <span>Documentație clară și proces transparent</span>
+            </li>
+            <li>
+              <strong>Zone selectate</strong>
+              <span>Acces facil, natură și potențial de creștere</span>
+            </li>
+            <li>
+              <strong>Contact direct</strong>
+              <span>Răspuns rapid pe email sau WhatsApp</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section properties-section" id="proprietati" aria-labelledby="titlu-proprietati">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">Portofoliu</p>
+          <h2 id="titlu-proprietati">Proprietăți disponibile</h2>
+          <p class="section-description">
+            Filtrează ofertele după categorie și deschide detaliile direct pe WhatsApp.
+          </p>
+        </header>
+
+        <div class="filters-bar" id="filtre" role="group" aria-label="Filtrare proprietăți după tip">
+          <button type="button" class="filter-btn is-active" data-filter="toate" aria-pressed="true">
+            Toate
+          </button>
+          <button type="button" class="filter-btn" data-filter="teren" aria-pressed="false">
+            Terenuri
+          </button>
+          <button type="button" class="filter-btn" data-filter="casa" aria-pressed="false">
+            Case
+          </button>
+        </div>
+
+        <div class="properties-grid" id="lista-proprietati" aria-live="polite">
+          <p>Se încarcă proprietățile...</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section benefits-section" id="avantaje" aria-labelledby="titlu-avantaje">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">Abordarea noastră</p>
+          <h2 id="titlu-avantaje">Ce contează la fiecare proprietate</h2>
+        </header>
+
+        <div class="benefits-grid">
+          <article class="benefit-card">
+            <h3>Locație și context</h3>
+            <p>Analizăm vecinătățile, accesul rutier, utilitățile și liniștea zonei înainte de a publica o ofertă.</p>
+          </article>
+          <article class="benefit-card">
+            <h3>Claritate juridică</h3>
+            <p>Punem accent pe proprietăți cu situație cadastrală și de carte funciară ușor de verificat.</p>
+          </article>
+          <article class="benefit-card">
+            <h3>Comunicare directă</h3>
+            <p>Discuți direct despre detalii, vizionări și disponibilitate, fără pași inutili.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="despre" aria-labelledby="titlu-despre">
+      <div class="container about-inner">
+        <header class="section-header">
+          <p class="eyebrow">Despre noi</p>
+          <h2 id="titlu-despre">Armonia Land Life</h2>
+        </header>
+        <div class="about-content">
+          <p>
+            Proiectul <strong>armonia.llc</strong> s-a născut din dorința de a oferi o selecție curată de terenuri și locuințe în care oamenii să se simtă cu adevărat acasă.
+          </p>
+          <p>
+            Fie că ești în căutarea unui teren pentru o casă nouă sau a unei proprietăți gata de mutat, îți punem la dispoziție informații clare și sprijin pe tot parcursul discuțiilor.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact" aria-labelledby="titlu-contact">
+      <div class="container contact-inner">
+        <header class="section-header">
+          <p class="eyebrow">Contact</p>
+          <h2 id="titlu-contact">Hai să vorbim despre proprietatea potrivită</h2>
+          <p class="section-description">
+            Ai întrebări despre o ofertă sau vrei să programezi o discuție? Ne poți scrie oricând.
+          </p>
+        </header>
+
+        <div class="contact-channels">
+          <div class="contact-item">
+            <h3>Email</h3>
+            <p><a href="mailto:acasa@armonia.llc">acasa@armonia.llc</a></p>
+          </div>
+
+          <div class="contact-item">
+            <h3>WhatsApp</h3>
+            <p>
+              <a
+                class="btn btn-whatsapp"
+                id="whatsapp-contact-link"
+                href="https://wa.me/40765521983?text=Bun%C4%83%2C%20doresc%20mai%20multe%20detalii%20despre%20ofertele%20Armonia%20Land%20Life."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Scrie pe WhatsApp
+              </a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">
+        <strong>Armonia Land Life</strong> — armonia.llc · <a href="mailto:acasa@armonia.llc">acasa@armonia.llc</a>
+      </p>
+      <p class="footer-copy">
+        &copy; <span id="an-curent">2026</span> Armonia Land Life. Toate drepturile rezervate.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    const WHATSAPP_NUMBER = "40765521983";
+
+    const listEl = document.getElementById("lista-proprietati");
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    const generalWaLink = document.getElementById("whatsapp-contact-link");
+
+    let toateProprietatile = [];
+    let filtruActiv = "toate";
+
+    if (generalWaLink) {
+      const msg = encodeURIComponent("Bună, doresc mai multe detalii despre ofertele Armonia Land Life.");
+      generalWaLink.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`;
+    }
+
+    function etichetaTip(tip) {
+      if (tip === "teren") return "Teren";
+      if (tip === "casa") return "Casă";
+      return tip || "Proprietate";
+    }
+
+    function randareProprietati() {
+      const filtrate =
+        filtruActiv === "toate"
+          ? toateProprietatile
+          : toateProprietatile.filter((item) => item.tip === filtruActiv);
+
+      if (!filtrate.length) {
+        listEl.innerHTML = "<p>Nu există proprietăți în această categorie momentan.</p>";
+        return;
+      }
+
+      listEl.innerHTML = filtrate
+        .map((prop) => {
+          const textWa = encodeURIComponent(
+            `Bună, mă interesează proprietatea "${prop.titlu}" (${prop.zona} — ${prop.pret}). Îmi puteți oferi mai multe detalii?`
+          );
+          const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${textWa}`;
+
+          return `
+            <article class="property-card">
+              <img class="property-image" src="${prop.imagine}" alt="${prop.titlu}" loading="lazy" />
+              <div class="property-body">
+                <div class="property-meta">
+                  <span class="property-badge">${etichetaTip(prop.tip)}</span>
+                  <span>${prop.zona || ""}</span>
+                </div>
+                <h3 class="property-title">${prop.titlu}</h3>
+                <div class="property-price">${prop.pret || ""}</div>
+                <p class="property-desc">${prop.descriere || ""}</p>
+                <div class="property-footer">
+                  <small>${prop.suprafata || ""}</small>
+                  <a class="btn btn-whatsapp" href="${waUrl}" target="_blank" rel="noopener noreferrer">
+                    WhatsApp
+                  </a>
+                </div>
+              </div>
+            </article>
+          `;
+        })
+        .join("");
+    }
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        filtruActiv = btn.dataset.filter;
+
+        filterButtons.forEach((b) => {
+          const isSelected = b === btn;
+          b.classList.toggle("is-active", isSelected);
+          b.setAttribute("aria-pressed", String(isSelected));
+        });
+
+        randareProprietati();
+      });
+    });
+
+    fetch("./proprietati.json")
+      .then((res) => {
+        if (!res.ok) throw new Error("Nu s-a putut încărca proprietati.json");
+        return res.json();
+      })
+      .then((data) => {
+        toateProprietatile = Array.isArray(data) ? data : [];
+        randareProprietati();
+      })
+      .catch(() => {
+        listEl.innerHTML =
+          "<p>Proprietățile nu au putut fi încărcate acum. Verifică dacă fișierul <code>proprietati.json</code> există în repository.</p>";
+      });
+  </script>
+</body>
+</html>
