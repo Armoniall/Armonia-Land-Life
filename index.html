@@ -345,11 +345,19 @@
       font-weight: 700;
     }
 
+    .filters-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
     .filters-bar {
       display: flex;
       flex-wrap: wrap;
       gap: 10px;
-      margin-bottom: 24px;
     }
 
     .filter-btn {
@@ -862,20 +870,24 @@
           <p class="eyebrow">Oferte punctuale</p>
           <h2 id="titlu-proprietati">Proprietăți disponibile</h2>
           <p class="section-description">
-            Dă clic pe poza oricărui teren pentru a vedea toate fotografiile și a asculta melodia asociată.
+            Dă clic pe poza oricărui teren pentru a vedea toate fotografiile.
           </p>
         </header>
 
-        <div class="filters-bar" id="filtre" role="group" aria-label="Filtrare proprietăți după tip">
-          <button type="button" class="filter-btn is-active" data-filter="toate" aria-pressed="true">
-            Toate
-          </button>
-          <button type="button" class="filter-btn" data-filter="teren" aria-pressed="false">
-            Terenuri
-          </button>
-          <button type="button" class="filter-btn" data-filter="casa" aria-pressed="false">
-            Case
-          </button>
+        <div class="filters-row">
+          <div class="filters-bar" id="filtre" role="group" aria-label="Filtrare proprietăți după tip">
+            <button type="button" class="filter-btn is-active" data-filter="toate" aria-pressed="true">
+              Toate
+            </button>
+            <button type="button" class="filter-btn" data-filter="teren" aria-pressed="false">
+              Terenuri
+            </button>
+            <button type="button" class="filter-btn" data-filter="casa" aria-pressed="false">
+              Case
+            </button>
+          </div>
+
+          <button type="button" class="btn" id="buton-muzica-unic">Pornește muzica</button>
         </div>
 
         <div class="properties-grid" id="lista-proprietati" aria-live="polite">
@@ -1056,7 +1068,7 @@
     </div>
   </footer>
 
-  <!-- Galerie foto + player audio per teren -->
+  <!-- Galerie foto -->
   <div class="gallery-modal" id="galerie-modal" role="dialog" aria-modal="true" aria-labelledby="galerie-titlu">
     <div class="gallery-dialog">
       <div class="gallery-header">
@@ -1072,7 +1084,6 @@
           <button type="button" class="btn" id="galerie-next">Următor →</button>
         </div>
         <span class="gallery-counter" id="galerie-contor">1 / 1</span>
-        <button type="button" class="btn" id="galerie-audio-btn" style="display:none;">Oprește muzica</button>
       </div>
     </div>
   </div>
@@ -1091,14 +1102,22 @@
     const btnPrev = document.getElementById("galerie-prev");
     const btnNext = document.getElementById("galerie-next");
     const btnClose = document.getElementById("galerie-inchide");
-    const btnAudio = document.getElementById("galerie-audio-btn");
 
-    const audioPlayer = new Audio();
-    audioPlayer.loop = true;
-    audioPlayer.preload = "auto";
+    const btnMuzicaUnic = document.getElementById("buton-muzica-unic");
+    const playerUnic = new Audio("muzica/teren-1.mp3");
+    playerUnic.loop = true;
 
-    audioPlayer.addEventListener("error", () => {
-      btnAudio.textContent = "Audio indisponibil";
+    btnMuzicaUnic.addEventListener("click", () => {
+      if (playerUnic.paused) {
+        playerUnic.play().then(() => {
+          btnMuzicaUnic.textContent = "Oprește muzica";
+        }).catch(() => {
+          btnMuzicaUnic.textContent = "Pornește muzica";
+        });
+      } else {
+        playerUnic.pause();
+        btnMuzicaUnic.textContent = "Pornește muzica";
+      }
     });
 
     let toateProprietatile = [];
@@ -1120,13 +1139,6 @@
       btnNext.style.display = galerieImagini.length > 1 ? "inline-flex" : "none";
     }
 
-    function opresteAudio() {
-      audioPlayer.pause();
-      audioPlayer.currentTime = 0;
-      audioPlayer.removeAttribute("src");
-      audioPlayer.load();
-    }
-
     function deschideGalerie(prop) {
       galerieImagini = Array.isArray(prop.imagini) && prop.imagini.length
         ? prop.imagini
@@ -1136,26 +1148,11 @@
       modalTitluEl.textContent = prop.titlu || "Galerie foto";
       modalImgEl.alt = prop.titlu || "Poză teren";
       actualizeazaSlideGalerie();
-
-      opresteAudio();
-      if (prop.melodie) {
-        audioPlayer.src = prop.melodie;
-        audioPlayer.load();
-        btnAudio.style.display = "inline-flex";
-        btnAudio.textContent = "Oprește muzica";
-        audioPlayer.play().catch(() => {
-          btnAudio.textContent = "Oprește muzica";
-        });
-      } else {
-        btnAudio.style.display = "none";
-      }
-
       modalEl.classList.add("is-open");
     }
 
     function inchideGalerie() {
       modalEl.classList.remove("is-open");
-      opresteAudio();
     }
 
     btnPrev.addEventListener("click", () => {
@@ -1171,19 +1168,6 @@
     btnClose.addEventListener("click", inchideGalerie);
     modalEl.addEventListener("click", (e) => {
       if (e.target === modalEl) inchideGalerie();
-    });
-
-    btnAudio.addEventListener("click", () => {
-      if (!audioPlayer.paused) {
-        audioPlayer.pause();
-        btnAudio.textContent = "Repornește muzica";
-      } else {
-        audioPlayer.play().then(() => {
-          btnAudio.textContent = "Oprește muzica";
-        }).catch(() => {
-          btnAudio.textContent = "Audio indisponibil";
-        });
-      }
     });
 
     function randareProprietati() {
