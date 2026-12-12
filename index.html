@@ -2,66 +2,26 @@
 <html lang="ro">
 <head>
   <meta charset="UTF-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>Armonia Land Life — Terenuri și locuri de poveste în zona Vatra Dornei | armonia.llc</title>
-  <meta
-    name="description"
-    content="Terenuri intravilane și extravilane, pășuni, fânețe și terenuri forestiere în zona Vatra Dornei, Șaru Dornei, Panaci și Dorna Arini, județul Suceava. Descoperă ofertele pe armonia.llc."
-  />
-  <meta name="robots" content="index, follow" />
-  <link rel="canonical" href="https://armonia.llc/" />
-
-  <meta property="og:type" content="website" />
-  <meta property="og:locale" content="ro_RO" />
-  <meta property="og:site_name" content="Armonia Land Life" />
-  <meta property="og:title" content="Armonia Land Life — Terenuri și locuri de poveste în zona Vatra Dornei" />
-  <meta
-    property="og:description"
-    content="Locuri pentru tine și cei dragi în zona Vatra Dornei, Șaru Dornei, Panaci și Dorna Arini, județul Suceava."
-  />
-  <meta property="og:url" content="https://armonia.llc/" />
-
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Armonia Land Life — Terenuri și locuri de poveste în zona Vatra Dornei" />
-  <meta
-    name="twitter:description"
-    content="Descoperă terenuri și compensații orientative în zona Vatra Dornei pe armonia.llc."
-  />
-
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "RealEstateAgent",
-      "name": "Armonia Land Life",
-      "url": "https://armonia.llc",
-      "email": "acasa@armonia.llc",
-      "telephone": "+40765521983",
-      "areaServed": ["Vatra Dornei", "Șaru Dornei", "Panaci", "Dorna Arini"],
-      "description": "Terenuri și locuri de poveste la munte, în zona Vatra Dornei, județul Suceava."
-    }
-  </script>
-
+  <title>Armonia LLC — Terenuri, Case &amp; Apartamente | Vatra Dornei &amp; Internațional</title>
   <style>
     :root {
-      --bg-bright: #fff44f;
-      --bg-soft: #fff98c;
-      --surface-bright: #fffaa3;
-      --surface-warm: #ffec3d;
-      --blue-text: #124fd4;
-      --blue-vibrant: #1964f5;
-      --blue-strong: #0c3ea8;
-      --red-bright: #ff2b33;
-      --red-hover: #ff474e;
-      --red-border: #e01920;
-      --yellow-on-red: #fff87a;
-      --radius: 14px;
-      --shadow: 0 8px 20px rgba(18, 79, 212, 0.14);
+      --bg: #f8f6f2;
+      --surface: #ffffff;
+      --primary: #1f3a2e;
+      --primary-light: #2e5342;
+      --accent: #b88946;
+      --text: #222523;
+      --muted: #5b635e;
+      --border: #e3ded5;
+      --radius: 12px;
+      --shadow: 0 8px 24px rgba(24, 36, 29, 0.08);
     }
 
     * {
       box-sizing: border-box;
+      margin: 0;
+      padding: 0;
     }
 
     html {
@@ -69,1401 +29,2245 @@
     }
 
     body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: var(--bg-bright);
-      color: var(--blue-text);
-      line-height: 1.65;
-      min-height: 100vh;
+      font-family: Georgia, "Times New Roman", serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      font-size: 17px;
     }
 
-    img {
-      display: block;
-      max-width: 100%;
+    p {
+      margin-bottom: 0.9rem;
     }
 
-    a {
-      color: var(--blue-strong);
+    strong {
+      color: var(--primary);
       font-weight: 700;
     }
 
-    .skip-link {
-      position: absolute;
-      left: -9999px;
-    }
-
-    .skip-link:focus {
-      position: fixed;
-      top: 10px;
-      left: 10px;
-      z-index: 1000;
-      background: var(--red-bright);
-      color: var(--yellow-on-red);
-      padding: 8px 14px;
-      border-radius: 8px;
-      font-weight: 700;
+    /* Header & Navigation */
+    header {
+      background: linear-gradient(135deg, #172b22 0%, #244234 100%);
+      color: #ffffff;
+      padding: 1.25rem 1.5rem 3.5rem;
+      border-bottom: 4px solid var(--accent);
     }
 
     .container {
-      width: min(1120px, 92%);
+      max-width: 1160px;
       margin: 0 auto;
     }
 
-    .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background-color: var(--bg-soft);
-      border-bottom: 2px solid var(--blue-vibrant);
-    }
-
-    .header-inner {
+    .topbar {
       display: flex;
-      align-items: center;
+      flex-wrap: wrap;
       justify-content: space-between;
-      gap: 20px;
-      min-height: 72px;
+      align-items: center;
+      gap: 1rem;
+      padding-bottom: 1.35rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.16);
     }
 
     .brand {
+      font-size: 1.55rem;
+      font-weight: bold;
+      letter-spacing: 0.04em;
+      color: #ffffff;
       text-decoration: none;
-      display: flex;
-      flex-direction: column;
     }
 
-    .brand-name {
-      font-weight: 800;
-      font-size: 1.14rem;
-      letter-spacing: -0.01em;
-      color: var(--blue-strong);
+    .brand span {
+      color: var(--accent);
     }
 
-    .brand-domain {
-      font-size: 0.82rem;
-      color: var(--blue-vibrant);
-      font-weight: 700;
-    }
-
-    .nav-list {
-      list-style: none;
+    .nav-actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 20px;
-      margin: 0;
-      padding: 0;
-      font-size: 0.95rem;
+      align-items: center;
+      gap: 0.65rem;
     }
 
-    .nav-list a {
+    .lang-switcher {
+      display: inline-flex;
+      background: rgba(255, 255, 255, 0.12);
+      border-radius: 999px;
+      padding: 3px;
+    }
+
+    .lang-btn {
+      background: transparent;
+      border: none;
+      color: #e9ece9;
+      font-family: Georgia, serif;
+      font-size: 0.88rem;
+      font-weight: bold;
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .lang-btn.active {
+      background: var(--accent);
+      color: #172b22;
+    }
+
+    .whatsapp-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .wa-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
       text-decoration: none;
-      color: var(--blue-strong);
-      font-weight: 700;
+      padding: 0.38rem 0.82rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: bold;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      transition: 0.2s;
     }
 
-    .nav-list a:hover {
-      color: var(--red-bright);
+    .wa-pill:hover {
+      background: var(--accent);
+      color: #172b22;
     }
 
+    .quick-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      padding-top: 1rem;
+    }
+
+    .quick-nav a {
+      color: #f6dfb8;
+      text-decoration: none;
+      font-size: 0.92rem;
+      padding: 0.3rem 0.7rem;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .quick-nav a:hover {
+      background: rgba(255, 255, 255, 0.18);
+    }
+
+    /* Hero */
     .hero {
-      padding: 44px 0 36px;
+      padding-top: 2rem;
     }
 
-    .hero-inner {
-      display: grid;
-      grid-template-columns: 1.35fr 0.95fr;
-      gap: 32px;
-      align-items: start;
+    .hero-badge {
+      display: inline-block;
+      background: rgba(184, 137, 70, 0.22);
+      border: 1px solid var(--accent);
+      color: #f6dfb8;
+      padding: 0.3rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      margin-bottom: 1rem;
     }
 
-    .hero-side {
-      display: grid;
-      gap: 20px;
+    .hero h1 {
+      font-size: clamp(1.75rem, 3.2vw, 2.45rem);
+      line-height: 1.35;
+      margin-bottom: 1.35rem;
+      color: #ffffff;
     }
 
-    .hero-photo-card {
-      background-color: var(--surface-bright);
-      border: 2px solid var(--blue-vibrant);
-      border-radius: var(--radius);
-      overflow: hidden;
-      box-shadow: var(--shadow);
+    .hero-copy p {
+      color: #f1f4f2;
+      font-size: 1.04rem;
+      max-width: 980px;
     }
 
-    .hero-photo-wrap {
-      aspect-ratio: 16 / 10;
-      overflow: hidden;
-      background-color: var(--surface-warm);
+    .hero-copy strong {
+      color: #f6dfb8;
     }
 
-    .hero-photo {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .hero-photo-caption {
-      padding: 12px 16px;
-      font-size: 0.9rem;
-      font-weight: 700;
-      color: var(--blue-strong);
-      background-color: var(--surface-warm);
-      border-top: 2px solid var(--blue-vibrant);
-    }
-
-    .eyebrow {
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      font-size: 0.8rem;
-      font-weight: 800;
-      color: var(--blue-vibrant);
-      margin: 0 0 10px;
-    }
-
-    h1 {
-      font-size: clamp(1.85rem, 3.6vw, 2.75rem);
-      line-height: 1.18;
-      letter-spacing: -0.02em;
-      margin: 0 0 16px;
-      color: var(--blue-strong);
-    }
-
-    .hero-subtitle {
-      font-size: 1.05rem;
-      color: var(--blue-text);
-      margin: 0 0 14px;
-      max-width: 64ch;
-    }
-
-    .hero-subtitle strong {
-      color: var(--blue-strong);
-      font-weight: 800;
-    }
-
-    .hero-actions {
+    .hero-cta {
+      margin-top: 1.5rem;
       display: flex;
       flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 22px;
+      gap: 0.8rem;
     }
 
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 8px;
-      padding: 11px 18px;
-      border-radius: 10px;
-      font-weight: 700;
-      text-decoration: none;
-      border: 2px solid var(--red-border);
+      gap: 0.45rem;
+      font-family: Georgia, serif;
+      font-size: 0.96rem;
+      font-weight: bold;
+      padding: 0.7rem 1.3rem;
+      border-radius: 8px;
+      border: none;
       cursor: pointer;
-      font-size: 0.94rem;
-      background-color: var(--red-bright);
-      color: var(--yellow-on-red);
-      box-shadow: 0 4px 12px rgba(224, 25, 32, 0.22);
+      text-decoration: none;
+      transition: 0.2s ease;
     }
 
-    .btn:hover {
-      background-color: var(--red-hover);
+    .btn-primary {
+      background: var(--accent);
+      color: #172b22;
     }
 
-    .hero-highlights {
-      background-color: var(--surface-bright);
-      color: var(--blue-text);
-      border: 2px solid var(--blue-vibrant);
-      border-radius: var(--radius);
-      padding: 24px;
-      box-shadow: var(--shadow);
+    .btn-primary:hover {
+      background: #c99a55;
     }
 
-    .hero-highlights h2 {
-      font-size: 1.15rem;
-      margin: 0 0 14px;
-      color: var(--blue-strong);
+    .btn-outline-light {
+      background: transparent;
+      border: 1px solid rgba(255, 255, 255, 0.45);
+      color: #ffffff;
     }
 
-    .highlights-list {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      display: grid;
-      gap: 14px;
+    .btn-outline-light:hover {
+      background: rgba(255, 255, 255, 0.12);
     }
 
-    .highlights-list li {
-      display: flex;
-      flex-direction: column;
-      gap: 3px;
+    .btn-whatsapp {
+      background: #1f7a4c;
+      color: #ffffff;
     }
 
-    .highlights-list strong {
-      color: var(--blue-strong);
-      font-size: 0.98rem;
-      font-weight: 800;
+    .btn-whatsapp:hover:not(:disabled) {
+      background: #18623d;
     }
 
-    .highlights-list span {
-      color: var(--blue-text);
-      font-size: 0.92rem;
+    .btn-email {
+      background: var(--primary);
+      color: #ffffff;
     }
 
-    .section {
-      padding: 48px 0;
+    .btn-email:hover:not(:disabled) {
+      background: var(--primary-light);
+    }
+
+    .btn:disabled {
+      opacity: 0.48;
+      cursor: not-allowed;
+    }
+
+    /* Main Sections */
+    main {
+      padding: 2.5rem 1.5rem 4rem;
+    }
+
+    section {
+      margin-bottom: 3.5rem;
     }
 
     .section-header {
-      margin-bottom: 22px;
-      max-width: 76ch;
+      margin-bottom: 1.4rem;
+      border-left: 4px solid var(--accent);
+      padding-left: 1rem;
     }
 
-    h2 {
-      font-size: clamp(1.5rem, 2.7vw, 2.05rem);
-      line-height: 1.2;
-      letter-spacing: -0.015em;
-      margin: 0 0 10px;
-      color: var(--blue-strong);
+    .section-header h2 {
+      font-size: 1.65rem;
+      color: var(--primary);
+      margin-bottom: 0.35rem;
     }
 
-    .section-description {
-      color: var(--blue-text);
-      margin: 0;
+    /* Filters */
+    .filter-group-label {
+      font-size: 0.9rem;
+      font-weight: bold;
+      color: var(--muted);
+      margin-bottom: 0.45rem;
     }
 
-    .story-box {
-      background-color: var(--surface-bright);
-      color: var(--blue-text);
-      border: 2px solid var(--blue-vibrant);
-      border-radius: var(--radius);
-      padding: 28px;
-      box-shadow: var(--shadow);
-      display: grid;
-      gap: 16px;
-      max-width: 86ch;
-    }
-
-    .story-box p {
-      margin: 0;
-      color: var(--blue-text);
-      font-weight: 600;
-    }
-
-    .story-list {
-      margin: 0;
-      padding-left: 22px;
-      display: grid;
-      gap: 10px;
-      color: var(--blue-text);
-    }
-
-    .story-list strong {
-      color: var(--blue-strong);
-    }
-
-    .story-note {
-      background-color: var(--surface-warm);
-      border-left: 4px solid var(--blue-vibrant);
-      padding: 14px 18px;
-      border-radius: 8px;
-      color: var(--blue-strong);
-      font-size: 0.95rem;
-      font-weight: 600;
-    }
-
-    .harmony-banner {
-      background-color: var(--surface-warm);
-      border: 2px solid var(--blue-vibrant);
-      border-radius: 12px;
-      padding: 18px 20px;
-      display: grid;
-      gap: 8px;
-      color: var(--blue-strong);
-      font-weight: 700;
-    }
-
-    .filters-row {
+    .filter-bar {
       display: flex;
       flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 24px;
-    }
-
-    .filters-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
+      gap: 0.6rem;
+      margin-bottom: 1.15rem;
     }
 
     .filter-btn {
-      padding: 9px 18px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-family: Georgia, serif;
+      font-size: 0.94rem;
+      font-weight: bold;
+      padding: 0.48rem 1.05rem;
       border-radius: 999px;
-      border: 2px solid var(--red-border);
-      background-color: var(--red-bright);
-      color: var(--yellow-on-red);
-      font-weight: 700;
-      font-size: 0.9rem;
       cursor: pointer;
+      transition: 0.2s;
     }
 
-    .filter-btn.is-active {
-      background-color: var(--red-hover);
-      color: var(--yellow-on-red);
-      border-color: var(--blue-strong);
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
     }
 
+    /* Category Regimes Overview (Terenuri, Case, Apartamente -> Vânzare, Închiriere, Concesiune) */
+    .regimes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1.15rem;
+      margin-bottom: 1.85rem;
+    }
+
+    .regime-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.2rem;
+      box-shadow: var(--shadow);
+    }
+
+    .regime-card h3 {
+      color: var(--primary);
+      font-size: 1.15rem;
+      margin-bottom: 0.65rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .regime-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-top: 0.5rem;
+    }
+
+    .regime-pill-btn {
+      background: #f3efe7;
+      border: 1px solid var(--border);
+      color: var(--primary);
+      font-family: Georgia, serif;
+      font-size: 0.88rem;
+      font-weight: bold;
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .regime-pill-btn:hover {
+      background: var(--accent);
+      color: #172b22;
+      border-color: var(--accent);
+    }
+
+    /* Property Cards Grid */
     .properties-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-      gap: 24px;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 1.5rem;
     }
 
     .property-card {
-      background-color: var(--surface-bright);
-      color: var(--blue-text);
-      border: 2px solid var(--blue-vibrant);
+      background: var(--surface);
+      border: 1px solid var(--border);
       border-radius: var(--radius);
       overflow: hidden;
       box-shadow: var(--shadow);
       display: flex;
       flex-direction: column;
+      transition: transform 0.2s ease;
     }
 
-    .property-image-wrap {
-      position: relative;
-      cursor: pointer;
+    .property-card:hover {
+      transform: translateY(-3px);
     }
 
-    .property-image {
+    .property-thumb {
       width: 100%;
-      height: 210px;
+      height: 215px;
       object-fit: cover;
-      background-color: var(--surface-warm);
-    }
-
-    .property-photo-count {
-      position: absolute;
-      bottom: 10px;
-      right: 10px;
-      background-color: var(--red-bright);
-      color: var(--yellow-on-red);
-      border: 2px solid var(--red-border);
-      border-radius: 999px;
-      padding: 3px 10px;
-      font-size: 0.78rem;
-      font-weight: 800;
+      background: #e9e4dc;
+      display: block;
     }
 
     .property-body {
-      padding: 20px;
+      padding: 1.25rem;
       display: flex;
       flex-direction: column;
-      gap: 10px;
       flex: 1;
     }
 
-    .property-meta {
+    .badges-row {
       display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      font-size: 0.84rem;
-      color: var(--blue-text);
-      font-weight: 600;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 0.6rem;
     }
 
-    .property-badge {
-      background-color: var(--surface-warm);
-      color: var(--blue-strong);
-      border: 1px solid var(--blue-vibrant);
-      padding: 3px 10px;
-      border-radius: 999px;
-      font-weight: 800;
+    .property-tag {
+      display: inline-block;
+      background: #eef3f0;
+      color: var(--primary);
+      font-size: 0.8rem;
+      font-weight: bold;
+      padding: 0.22rem 0.65rem;
+      border-radius: 6px;
       text-transform: uppercase;
-      font-size: 0.72rem;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.04em;
+    }
+
+    .regime-tag {
+      display: inline-block;
+      background: #f9efe0;
+      color: #7c561e;
+      border: 1px solid rgba(184, 137, 70, 0.45);
+      font-size: 0.8rem;
+      font-weight: bold;
+      padding: 0.22rem 0.65rem;
+      border-radius: 6px;
     }
 
     .property-title {
-      margin: 0;
-      font-size: 1.15rem;
-      line-height: 1.3;
-      color: var(--blue-strong);
-      font-weight: 800;
+      font-size: 1.2rem;
+      color: var(--primary);
+      margin-bottom: 0.55rem;
+      line-height: 1.35;
     }
 
-    .property-price {
-      font-size: 1.15rem;
-      font-weight: 800;
-      color: var(--blue-vibrant);
-    }
-
-    .property-desc {
-      margin: 0;
-      color: var(--blue-text);
-      font-size: 0.94rem;
-      flex: 1;
+    .property-meta {
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin-bottom: 1rem;
     }
 
     .property-footer {
-      padding-top: 10px;
+      margin-top: auto;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--border);
       display: flex;
-      flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
-      gap: 10px;
+      gap: 0.75rem;
     }
 
-    .property-footer small {
-      color: var(--blue-strong);
-      font-weight: 700;
+    .property-price {
+      font-size: 1.05rem;
+      font-weight: bold;
+      color: var(--primary);
     }
 
-    .property-actions {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .questionnaire-card {
-      background-color: var(--surface-bright);
-      color: var(--blue-text);
-      border: 2px solid var(--blue-vibrant);
+    /* Visitor Submission Rubric & Compact Form */
+    .visitor-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 28px;
+      padding: 1.65rem;
       box-shadow: var(--shadow);
+    }
+
+    .form-grid {
       display: grid;
-      gap: 22px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
     }
 
-    .questionnaire-rules {
-      background-color: var(--surface-warm);
-      border-left: 4px solid var(--blue-vibrant);
-      padding: 16px 20px;
-      border-radius: 8px;
-      display: grid;
-      gap: 6px;
-      color: var(--blue-strong);
-      font-size: 0.95rem;
-      font-weight: 600;
-    }
-
-    .questions-list {
-      display: grid;
-      gap: 18px;
-    }
-
-    .question-block {
-      background-color: var(--bg-soft);
-      border: 2px solid var(--blue-vibrant);
-      border-radius: 12px;
-      padding: 18px 20px;
-      display: grid;
-      gap: 10px;
-    }
-
-    .question-title {
-      margin: 0;
-      font-size: 1.02rem;
-      font-weight: 800;
-      color: var(--blue-strong);
-    }
-
-    .options-group {
-      display: grid;
-      gap: 8px;
-    }
-
-    .option-label {
+    .form-field {
       display: flex;
-      align-items: flex-start;
-      gap: 10px;
-      cursor: pointer;
-      color: var(--blue-text);
-      font-weight: 600;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .form-field label {
+      font-weight: bold;
+      color: var(--primary);
       font-size: 0.95rem;
     }
 
-    .option-label input[type="checkbox"] {
-      margin-top: 4px;
-      width: 18px;
-      height: 18px;
-      accent-color: var(--red-bright);
-      cursor: pointer;
-      flex-shrink: 0;
-    }
-
-    .extra-notes-box {
-      display: grid;
-      gap: 8px;
-    }
-
-    .extra-notes-box label {
-      font-weight: 800;
-      color: var(--blue-strong);
-      font-size: 0.96rem;
-    }
-
-    .extra-notes-box textarea {
+    .form-field input,
+    .form-field select,
+    .form-field textarea {
       width: 100%;
-      min-height: 96px;
-      padding: 12px 14px;
-      border-radius: 10px;
-      border: 2px solid var(--blue-vibrant);
-      background-color: var(--bg-soft);
-      color: var(--blue-strong);
-      font-family: inherit;
-      font-size: 0.95rem;
-      font-weight: 600;
+      padding: 0.65rem 0.75rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-family: Georgia, serif;
+      font-size: 0.96rem;
+      background: #fffdfb;
+      color: var(--text);
+    }
+
+    .form-field textarea {
+      min-height: 82px;
       resize: vertical;
     }
 
-    .summary-preview {
-      background-color: var(--surface-warm);
-      border: 2px solid var(--blue-vibrant);
-      border-radius: 10px;
-      padding: 14px 16px;
-      color: var(--blue-strong);
-      font-weight: 700;
-      font-size: 0.95rem;
-      word-break: break-word;
-    }
-
-    .questionnaire-status {
-      color: var(--blue-strong);
-      font-weight: 800;
-      font-size: 0.94rem;
-      min-height: 22px;
-    }
-
-    .contact-channels {
+    /* Services & Coverage Cards */
+    .coverage-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 20px;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.25rem;
     }
 
-    .contact-item {
-      background-color: var(--surface-bright);
-      color: var(--blue-text);
-      border: 2px solid var(--blue-vibrant);
+    .info-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 22px;
+      padding: 1.4rem;
       box-shadow: var(--shadow);
+    }
+
+    .info-card h3 {
+      color: var(--primary);
+      font-size: 1.18rem;
+      margin-bottom: 0.75rem;
+    }
+
+    /* Questionnaire */
+    .questionnaire-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.75rem;
+      box-shadow: var(--shadow);
+    }
+
+    .question-block {
+      padding: 1.15rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .question-block:last-of-type {
+      border-bottom: none;
+    }
+
+    .question-title {
+      font-weight: bold;
+      color: var(--primary);
+      margin-bottom: 0.7rem;
+      font-size: 1.05rem;
+    }
+
+    .options-list {
       display: grid;
-      gap: 12px;
-      align-content: start;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.55rem 1rem;
     }
 
-    .contact-item h3 {
-      margin: 0;
-      font-size: 1.08rem;
-      color: var(--blue-strong);
-      font-weight: 800;
+    .option-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.55rem;
+      cursor: pointer;
+      font-size: 0.96rem;
+      padding: 0.35rem 0.5rem;
+      border-radius: 6px;
     }
 
-    .contact-item p {
-      margin: 0;
-      color: var(--blue-text);
-      font-weight: 600;
+    .option-item:hover {
+      background: #f4f1eb;
     }
 
-    .wa-numbers-list {
-      display: grid;
-      gap: 10px;
+    .option-item input {
+      margin-top: 0.28rem;
+      accent-color: var(--primary);
+      width: 16px;
+      height: 16px;
+      cursor: pointer;
     }
 
-    .site-footer {
-      border-top: 2px solid var(--blue-vibrant);
-      padding: 28px 0;
-      background-color: var(--surface-warm);
-      font-size: 0.9rem;
-      color: var(--blue-strong);
+    .extra-notes {
+      margin-top: 1.25rem;
     }
 
-    .footer-inner {
+    .extra-notes label {
+      display: block;
+      font-weight: bold;
+      color: var(--primary);
+      margin-bottom: 0.45rem;
+    }
+
+    .extra-notes textarea {
+      width: 100%;
+      min-height: 90px;
+      padding: 0.75rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-family: Georgia, serif;
+      font-size: 0.98rem;
+      resize: vertical;
+    }
+
+    .validation-status {
+      margin-top: 1rem;
+      padding: 0.75rem 1rem;
+      border-radius: 8px;
+      background: #f4efe6;
+      border-left: 4px solid var(--accent);
+      font-size: 0.95rem;
+    }
+
+    .validation-status.valid {
+      background: #eaf4ee;
+      border-left-color: #1f7a4c;
+    }
+
+    .submit-actions {
+      margin-top: 1.25rem;
       display: flex;
       flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 12px;
+      gap: 0.85rem;
     }
 
-    .footer-brand strong {
-      color: var(--blue-strong);
-    }
-
-    .footer-brand a {
-      color: var(--blue-vibrant);
-      font-weight: 700;
-    }
-
-    .gallery-modal {
+    /* Property Detail Modal + Audio Controls */
+    .modal-backdrop {
       position: fixed;
       inset: 0;
-      z-index: 200;
-      background-color: rgba(12, 62, 168, 0.88);
+      background: rgba(17, 26, 21, 0.72);
       display: none;
       align-items: center;
       justify-content: center;
-      padding: 20px;
+      padding: 1rem;
+      z-index: 1000;
     }
 
-    .gallery-modal.is-open {
+    .modal-backdrop.open {
       display: flex;
     }
 
-    .gallery-dialog {
-      background-color: var(--surface-bright);
-      border: 3px solid var(--blue-vibrant);
+    .modal-card {
+      background: var(--surface);
       border-radius: var(--radius);
-      width: min(860px, 100%);
-      max-height: 92vh;
+      max-width: 820px;
+      width: 100%;
+      max-height: 90vh;
       overflow-y: auto;
-      padding: 20px;
-      display: grid;
-      gap: 14px;
-      box-shadow: var(--shadow);
+      padding: 1.5rem;
+      position: relative;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
     }
 
-    .gallery-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .gallery-header h3 {
-      margin: 0;
-      color: var(--blue-strong);
-      font-size: 1.15rem;
-    }
-
-    .gallery-stage {
-      background-color: var(--surface-warm);
-      border: 2px solid var(--blue-vibrant);
-      border-radius: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 280px;
-      max-height: 60vh;
-      overflow: hidden;
-    }
-
-    .gallery-stage img {
-      max-height: 60vh;
-      width: auto;
-      object-fit: contain;
-    }
-
-    .gallery-controls {
+    .modal-top {
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
-      gap: 10px;
+      gap: 0.75rem;
+      padding-bottom: 0.9rem;
+      margin-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
     }
 
-    .gallery-counter {
-      font-weight: 800;
-      color: var(--blue-strong);
+    .audio-bar {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: #f2efe9;
+      padding: 0.4rem 0.85rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      font-size: 0.88rem;
     }
 
-    @media (max-width: 820px) {
-      .hero-inner {
-        grid-template-columns: 1fr;
+    .audio-toggle {
+      background: var(--primary);
+      color: #ffffff;
+      border: none;
+      border-radius: 999px;
+      padding: 0.3rem 0.75rem;
+      font-family: Georgia, serif;
+      font-size: 0.84rem;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .modal-close {
+      background: #efeae1;
+      border: none;
+      border-radius: 8px;
+      padding: 0.45rem 0.85rem;
+      font-family: Georgia, serif;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .modal-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 0.75rem;
+      margin: 1rem 0 1.25rem;
+    }
+
+    .modal-gallery img {
+      width: 100%;
+      height: 185px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+
+    /* Footer */
+    footer {
+      background: #172b22;
+      color: #e4e9e6;
+      padding: 2.25rem 1.5rem;
+      border-top: 4px solid var(--accent);
+    }
+
+    .footer-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    footer a {
+      color: #f6dfb8;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    @media (max-width: 640px) {
+      .hero h1 {
+        font-size: 1.6rem;
+      }
+      .questionnaire-box,
+      .visitor-card {
+        padding: 1.2rem;
       }
     }
   </style>
 </head>
 <body>
-  <a class="skip-link" href="#continut-principal">Sari la conținutul principal</a>
 
-  <header class="site-header" id="top">
-    <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Armonia Land Life — Acasă">
-        <span class="brand-name">Armonia Land Life</span>
-        <span class="brand-domain">armonia.llc</span>
-      </a>
+  <header>
+    <div class="container">
+      <div class="topbar">
+        <a href="#" class="brand">ARMONIA<span>.LLC</span></a>
 
-      <nav class="site-nav" aria-label="Navigare principală">
-        <ul class="nav-list">
-          <li><a href="#despre">Despre locuri</a></li>
-          <li><a href="#proprietati">Proprietăți</a></li>
-          <li><a href="#chestionar">Chestionar terenuri</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
+        <div class="nav-actions">
+          <div class="lang-switcher" role="group" aria-label="Language selector">
+            <button type="button" class="lang-btn active" data-lang="ro">RO</button>
+            <button type="button" class="lang-btn" data-lang="en">EN</button>
+            <button type="button" class="lang-btn" data-lang="fr">FR</button>
+            <button type="button" class="lang-btn" data-lang="de">DE</button>
+          </div>
+
+          <div class="whatsapp-group" id="headerWhatsapps"></div>
+        </div>
+      </div>
+
+      <nav class="quick-nav" id="quickNav"></nav>
+
+      <div class="hero">
+        <span class="hero-badge" id="heroBadge"></span>
+        <h1 id="heroTitle"></h1>
+        <div class="hero-copy" id="heroCopy"></div>
+
+        <div class="hero-cta">
+          <a href="#proprietati" class="btn btn-primary" id="ctaProperties"></a>
+          <a href="#adauga-proprietate" class="btn btn-outline-light" id="ctaVisitorForm"></a>
+          <a href="#chestionar" class="btn btn-outline-light" id="ctaQuestionnaire"></a>
+        </div>
+      </div>
     </div>
   </header>
 
-  <main id="continut-principal" class="site-main">
-    <section class="hero" aria-labelledby="hero-titlu">
-      <div class="container hero-inner">
-        <div class="hero-content">
-          <p class="eyebrow">Armonia Land Life • Locul unde te regăsești • Locul unde te liniștești</p>
-          <h1 id="hero-titlu">Bun venit, în locul în care visele și dorințele armonioase se înfăptuiesc!</h1>
-          <p class="hero-subtitle">
-            <strong>Armonie, credință, sănătate, viață! Locul visat, chiar există!</strong> Ai căutat locul unde armonia, bucuria și sănătatea viețuiesc împreună. Aici la Armonia Land Life este locul unde viața și familia ta sunt în armonie.
-          </p>
-          <p class="hero-subtitle">
-            Un loc unde timpul nu aleargă și zgomotul cel mai mare este al păsărilor care ciripesc. Un loc unde aerul curat îți inundă plămânii, iar ochii nu știu unde să se uite de atâta frumusețe, indiferent de anotimp. Un loc doar al tău, unde să-ți încarci și trupul și sufletul, și să evadezi din iureșul cotidian.
-          </p>
-          <p class="hero-subtitle">
-            Locuri pentru tine și cei dragi ai tăi, într-o zonă de poveste, la munte, în continuă dezvoltare, dar fără a i se tulbura frumusețea naturală — în <strong>Vatra Dornei</strong> și comunele învecinate: <strong>Șaru Dornei, Panaci, Dorna Arini</strong>.
-          </p>
-          <div class="hero-actions">
-            <a class="btn" href="#proprietati">Vezi proprietățile</a>
-            <a class="btn" href="#chestionar">Completează chestionarul</a>
-            <a class="btn" href="https://wa.me/40765521983" target="_blank" rel="noopener noreferrer">
-              WhatsApp: 0765 521 983
-            </a>
-          </div>
-        </div>
-
-        <div class="hero-side">
-          <figure class="hero-photo-card">
-            <div class="hero-photo-wrap">
-              <!-- Înlocuiește src cu poza ta aleasă, ex: ./poza-hero.jpg -->
-              <img
-                class="hero-photo"
-                src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80"
-                alt="Peisaj montan însorit în zona Vatra Dornei, județul Suceava"
-              />
-            </div>
-            <figcaption class="hero-photo-caption">
-              Zona Vatra Dornei · Șaru Dornei · Panaci · Dorna Arini
-            </figcaption>
-          </figure>
-
-          <aside class="hero-highlights" aria-label="Repere de compensare">
-            <h2>Repere orientative de compensare</h2>
-            <ul class="highlights-list">
-              <li>
-                <strong>0,5 € / mp – 2 € / mp</strong>
-                <span>Extravilan din afara localităților și terenuri cu vegetație forestieră din afara localităților, fără utilități, acces 4x4</span>
-              </li>
-              <li>
-                <strong>3 € / mp – 7 € / mp</strong>
-                <span>Locuri din extravilan cu utilități în apropiere</span>
-              </li>
-              <li>
-                <strong>4 € / mp – 20 € / mp</strong>
-                <span>Locuri din intravilan cu utilități în apropiere</span>
-              </li>
-            </ul>
-          </aside>
-        </div>
+  <main class="container">
+    <!-- Proprietăți: Terenuri, Case, Apartamente | Vânzare, Închiriere, Concesiune -->
+    <section id="proprietati">
+      <div class="section-header">
+        <h2 id="propSectionTitle"></h2>
+        <div id="propSectionSubtitle"></div>
       </div>
+
+      <div class="regimes-grid" id="categoryRegimesGrid"></div>
+
+      <div class="filter-group-label" id="typeFilterLabel"></div>
+      <div class="filter-bar" id="typeFilterBar">
+        <button type="button" class="filter-btn active" data-type="all" id="filterTypeAll"></button>
+        <button type="button" class="filter-btn" data-type="teren" id="filterTypeLand"></button>
+        <button type="button" class="filter-btn" data-type="casa" id="filterTypeHouse"></button>
+        <button type="button" class="filter-btn" data-type="apartament" id="filterTypeApartment"></button>
+      </div>
+
+      <div class="filter-group-label" id="regimeFilterLabel"></div>
+      <div class="filter-bar" id="regimeFilterBar">
+        <button type="button" class="filter-btn active" data-regime="all" id="filterRegimeAll"></button>
+        <button type="button" class="filter-btn" data-regime="vanzare" id="filterRegimeSale"></button>
+        <button type="button" class="filter-btn" data-regime="inchiriere" id="filterRegimeRent"></button>
+        <button type="button" class="filter-btn" data-regime="concesiune" id="filterRegimeConcession"></button>
+      </div>
+
+      <div class="properties-grid" id="propertiesGrid"></div>
     </section>
 
-    <section class="section" id="despre" aria-labelledby="titlu-despre">
-      <div class="container">
-        <header class="section-header">
-          <p class="eyebrow">Categorii de terenuri, investiții &amp; posibilități</p>
-          <h2 id="titlu-despre">Ce poți găsi și realiza în aceste locuri</h2>
-        </header>
-
-        <div class="story-box">
-          <div class="harmony-banner">
-            <p>Aici la Armonia Land Life căutăm cele mai armonioase terenuri pentru visul tău.</p>
-            <p>Ne asigurăm că totul este armonios, așa cum trebuie.</p>
-            <p>Punem în armonie cererea de preț a vânzătorului cu oferta de preț a cumpărătorului.</p>
-            <p>Aducem armonia în tranzacții!</p>
-          </div>
-
-          <ul class="story-list">
-            <li>
-              <strong>Intravilan, cu utilități în apropiere:</strong> potrivit pentru construcții și investiții în turism, proiecte cu fonduri nerambursabile etc.
-            </li>
-            <li>
-              <strong>Extravilan, dar în localitate, cu utilități în apropiere:</strong> se poate construi gospodărie proprie, ferme sau alte investiții agricole ori industriale, inclusiv cu fonduri nerambursabile.
-            </li>
-            <li>
-              <strong>Extravilan — pășuni, fânețe sau terenuri cu vegetație forestieră, în afara localității:</strong> fără utilități în apropiere, posibil sursă de apă, cu acces 4x4; se pot construi cabane, adăposturi montane, anexe agricole etc. cu fonduri proprii, sau se pot accesa proiecte pentru împădurire, plantații forestiere, cultivarea trufelor, parcuri de aventură etc.
-            </li>
-          </ul>
-
-          <p>
-            Terenuri în zona frumoasă de munte, în Vatra Dornei și în comunele din zonă. Terenurile sunt potrivite pentru cabane, investiții în turism, sau investiții în ceva care își păstrează valoarea. Terenuri bune pentru complex turistic, tabără de recreere, sau investiție.
-          </p>
-
-          <p>
-            Preț avantajos și ușor negociabil, pentru cumpărarea în totalitate a suprafețelor mai mari. Mănăstiri în apropiere, locuri cu panoramă și priveliște frumoasă. Pârtii de schi iarna, și multe trasee turistice de munte vara, mănăstiri în apropiere.
-          </p>
-
-          <p>
-            Pentru parcelare prețul crește, în funcție de suprafața parcelei și diminuarea suprafeței totale, pentru crearea căilor de acces. Drum public, sau privat până la terenuri. Prețuri de la 1 Euro / mp în extravilan, pentru suprafețe mari și 3 E/ mp în intravilan pentru suprafețe neparcelabile. Parcelă minimă 1200 mp la intravilan. Se acceptă credit ipotecar. Terenurile sunt potrivite pentru cabane, investiții în turism, sau investiții în ceva care își păstrează valoarea.
-          </p>
-
-          <p>
-            Vindem sau închiriem terenuri cu vegetație forestieră sau cu relief accidentat, sau cu relief diversificat în zona Vatra Dornei în locuri izolate, pentru airsoft, paintball, tabere și jocuri pentru adulți, și pentru tineri sub supraveghere, activități de supraviețuire și autodepășire, sau pur și simplu de socializare. Suprafețe mai mari de 1 hectar din cele descrise în anunț, după preferințe și nivel de antrenament. Asigurăm sprijin și logistică locală.
-          </p>
-
-          <p>
-            <strong>Terenurile sunt bune pentru parcuri de aventură, pentru tabere de recreere pe munte, pentru activități tematice!</strong>
-          </p>
-
-          <p>
-            Compensațiile diferă în funcție de poziție, suprafață, drum de acces și utilități.
-          </p>
-
-          <div class="story-note">
-            Imaginile puse pe site sunt doar o frântură din frumusețea din acele locuri pe care le cauți și care te așteaptă.
-          </div>
-        </div>
+    <!-- Rubrică & Formular scurt pentru vizitatori: Vânzare, Închiriere, Concesiune -->
+    <section id="adauga-proprietate">
+      <div class="section-header">
+        <h2 id="visitorSectionTitle"></h2>
+        <div id="visitorSectionSubtitle"></div>
       </div>
-    </section>
 
-    <section class="section properties-section" id="proprietati" aria-labelledby="titlu-proprietati">
-      <div class="container">
-        <header class="section-header">
-          <p class="eyebrow">Oferte punctuale</p>
-          <h2 id="titlu-proprietati">Proprietăți disponibile</h2>
-          <p class="section-description">
-            Dă clic pe poza oricărui teren pentru a vedea toate fotografiile.
-          </p>
-        </header>
+      <div class="visitor-card">
+        <div id="visitorRubricInfo"></div>
 
-        <div class="filters-row">
-          <div class="filters-bar" id="filtre" role="group" aria-label="Filtrare proprietăți după tip">
-            <button type="button" class="filter-btn is-active" data-filter="toate" aria-pressed="true">
-              Toate
-            </button>
-            <button type="button" class="filter-btn" data-filter="teren" aria-pressed="false">
-              Terenuri
-            </button>
-            <button type="button" class="filter-btn" data-filter="casa" aria-pressed="false">
-              Case
-            </button>
-          </div>
-
-          <button type="button" class="btn" id="buton-muzica-unic">Pornește muzica</button>
-        </div>
-
-        <div class="properties-grid" id="lista-proprietati" aria-live="polite">
-          <p>Se încarcă proprietățile...</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="chestionar" aria-labelledby="titlu-chestionar">
-      <div class="container">
-        <header class="section-header">
-          <p class="eyebrow">Cadru de discuție</p>
-          <h2 id="titlu-chestionar">Chestionar terenuri</h2>
-        </header>
-
-        <form class="questionnaire-card" id="form-chestionar">
-          <div class="questionnaire-rules">
-            <p style="margin:0;">Din experiența anterioară, pentru a nu irosi timpul dumneavoastră și al meu, vă rog să răspundeți la un chestionar.</p>
-            <p style="margin:0;">După ce veți răspunde la chestionarul de pe site, eu vă voi răspunde punctual dacă am ceva ce vi se potrivește, care sunt condițiile vânzării și detaliile necesare, inclusiv foto și locație.</p>
-            <p style="margin:0;">Acest chestionar nu acoperă toate situațiile posibile, dar după completarea lui, putem avea un cadru de discuție.</p>
-            <p style="margin:0;">Obligatoriu, trebuie să alegeți minim una din variantele de răspuns de la întrebări dacă vreți să primiți un răspuns.</p>
-            <p style="margin:0;">Puteți alege mai multe variante de răspuns, dar minim una de la fiecare întrebare.</p>
-            <p style="margin:0;">Răspunsul la chestionar, rog să fie de forma : <strong>1- a, c; 2-b; etc.</strong> și tot acolo solicitați și alte detalii și puneți întrebări, pentru a fi pe deplin lămuriți. Mulțumesc !</p>
-          </div>
-
-          <div class="questions-list">
-            <div class="question-block">
-              <p class="question-title">1. Ce fel de teren vă doriți ?</p>
-              <div class="options-group">
-                <label class="option-label"><input type="checkbox" name="q1" value="a" /> a. intravilan construibil,</label>
-                <label class="option-label"><input type="checkbox" name="q1" value="b" /> b. extravilan pășune, se pot construi anexe agricole,</label>
-                <label class="option-label"><input type="checkbox" name="q1" value="c" /> c. extravilan cu vegetație forestieră, se pot construi adăposturi temporare și facilități pentru agrement și vânătoare</label>
-              </div>
+        <form id="visitorPropertyForm">
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="vRegime" id="lblVRegime"></label>
+              <select id="vRegime" name="vRegime"></select>
             </div>
 
-            <div class="question-block">
-              <p class="question-title">2. Cum vreți să arate terenul ?</p>
-              <div class="options-group">
-                <label class="option-label"><input type="checkbox" name="q2" value="a" /> a. Înclinat,</label>
-                <label class="option-label"><input type="checkbox" name="q2" value="b" /> b. plan</label>
-                <label class="option-label"><input type="checkbox" name="q2" value="c" /> c. ambele sau nu contează</label>
-              </div>
+            <div class="form-field">
+              <label for="vType" id="lblVType"></label>
+              <select id="vType" name="vType"></select>
             </div>
 
-            <div class="question-block">
-              <p class="question-title">3. Ce utilități trebuie să aibă terenul ?</p>
-              <div class="options-group">
-                <label class="option-label"><input type="checkbox" name="q3" value="a" /> a. cu energie și sursă de apă pe teren sau în apropiere</label>
-                <label class="option-label"><input type="checkbox" name="q3" value="b" /> b. fără energie, dar cu sursă de apă în apropiere ?</label>
-                <label class="option-label"><input type="checkbox" name="q3" value="c" /> c. fără energie și sursă de apă</label>
-              </div>
+            <div class="form-field">
+              <label for="vLocation" id="lblVLocation"></label>
+              <input type="text" id="vLocation" name="vLocation" />
             </div>
 
-            <div class="question-block">
-              <p class="question-title">4. Ce fel de acces la drum vreți să aveți la teren ?</p>
-              <div class="options-group">
-                <label class="option-label"><input type="checkbox" name="q4" value="a" /> a. acces direct la drum practicabil cu autoturism obișnuit</label>
-                <label class="option-label"><input type="checkbox" name="q4" value="b" /> b. acces direct la drum practicabil cu 4x4 sau tractor</label>
-                <label class="option-label"><input type="checkbox" name="q4" value="c" /> c. acces pe drum cadastrat de pământ, practicabil doar când este uscat</label>
-              </div>
+            <div class="form-field">
+              <label for="vArea" id="lblVArea"></label>
+              <input type="text" id="vArea" name="vArea" />
             </div>
 
-            <div class="question-block">
-              <p class="question-title">5. Ce suprafață de teren vreți să cumpărați ?</p>
-              <div class="options-group">
-                <label class="option-label"><input type="checkbox" name="q5" value="a" /> a. minim 1200 mp intravilan sau minim 2500 extravilan</label>
-                <label class="option-label"><input type="checkbox" name="q5" value="b" /> b. 1200-3500 intravilan sau 2500-10000 mp extravilan</label>
-                <label class="option-label"><input type="checkbox" name="q5" value="c" /> c. suprafețe mai mari în intravilan și extravilan</label>
-              </div>
+            <div class="form-field">
+              <label for="vPrice" id="lblVPrice"></label>
+              <input type="text" id="vPrice" name="vPrice" />
             </div>
 
-            <div class="question-block">
-              <p class="question-title">6. Ce buget doriți să alocați acestui proiect ?</p>
-              <div class="options-group">
-                <label class="option-label"><input type="checkbox" name="q6" value="a" /> a. 5.000 - 10.000 Euro</label>
-                <label class="option-label"><input type="checkbox" name="q6" value="b" /> b. 10.000 - 30.000 Euro</label>
-                <label class="option-label"><input type="checkbox" name="q6" value="c" /> c. 30.000 - 1.500.000 Euro</label>
-              </div>
-            </div>
-
-            <div class="question-block">
-              <p class="question-title">7. Scopul achiziției terenului</p>
-              <div class="options-group">
-                <label class="option-label"><input type="checkbox" name="q7" value="a" /> a. Construcții cu fonduri proprii</label>
-                <label class="option-label"><input type="checkbox" name="q7" value="b" /> b. Construcții cu fonduri europene sau guvernamentale</label>
-                <label class="option-label"><input type="checkbox" name="q7" value="c" /> c. Alte scopuri</label>
-              </div>
-            </div>
-
-            <div class="question-block">
-              <p class="question-title">8. Cum vreți să achiziționați terenul ?</p>
-              <div class="options-group">
-                <label class="option-label"><input type="checkbox" name="q8" value="a" /> a. Direct de la proprietar, și voi face singur toate demersurile necesare</label>
-                <label class="option-label"><input type="checkbox" name="q8" value="b" /> b. Direct de la proprietar, dar agenția va face toate demersurile necesare</label>
-                <label class="option-label"><input type="checkbox" name="q8" value="c" /> c. Prin agenție, agenția va face toate demersurile necesare.</label>
-              </div>
-            </div>
-
-            <div class="question-block">
-              <p class="question-title">9. Construcții aflate pe teren</p>
-              <div class="options-group">
-                <label class="option-label"><input type="checkbox" name="q9" value="a" /> a. Construcții utilizabile ce pot fi folosite</label>
-                <label class="option-label"><input type="checkbox" name="q9" value="b" /> b. Construcții vechi ce nu pot fi folosite</label>
-                <label class="option-label"><input type="checkbox" name="q9" value="c" /> c. Liber fără construcții</label>
-              </div>
+            <div class="form-field">
+              <label for="vContact" id="lblVContact"></label>
+              <input type="text" id="vContact" name="vContact" />
             </div>
           </div>
 
-          <div class="extra-notes-box">
-            <label for="detalii-chestionar">Alte detalii și întrebări (opțional, dar recomandat)</label>
-            <textarea
-              id="detalii-chestionar"
-              placeholder="Scrie aici alte detalii sau întrebările tale pentru a fi pe deplin lămurit..."
-            ></textarea>
+          <div class="form-field" style="margin-top: 1rem;">
+            <label for="vNotes" id="lblVNotes"></label>
+            <textarea id="vNotes" name="vNotes"></textarea>
           </div>
 
-          <div class="summary-preview" id="previzualizare-raspuns">
-            Format răspuns: selectează cel puțin o variantă la fiecare dintre cele 9 întrebări (ex: 1- a, c; 2-b; ...).
+          <div class="submit-actions">
+            <button type="button" class="btn btn-whatsapp" id="visitorSendWaBtn"></button>
+            <button type="button" class="btn btn-email" id="visitorSendEmailBtn"></button>
           </div>
-
-          <div class="hero-actions" style="margin-top:0;">
-            <button type="button" class="btn" id="trimite-whatsapp-chestionar">Trimite pe WhatsApp</button>
-            <button type="button" class="btn" id="trimite-email-chestionar">Trimite pe Email</button>
-            <button type="button" class="btn" id="copiaza-chestionar">Copiază răspunsul</button>
-          </div>
-
-          <div class="questionnaire-status" id="status-chestionar" aria-live="polite"></div>
         </form>
       </div>
     </section>
 
-    <section class="section contact-section" id="contact" aria-labelledby="titlu-contact">
-      <div class="container contact-inner">
-        <header class="section-header">
-          <p class="eyebrow">Primul pas</p>
-          <h2 id="titlu-contact">Bucură-te de stabilitate, liniște și frumusețe</h2>
-          <p class="section-description">
-            Pentru a face primul pas către împlinirea dorinței tale, scrie-ne prin SMS sau WhatsApp la numărul de telefon <strong>0765 521 983</strong> (zero șapte șase cinci, cinci doi unu, nouă opt trei) ori la numerele noastre de WhatsApp sau pe email. Îți mulțumim anticipat pentru înțelegere și bună colaborare!
-          </p>
-        </header>
+    <!-- Servicii & Arie de acoperire -->
+    <section id="servicii">
+      <div class="section-header">
+        <h2 id="servicesSectionTitle"></h2>
+        <div id="servicesSectionSubtitle"></div>
+      </div>
 
-        <div class="contact-channels">
-          <div class="contact-item">
-            <h3>SMS / WhatsApp</h3>
-            <div class="wa-numbers-list">
-              <a class="btn" href="https://wa.me/40765521983" target="_blank" rel="noopener noreferrer">
-                WhatsApp: +40 765 521 983
-              </a>
-              <a class="btn" href="https://wa.me/41798071788" target="_blank" rel="noopener noreferrer">
-                WhatsApp: +41 798 071 788
-              </a>
-              <a class="btn" href="https://wa.me/447888868706" target="_blank" rel="noopener noreferrer">
-                WhatsApp: +44 788 886 8706
-              </a>
-              <a class="btn" href="https://wa.me/37376519210" target="_blank" rel="noopener noreferrer">
-                WhatsApp: +373 765 192 10
-              </a>
-            </div>
+      <div class="coverage-grid" id="coverageGrid"></div>
+    </section>
+
+    <!-- Chestionar -->
+    <section id="chestionar">
+      <div class="section-header">
+        <h2 id="quizSectionTitle"></h2>
+        <div id="quizSectionSubtitle"></div>
+      </div>
+
+      <div class="questionnaire-box">
+        <form id="propertyQuizForm">
+          <div id="questionsContainer"></div>
+
+          <div class="extra-notes">
+            <label for="extraDetails" id="extraNotesLabel"></label>
+            <textarea id="extraDetails" name="extraDetails"></textarea>
           </div>
 
-          <div class="contact-item">
-            <h3>Email</h3>
-            <p><a href="mailto:acasa@armonia.llc">acasa@armonia.llc</a></p>
+          <div class="validation-status" id="validationStatus"></div>
+
+          <div class="submit-actions">
+            <button type="button" class="btn btn-whatsapp" id="sendWhatsappBtn" disabled></button>
+            <button type="button" class="btn btn-email" id="sendEmailBtn" disabled></button>
           </div>
-        </div>
+        </form>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p class="footer-brand">
-        <strong>Armonia Land Life</strong> — armonia.llc • <a href="mailto:acasa@armonia.llc">acasa@armonia.llc</a>
-      </p>
-      <p class="footer-copy">
-        &copy; <span id="an-curent">2026</span> Armonia Land Life. Toate drepturile rezervate.
-      </p>
+  <footer>
+    <div class="container footer-grid">
+      <div id="footerLeft"></div>
+      <div id="footerRight"></div>
     </div>
   </footer>
 
-  <div class="gallery-modal" id="galerie-modal" role="dialog" aria-modal="true" aria-labelledby="galerie-titlu">
-    <div class="gallery-dialog">
-      <div class="gallery-header">
-        <h3 id="galerie-titlu">Galerie foto</h3>
-        <button type="button" class="btn" id="galerie-inchide">Închide</button>
-      </div>
-      <div class="gallery-stage">
-        <img id="galerie-img" src="" alt="" />
-      </div>
-      <div class="gallery-controls">
-        <div style="display:flex; gap:8px;">
-          <button type="button" class="btn" id="galerie-prev">← Anterior</button>
-          <button type="button" class="btn" id="galerie-next">Următor →</button>
+  <!-- Modal Detalii Proprietate + Player Audio -->
+  <div class="modal-backdrop" id="propertyModal" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-top">
+        <div class="audio-bar">
+          <button type="button" class="audio-toggle" id="audioToggleBtn">Pauză</button>
+          <span id="audioTrackLabel">Melodie 1 / 4</span>
         </div>
-        <span class="gallery-counter" id="galerie-contor">1 / 1</span>
+        <button type="button" class="modal-close" id="closeModalBtn">Închide &times;</button>
       </div>
+
+      <div id="modalContent"></div>
     </div>
   </div>
 
   <script>
-    const WHATSAPP_NUMBER = "40765521983";
-    const EMAIL_CONTACT = "acasa@armonia.llc";
-
-    const PROPRIETATI_FALLBACK = [
-      {
-        tip: "teren",
-        zona: "Șaru Dornei",
-        titlu: "Teren intravilan cu panoramă montană",
-        pret: "8 € / mp",
-        suprafata: "2.400 mp",
-        descriere: "Acces auto bun, curent și apă în apropiere. Potrivit pentru cabană sau casă de vacanță.",
-        imagini: [
-          "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80",
-          "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80"
-        ]
-      },
-      {
-        tip: "teren",
-        zona: "Panaci",
-        titlu: "Fâneață și margine de pădure în zonă liniștită",
-        pret: "1,5 € / mp",
-        suprafata: "12.000 mp",
-        descriere: "Loc retras, aer curat, acces 4x4, ideal pentru refugiu montan, apicultură sau investiție.",
-        imagini: [
-          "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80"
-        ]
-      },
-      {
-        tip: "casa",
-        zona: "Dorna Arini",
-        titlu: "Casă cu teren și priveliște spre munte",
-        pret: "68.000 €",
-        suprafata: "4.500 mp",
-        descriere: "Gospodărie cu acces facil pe tot parcursul anului și curte spațioasă.",
-        imagini: [
-          "https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=900&q=80"
-        ]
-      }
+    /* =====================================================================
+       1. CONFIGURARE CONTACT WHATSAPP (RO, CH, UK), EMAIL & AUDIO (4 MP3)
+       ===================================================================== */
+    const WHATSAPP_NUMBERS = [
+      { code: "RO", display: "+40 765 521 983", raw: "40765521983" },
+      { code: "CH", display: "+41 79 807 17 88", raw: "41798071788" },
+      { code: "UK", display: "+447888868706", raw: "447888868706" }
     ];
 
-    const listEl = document.getElementById("lista-proprietati");
-    const filterButtons = document.querySelectorAll(".filter-btn");
+    const CONTACT_EMAIL = "acasa@armonia.llc";
+    const EXCLUDED_COMMUNES = ["saru dornei", "șaru dornei", "panaci", "dorna arini"];
 
-    const modalEl = document.getElementById("galerie-modal");
-    const modalTitluEl = document.getElementById("galerie-titlu");
-    const modalImgEl = document.getElementById("galerie-img");
-    const modalContorEl = document.getElementById("galerie-contor");
-    const btnPrev = document.getElementById("galerie-prev");
-    const btnNext = document.getElementById("galerie-next");
-    const btnClose = document.getElementById("galerie-inchide");
+    const AUDIO_FILES = [
+      "teren-1.mp3",
+      "teren-2.mp3",
+      "teren-3.mp3",
+      "teren-4.mp3"
+    ];
+    const AUDIO_FOLDER = "./muzica/";
 
-    const btnMuzicaUnic = document.getElementById("buton-muzica-unic");
-    const playerUnic = new Audio("muzica/teren-1.mp3");
-    playerUnic.loop = true;
+    let currentTrackIndex = 0;
+    let fadeInterval = null;
+    const bgAudio = new Audio();
+    bgAudio.loop = true;
+    bgAudio.preload = "none";
 
-    btnMuzicaUnic.addEventListener("click", () => {
-      if (playerUnic.paused) {
-        playerUnic.play().then(() => {
-          btnMuzicaUnic.textContent = "Oprește muzica";
-        }).catch(() => {
-          btnMuzicaUnic.textContent = "Pornește muzica";
-        });
-      } else {
-        playerUnic.pause();
-        btnMuzicaUnic.textContent = "Pornește muzica";
-      }
-    });
+    function fadeInAudio(audioEl, targetVolume = 0.32, durationMs = 1400) {
+      if (fadeInterval) clearInterval(fadeInterval);
+      audioEl.volume = 0.02;
+      const steps = 20;
+      const stepTime = durationMs / steps;
+      const delta = (targetVolume - 0.02) / steps;
 
-    let toateProprietatile = [];
-    let filtruActiv = "toate";
-    let galerieImagini = [];
-    let galerieIndex = 0;
-
-    function etichetaTip(tip) {
-      if (tip === "teren") return "Teren";
-      if (tip === "casa") return "Casă";
-      return tip || "Proprietate";
+      fadeInterval = setInterval(() => {
+        if (audioEl.paused) {
+          clearInterval(fadeInterval);
+          return;
+        }
+        const nextVol = Math.min(targetVolume, audioEl.volume + delta);
+        audioEl.volume = nextVol;
+        if (nextVol >= targetVolume) {
+          clearInterval(fadeInterval);
+        }
+      }, stepTime);
     }
 
-    function actualizeazaSlideGalerie() {
-      if (!galerieImagini.length) return;
-      modalImgEl.src = galerieImagini[galerieIndex];
-      modalContorEl.textContent = `${galerieIndex + 1} / ${galerieImagini.length}`;
-      btnPrev.style.display = galerieImagini.length > 1 ? "inline-flex" : "none";
-      btnNext.style.display = galerieImagini.length > 1 ? "inline-flex" : "none";
-    }
+    function playNextPropertyTrack() {
+      const fileName = AUDIO_FILES[currentTrackIndex];
+      const trackNumber = currentTrackIndex + 1;
+      currentTrackIndex = (currentTrackIndex + 1) % AUDIO_FILES.length;
 
-    function deschideGalerie(prop) {
-      galerieImagini = Array.isArray(prop.imagini) && prop.imagini.length
-        ? prop.imagini
-        : (prop.imagine ? [prop.imagine] : []);
-      galerieIndex = 0;
+      bgAudio.pause();
+      bgAudio.src = `${AUDIO_FOLDER}${fileName}`;
+      bgAudio.currentTime = 0;
 
-      modalTitluEl.textContent = prop.titlu || "Galerie foto";
-      modalImgEl.alt = prop.titlu || "Poză teren";
-      actualizeazaSlideGalerie();
-      modalEl.classList.add("is-open");
-    }
+      bgAudio.onerror = () => {
+        if (bgAudio.src.includes("/muzica/")) {
+          bgAudio.onerror = null;
+          bgAudio.src = `./${fileName}`;
+          bgAudio.play().then(() => fadeInAudio(bgAudio, 0.32, 1400)).catch(() => {});
+        }
+      };
 
-    function inchideGalerie() {
-      modalEl.classList.remove("is-open");
-    }
+      const t = I18N[currentLang];
+      document.getElementById("audioTrackLabel").textContent =
+        `${t.audioTrack} ${trackNumber} / ${AUDIO_FILES.length}`;
 
-    btnPrev.addEventListener("click", () => {
-      galerieIndex = (galerieIndex - 1 + galerieImagini.length) % galerieImagini.length;
-      actualizeazaSlideGalerie();
-    });
-
-    btnNext.addEventListener("click", () => {
-      galerieIndex = (galerieIndex + 1) % galerieImagini.length;
-      actualizeazaSlideGalerie();
-    });
-
-    btnClose.addEventListener("click", inchideGalerie);
-    modalEl.addEventListener("click", (e) => {
-      if (e.target === modalEl) inchideGalerie();
-    });
-
-    document.addEventListener("keydown", (e) => {
-      if (!modalEl.classList.contains("is-open")) return;
-      if (e.key === "Escape") inchideGalerie();
-      if (e.key === "ArrowLeft" && galerieImagini.length > 1) {
-        galerieIndex = (galerieIndex - 1 + galerieImagini.length) % galerieImagini.length;
-        actualizeazaSlideGalerie();
-      }
-      if (e.key === "ArrowRight" && galerieImagini.length > 1) {
-        galerieIndex = (galerieIndex + 1) % galerieImagini.length;
-        actualizeazaSlideGalerie();
-      }
-    });
-
-    function randareProprietati() {
-      const filtrate =
-        filtruActiv === "toate"
-          ? toateProprietatile
-          : toateProprietatile.filter((item) => item.tip === filtruActiv);
-
-      if (!filtrate.length) {
-        listEl.innerHTML = "<p>Nu există proprietăți în această categorie momentan.</p>";
-        return;
-      }
-
-      listEl.innerHTML = filtrate
-        .map((prop, idx) => {
-          const poze = Array.isArray(prop.imagini) && prop.imagini.length
-            ? prop.imagini
-            : (prop.imagine ? [prop.imagine] : []);
-          const primaPoza = poze[0] || "";
-          const textWa = encodeURIComponent(
-            `Bună, mă interesează "${prop.titlu}" (${prop.zona} — ${prop.pret}). Îmi puteți oferi mai multe detalii?`
-          );
-          const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${textWa}`;
-
-          return `
-            <article class="property-card">
-              <div class="property-image-wrap" data-galerie-idx="${idx}" role="button" tabindex="0" aria-label="Vezi pozele pentru ${prop.titlu}">
-                <img class="property-image" src="${primaPoza}" alt="${prop.titlu}" loading="lazy" />
-                ${poze.length > 1 ? `<span class="property-photo-count">${poze.length} poze</span>` : ""}
-              </div>
-              <div class="property-body">
-                <div class="property-meta">
-                  <span class="property-badge">${etichetaTip(prop.tip)}</span>
-                  <span>${prop.zona || ""}</span>
-                </div>
-                <h3 class="property-title">${prop.titlu}</h3>
-                <div class="property-price">${prop.pret || ""}</div>
-                <p class="property-desc">${prop.descriere || ""}</p>
-                <div class="property-footer">
-                  <small>${prop.suprafata || ""}</small>
-                  <div class="property-actions">
-                    <button type="button" class="btn" data-galerie-btn="${idx}">Vezi poze</button>
-                    <a class="btn" href="${waUrl}" target="_blank" rel="noopener noreferrer">
-                      WhatsApp
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </article>
-          `;
+      bgAudio.play()
+        .then(() => {
+          fadeInAudio(bgAudio, 0.32, 1400);
+          document.getElementById("audioToggleBtn").textContent = t.audioPause;
         })
+        .catch(() => {
+          document.getElementById("audioToggleBtn").textContent = t.audioPlay;
+        });
+    }
+
+    function stopPropertyAudio() {
+      if (fadeInterval) clearInterval(fadeInterval);
+      bgAudio.pause();
+      bgAudio.currentTime = 0;
+    }
+
+    document.getElementById("audioToggleBtn").addEventListener("click", () => {
+      const t = I18N[currentLang];
+      if (bgAudio.paused) {
+        bgAudio.play()
+          .then(() => {
+            fadeInAudio(bgAudio, 0.32, 800);
+            document.getElementById("audioToggleBtn").textContent = t.audioPause;
+          })
+          .catch(() => {});
+      } else {
+        bgAudio.pause();
+        document.getElementById("audioToggleBtn").textContent = t.audioPlay;
+      }
+    });
+
+    function renderHeaderWhatsapps() {
+      const container = document.getElementById("headerWhatsapps");
+      container.innerHTML = WHATSAPP_NUMBERS
+        .map(
+          (w) => `
+          <a class="wa-pill" href="https://wa.me/${w.raw}" target="_blank" rel="noopener">
+            <span>WhatsApp ${w.code}:</span>
+            <span>${w.display}</span>
+          </a>
+        `
+        )
+        .join("");
+    }
+
+    /* =====================================================================
+       2. CONȚINUT MULTILINGV (RO, EN, FR, DE) — FIECARE PROPOZIȚIE PE ALINEAT
+       ===================================================================== */
+    const I18N = {
+      ro: {
+        badge: "Terenuri • Case • Apartamente • Vânzare • Închiriere • Concesiune",
+        heroTitle: "Proprietăți alese cu grijă în Vatra Dornei, în România și în destinații internaționale",
+        heroParagraphs: [
+          "<strong>Locuri</strong> pentru tine și cei dragi ai tăi, în <strong>zone de poveste la munte</strong>, în <strong>continuă dezvoltare</strong>, dar fără a li se tulbura <strong>frumusețea naturală</strong> — în <strong>Vatra Dornei</strong> și <strong>zonele învecinate</strong>.",
+          "Pentru dumneavoastră, putem identifica <strong>terenuri</strong>, <strong>case</strong> sau <strong>apartamente</strong> în județele: <strong>Iași</strong>, <strong>Suceava</strong>, <strong>Botoșani</strong>, <strong>Bistrița</strong>, <strong>Maramureș</strong>, <strong>Neamț</strong>, <strong>Harghita</strong>, în <strong>orașe</strong>, în <strong>destinații de vacanță</strong> sau în <strong>zone rurale</strong>.",
+          "Pentru dumneavoastră putem identifica <strong>terenuri</strong>, <strong>case</strong> sau <strong>apartamente</strong> în <strong>Grecia</strong>, <strong>Italia</strong>, <strong>Spania</strong>, <strong>Austria</strong>, <strong>Elveția</strong>, <strong>Marea Britanie</strong>, <strong>Germania</strong>, <strong>Țările Baltice</strong>, <strong>Serbia</strong>, <strong>Muntenegru</strong>, <strong>Macedonia de Nord</strong>, <strong>Bosnia-Herțegovina</strong>, <strong>Albania</strong> și <strong>Cipru</strong> în <strong>destinații de vacanță</strong> sau rezidențiale, cu ajutorul colaboratorilor noștri, și vă oferim <strong>asistență și suport</strong> pentru <strong>achiziții</strong> și ulterior pentru <strong>închiriere</strong>.",
+          "De asemenea pentru <strong>investitori</strong>, vă putem pune în legătură cu partenerii noștri din <strong>Dubai</strong>, pentru a discuta despre <strong>oportunitățile de investiții</strong> din <strong>Dubai</strong> sau <strong>țările arabe</strong>."
+        ],
+        navLinks: [
+          { href: "#proprietati", label: "Proprietăți" },
+          { href: "#adauga-proprietate", label: "Rubrică Vizitatori (Vânzare / Închiriere / Concesiune)" },
+          { href: "#servicii", label: "Acoperire & Investiții" },
+          { href: "#chestionar", label: "Chestionar" }
+        ],
+        ctaProperties: "Vezi proprietățile",
+        ctaVisitorForm: "Propune proprietate",
+        ctaQuestionnaire: "Completează chestionarul",
+        propSectionTitle: "Portofoliu de proprietăți",
+        propSectionSubtitle: [
+          "Explorăm <strong>terenuri</strong>, <strong>case</strong> și <strong>apartamente</strong> în regim de <strong>Vânzare</strong>, <strong>Închiriere</strong> (inclusiv <strong>închiriere pe termen lung</strong>) și <strong>Concesiune</strong>.",
+          "La deschiderea fiecărei proprietăți pornește automat câte o melodie din cele <strong>4 piese MP3</strong>."
+        ],
+        categoryRegimes: [
+          {
+            type: "teren",
+            title: "Terenuri",
+            desc: "Disponibile în regim de <strong>Vânzare</strong>, <strong>Închiriere</strong> și <strong>Concesiune</strong>."
+          },
+          {
+            type: "casa",
+            title: "Case & Închirieri",
+            desc: "Oferte de <strong>Vânzare</strong>, <strong>Închiriere</strong> (inclusiv <strong>închiriere pe termen lung</strong>) și <strong>Concesiune</strong>."
+          },
+          {
+            type: "apartament",
+            title: "Apartamente & Închirieri",
+            desc: "Oferte de <strong>Vânzare</strong>, <strong>Închiriere</strong> (inclusiv <strong>închiriere pe termen lung</strong>) și <strong>Concesiune</strong>."
+          }
+        ],
+        typeFilterLabel: "Filtrează după categorie:",
+        regimeFilterLabel: "Filtrează după regim:",
+        filterTypeAll: "Toate categoriile",
+        filterTypeLand: "Terenuri",
+        filterTypeHouse: "Case",
+        filterTypeApartment: "Apartamente",
+        filterRegimeAll: "Toate regimurile",
+        filterRegimeSale: "Vânzare",
+        filterRegimeRent: "Închiriere (inclusiv termen lung)",
+        filterRegimeConcession: "Concesiune",
+        typeLabels: {
+          teren: "Teren",
+          casa: "Casă",
+          apartament: "Apartament"
+        },
+        regimeLabels: {
+          vanzare: "Vânzare",
+          inchiriere: "Închiriere / Termen lung",
+          concesiune: "Concesiune"
+        },
+        viewDetails: "Vezi detalii",
+        inquireProperty: "Trimite pe WhatsApp",
+        closeModal: "Închide ×",
+        audioPause: "Pauză",
+        audioPlay: "Pornește muzica",
+        audioTrack: "Melodie",
+        emptyProperties: "Nu există proprietăți înregistrate pentru selecția curentă în acest moment.",
+        visitorSectionTitle: "Rubrică vizitatori — Oferă spre Vânzare, Închiriere sau Concesiune",
+        visitorSectionSubtitle: [
+          "Ai o proprietate de <strong>vânzare</strong>, <strong>închiriere pe termen lung</strong> sau <strong>concesiune</strong>?",
+          "Completează formularul scurt și trimite direct pe <strong>WhatsApp</strong> sau pe <strong>Email</strong> la <strong>acasa@armonia.llc</strong>."
+        ],
+        visitorRubricInfo: [
+          "<p><strong>Rubrică dedicată proprietarilor și vizitatorilor:</strong> poți transmite rapid detalii pentru <strong>Vânzare</strong>, <strong>Închiriere</strong> (inclusiv <strong>închiriere pe termen lung</strong>) sau <strong>Concesiune</strong>, fără să încărcăm pagina.</p>"
+        ],
+        lblVRegime: "Regimul ofertei",
+        lblVType: "Tipul proprietății",
+        lblVLocation: "Localitatea / Zona / Țara",
+        lblVArea: "Suprafața",
+        lblVPrice: "Preț / Chirie / Redevență",
+        lblVContact: "Contactul tău (WhatsApp / Telefon / Email)",
+        lblVNotes: "Detalii scurte (ex.: închiriere pe termen lung, utilități, stare)",
+        phVLocation: "Ex.: Vatra Dornei, Suceava, Grecia...",
+        phVArea: "Ex.: 850 mp, 120 mp utili...",
+        phVPrice: "Ex.: 450 €/lună termen lung, 65.000 €...",
+        phVContact: "Nume și număr / email de contact",
+        phVNotes: "Menționează dacă este închiriere pe termen lung sau alte detalii utile...",
+        visitorSendWa: "Trimite pe WhatsApp",
+        visitorSendEmail: "Trimite pe Email (acasa@armonia.llc)",
+        visitorNeedInfo: "Completează cel puțin localitatea și datele de contact înainte de trimitere.",
+        servicesSectionTitle: "Ariile noastre de acoperire și parteneriate",
+        servicesSectionSubtitle: [
+          "Oferim <strong>consultanță dedicată</strong> atât pentru achiziții personale, cât și pentru <strong>investiții imobiliare</strong>."
+        ],
+        coverageCards: [
+          {
+            title: "Vatra Dornei și zonele învecinate",
+            lines: [
+              "Selectăm proprietăți în <strong>Vatra Dornei</strong> și în <strong>zonele învecinate</strong> cu potențial ridicat și cadru natural autentic.",
+              "Ne concentrăm pe <strong>terenuri</strong>, <strong>case</strong> și <strong>apartamente</strong> bine poziționate pentru locuire, vacanță sau turism."
+            ]
+          },
+          {
+            title: "7 Județe din România",
+            lines: [
+              "Identificăm <strong>terenuri</strong>, <strong>case</strong> și <strong>apartamente</strong> în județele <strong>Iași</strong>, <strong>Suceava</strong>, <strong>Botoșani</strong>, <strong>Bistrița</strong>, <strong>Maramureș</strong>, <strong>Neamț</strong> și <strong>Harghita</strong>.",
+              "Acoperim atât <strong>orașele</strong>, cât și <strong>destinațiile de vacanță</strong> sau <strong>zonele rurale</strong>."
+            ]
+          },
+          {
+            title: "Destinații Europene & Mediteraneene",
+            lines: [
+              "Prin colaboratorii noștri locali, identificăm <strong>terenuri</strong>, <strong>case</strong> și <strong>apartamente</strong> în <strong>Grecia</strong>, <strong>Italia</strong>, <strong>Spania</strong>, <strong>Austria</strong>, <strong>Elveția</strong>, <strong>Marea Britanie</strong>, <strong>Germania</strong>, <strong>Țările Baltice</strong>, <strong>Serbia</strong>, <strong>Muntenegru</strong>, <strong>Macedonia de Nord</strong>, <strong>Bosnia-Herțegovina</strong>, <strong>Albania</strong> și <strong>Cipru</strong>.",
+              "Asigurăm <strong>asistență și suport complet</strong> atât la <strong>achiziție</strong>, cât și ulterior pentru <strong>închiriere</strong>."
+            ]
+          },
+          {
+            title: "Investiții în Dubai și țările arabe",
+            lines: [
+              "Punem <strong>investitorii</strong> în legătură directă cu partenerii noștri din <strong>Dubai</strong>.",
+              "Analizăm împreună <strong>oportunitățile de investiții</strong> din <strong>Dubai</strong> și din <strong>țările arabe</strong>."
+            ]
+          }
+        ],
+        quizSectionTitle: "Chestionar de identificare a proprietății dorite",
+        quizSectionSubtitle: [
+          "Selectează opțiunile care se potrivesc proiectului tău.",
+          "Pentru a activa trimiterea pe <strong>WhatsApp</strong> sau <strong>Email</strong>, este necesar să răspunzi la <strong>minim 3 întrebări</strong>."
+        ],
+        questions: [
+          {
+            id: "q1",
+            title: "1. Ce tip de proprietate te interesează?",
+            options: ["Teren", "Casă", "Apartament", "Proiect de investiție"]
+          },
+          {
+            id: "q2",
+            title: "2. Care este regimul dorit?",
+            options: ["Vânzare", "Închiriere (inclusiv termen lung)", "Concesiune"]
+          },
+          {
+            id: "q3",
+            title: "3. Care este zona preferată?",
+            options: [
+              "Vatra Dornei și zonele învecinate",
+              "Județele Iași, Suceava, Botoșani, Bistrița, Maramureș, Neamț, Harghita",
+              "Europa (Grecia, Italia, Spania, Austria, Elveția, Marea Britanie, Germania, Țările Baltice, Serbia, Muntenegru, Macedonia de Nord, Bosnia-Herțegovina, Albania, Cipru)",
+              "Dubai sau țările arabe (investiții)"
+            ]
+          },
+          {
+            id: "q4",
+            title: "4. Care este bugetul sau chiria estimativă?",
+            options: ["Sub 50.000 € / până la 500 €/lună", "50.000 € – 120.000 € / 500–1.000 €/lună", "120.000 € – 250.000 €", "Peste 250.000 €"]
+          },
+          {
+            id: "q5",
+            title: "5. Când dorești să finalizezi?",
+            options: ["În următoarele 30 de zile", "În 1 – 3 luni", "În 3 – 6 luni", "Prospectez piața în acest moment"]
+          }
+        ],
+        extraNotesLabel: "Detalii suplimentare (suprafață dorită, termen lung, utilități, localitate sau alte cerințe):",
+        extraNotesPlaceholder: "Scrie aici detalii utile pentru echipa noastră...",
+        statusMissing: (count) =>
+          `Ai răspuns la <strong>${count} din minim 3 întrebări</strong> necesare pentru a activa butoanele de trimitere.`,
+        statusReady: (count) =>
+          `Ai răspuns la <strong>${count} întrebări</strong> — poți trimite acum solicitarea pe <strong>WhatsApp</strong> sau <strong>Email</strong>.`,
+        sendWhatsapp: "Trimite pe WhatsApp",
+        sendEmail: "Trimite pe Email",
+        footerRight: [
+          "Acoperire: <strong>Vatra Dornei</strong>, <strong>România</strong>, <strong>Europa</strong> și <strong>Dubai</strong>.",
+          "Email: <a href='mailto:acasa@armonia.llc'>acasa@armonia.llc</a>."
+        ]
+      },
+
+      en: {
+        badge: "Land • Houses • Apartments • Sale • Rental • Concession",
+        heroTitle: "Carefully selected properties in Vatra Dornei, across Romania and in international destinations",
+        heroParagraphs: [
+          "<strong>Places</strong> for you and your loved ones, in <strong>storybook mountain areas</strong> in <strong>continuous development</strong>, without disturbing their <strong>natural beauty</strong> — in <strong>Vatra Dornei</strong> and the <strong>surrounding areas</strong>.",
+          "For you, we can identify <strong>land</strong>, <strong>houses</strong> or <strong>apartments</strong> in the counties of <strong>Iași</strong>, <strong>Suceava</strong>, <strong>Botoșani</strong>, <strong>Bistrița</strong>, <strong>Maramureș</strong>, <strong>Neamț</strong>, and <strong>Harghita</strong>, in <strong>cities</strong>, <strong>holiday destinations</strong> or <strong>rural areas</strong>.",
+          "For you, we can identify <strong>land</strong>, <strong>houses</strong> or <strong>apartments</strong> in <strong>Greece</strong>, <strong>Italy</strong>, <strong>Spain</strong>, <strong>Austria</strong>, <strong>Switzerland</strong>, the <strong>United Kingdom</strong>, <strong>Germany</strong>, the <strong>Baltic States</strong>, <strong>Serbia</strong>, <strong>Montenegro</strong>, <strong>North Macedonia</strong>, <strong>Bosnia and Herzegovina</strong>, <strong>Albania</strong> and <strong>Cyprus</strong> in <strong>holiday</strong> or residential destinations, with the help of our partners, and we provide <strong>assistance and support</strong> for <strong>purchases</strong> and subsequently for <strong>rental management</strong>.",
+          "Also for <strong>investors</strong>, we can connect you with our partners in <strong>Dubai</strong> to discuss <strong>investment opportunities</strong> in <strong>Dubai</strong> or the <strong>Arab countries</strong>."
+        ],
+        navLinks: [
+          { href: "#proprietati", label: "Properties" },
+          { href: "#adauga-proprietate", label: "Visitors Rubric (Sale / Rental / Concession)" },
+          { href: "#servicii", label: "Coverage & Investments" },
+          { href: "#chestionar", label: "Questionnaire" }
+        ],
+        ctaProperties: "View properties",
+        ctaVisitorForm: "Submit property",
+        ctaQuestionnaire: "Complete questionnaire",
+        propSectionTitle: "Property Portfolio",
+        propSectionSubtitle: [
+          "We feature <strong>land</strong>, <strong>houses</strong> and <strong>apartments</strong> for <strong>Sale</strong>, <strong>Rental</strong> (including <strong>long-term rental</strong>) and <strong>Concession</strong>.",
+          "Opening any property automatically plays one of our <strong>4 MP3 tracks</strong> in rotation."
+        ],
+        categoryRegimes: [
+          {
+            type: "teren",
+            title: "Land",
+            desc: "Available for <strong>Sale</strong>, <strong>Rental</strong> and <strong>Concession</strong>."
+          },
+          {
+            type: "casa",
+            title: "Houses & Rentals",
+            desc: "Offers for <strong>Sale</strong>, <strong>Rental</strong> (including <strong>long-term rental</strong>) and <strong>Concession</strong>."
+          },
+          {
+            type: "apartament",
+            title: "Apartments & Rentals",
+            desc: "Offers for <strong>Sale</strong>, <strong>Rental</strong> (including <strong>long-term rental</strong>) and <strong>Concession</strong>."
+          }
+        ],
+        typeFilterLabel: "Filter by category:",
+        regimeFilterLabel: "Filter by regime:",
+        filterTypeAll: "All categories",
+        filterTypeLand: "Land",
+        filterTypeHouse: "Houses",
+        filterTypeApartment: "Apartments",
+        filterRegimeAll: "All regimes",
+        filterRegimeSale: "Sale",
+        filterRegimeRent: "Rental (incl. long-term)",
+        filterRegimeConcession: "Concession",
+        typeLabels: {
+          teren: "Land",
+          casa: "House",
+          apartament: "Apartment"
+        },
+        regimeLabels: {
+          vanzare: "Sale",
+          inchiriere: "Rental / Long-term",
+          concesiune: "Concession"
+        },
+        viewDetails: "View details",
+        inquireProperty: "Send on WhatsApp",
+        closeModal: "Close ×",
+        audioPause: "Pause",
+        audioPlay: "Play music",
+        audioTrack: "Track",
+        emptyProperties: "No properties are listed for the current filter selection right now.",
+        visitorSectionTitle: "Visitors Rubric — Offer for Sale, Rental or Concession",
+        visitorSectionSubtitle: [
+          "Do you have a property for <strong>sale</strong>, <strong>long-term rental</strong> or <strong>concession</strong>?",
+          "Fill in the short form and send it directly via <strong>WhatsApp</strong> or <strong>Email</strong> to <strong>acasa@armonia.llc</strong>."
+        ],
+        visitorRubricInfo: [
+          "<p><strong>Dedicated rubric for owners and visitors:</strong> share key details for <strong>Sale</strong>, <strong>Rental</strong> (including <strong>long-term rental</strong>) or <strong>Concession</strong> without weighing down the page.</p>"
+        ],
+        lblVRegime: "Offer regime",
+        lblVType: "Property type",
+        lblVLocation: "Town / Area / Country",
+        lblVArea: "Surface area",
+        lblVPrice: "Price / Rent / Concession fee",
+        lblVContact: "Your contact (WhatsApp / Phone / Email)",
+        lblVNotes: "Short notes (e.g. long-term rental, utilities, condition)",
+        phVLocation: "E.g. Vatra Dornei, Suceava, Greece...",
+        phVArea: "E.g. 850 sqm, 120 sqm interior...",
+        phVPrice: "E.g. €450/mo long-term, €65,000...",
+        phVContact: "Name and WhatsApp / phone / email",
+        phVNotes: "Mention long-term rental or other useful details...",
+        visitorSendWa: "Send via WhatsApp",
+        visitorSendEmail: "Send via Email (acasa@armonia.llc)",
+        visitorNeedInfo: "Please fill in at least the location and your contact details before sending.",
+        servicesSectionTitle: "Our Coverage Areas & Partnerships",
+        servicesSectionSubtitle: [
+          "We provide <strong>dedicated advisory</strong> for both personal acquisitions and <strong>real estate investments</strong>."
+        ],
+        coverageCards: [
+          {
+            title: "Vatra Dornei & Surrounding Areas",
+            lines: [
+              "We select properties in <strong>Vatra Dornei</strong> and the <strong>surrounding areas</strong> with strong potential and authentic natural scenery.",
+              "We focus on well-positioned <strong>land</strong>, <strong>houses</strong> and <strong>apartments</strong> for living, holidays or tourism."
+            ]
+          },
+          {
+            title: "7 Counties in Romania",
+            lines: [
+              "We identify <strong>land</strong>, <strong>houses</strong> and <strong>apartments</strong> across <strong>Iași</strong>, <strong>Suceava</strong>, <strong>Botoșani</strong>, <strong>Bistrița</strong>, <strong>Maramureș</strong>, <strong>Neamț</strong> and <strong>Harghita</strong>.",
+              "We cover <strong>cities</strong>, <strong>holiday destinations</strong> and <strong>rural areas</strong>."
+            ]
+          },
+          {
+            title: "European & Mediterranean Destinations",
+            lines: [
+              "Through our local collaborators, we identify <strong>land</strong>, <strong>houses</strong> and <strong>apartments</strong> in <strong>Greece</strong>, <strong>Italy</strong>, <strong>Spain</strong>, <strong>Austria</strong>, <strong>Switzerland</strong>, the <strong>United Kingdom</strong>, <strong>Germany</strong>, the <strong>Baltic States</strong>, <strong>Serbia</strong>, <strong>Montenegro</strong>, <strong>North Macedonia</strong>, <strong>Bosnia and Herzegovina</strong>, <strong>Albania</strong> and <strong>Cyprus</strong>.",
+              "We provide <strong>full assistance and support</strong> during the <strong>purchase</strong> and afterwards for <strong>renting</strong>."
+            ]
+          },
+          {
+            title: "Investments in Dubai & Arab Countries",
+            lines: [
+              "We connect <strong>investors</strong> directly with our partners in <strong>Dubai</strong>.",
+              "Together we review <strong>investment opportunities</strong> in <strong>Dubai</strong> and the <strong>Arab countries</strong>."
+            ]
+          }
+        ],
+        quizSectionTitle: "Property Search Questionnaire",
+        quizSectionSubtitle: [
+          "Select the options that match your project.",
+          "To enable sending via <strong>WhatsApp</strong> or <strong>Email</strong>, please answer at least <strong>3 questions</strong>."
+        ],
+        questions: [
+          {
+            id: "q1",
+            title: "1. What type of property are you looking for?",
+            options: ["Land", "House", "Apartment", "Investment project"]
+          },
+          {
+            id: "q2",
+            title: "2. Which regime do you prefer?",
+            options: ["Sale", "Rental (incl. long-term)", "Concession"]
+          },
+          {
+            id: "q3",
+            title: "3. Which area do you prefer?",
+            options: [
+              "Vatra Dornei and surrounding areas",
+              "Iași, Suceava, Botoșani, Bistrița, Maramureș, Neamț, Harghita counties",
+              "Europe (Greece, Italy, Spain, Austria, Switzerland, UK, Germany, Baltic States, Serbia, Montenegro, North Macedonia, Bosnia and Herzegovina, Albania, Cyprus)",
+              "Dubai or Arab countries (investments)"
+            ]
+          },
+          {
+            id: "q4",
+            title: "4. What is your estimated budget or rent?",
+            options: ["Under €50,000 / up to €500/mo", "€50,000 – €120,000 / €500–€1,000/mo", "€120,000 – €250,000", "Over €250,000"]
+          },
+          {
+            id: "q5",
+            title: "5. When do you plan to proceed?",
+            options: ["Within 30 days", "In 1 – 3 months", "In 3 – 6 months", "Just exploring the market"]
+          }
+        ],
+        extraNotesLabel: "Additional details (desired surface, long-term rental, utilities, town or other requirements):",
+        extraNotesPlaceholder: "Write any helpful details for our team here...",
+        statusMissing: (count) =>
+          `You have answered <strong>${count} of the minimum 3 questions</strong> required to enable sending.`,
+        statusReady: (count) =>
+          `You have answered <strong>${count} questions</strong> — you can now send your request via <strong>WhatsApp</strong> or <strong>Email</strong>.`,
+        sendWhatsapp: "Send via WhatsApp",
+        sendEmail: "Send via Email",
+        footerRight: [
+          "Coverage: <strong>Vatra Dornei</strong>, <strong>Romania</strong>, <strong>Europe</strong> and <strong>Dubai</strong>.",
+          "Email: <a href='mailto:acasa@armonia.llc'>acasa@armonia.llc</a>."
+        ]
+      },
+
+      fr: {
+        badge: "Terrains • Maisons • Appartements • Vente • Location • Concession",
+        heroTitle: "Propriétés sélectionnées avec soin à Vatra Dornei, en Roumanie et à l'international",
+        heroParagraphs: [
+          "<strong>Des lieux</strong> pour vous et vos proches, dans des <strong>régions de montagne féeriques</strong> en <strong>plein développement</strong>, sans altérer leur <strong>beauté naturelle</strong> — à <strong>Vatra Dornei</strong> et dans les <strong>zones environnantes</strong>.",
+          "Pour vous, nous pouvons identifier des <strong>terrains</strong>, des <strong>maisons</strong> ou des <strong>appartements</strong> dans les départements de <strong>Iași</strong>, <strong>Suceava</strong>, <strong>Botoșani</strong>, <strong>Bistrița</strong>, <strong>Maramureș</strong>, <strong>Neamț</strong> et <strong>Harghita</strong>, en <strong>ville</strong>, dans des <strong>destinations de vacances</strong> ou en <strong>zone rurale</strong>.",
+          "Pour vous, nous pouvons identifier des <strong>terrains</strong>, des <strong>maisons</strong> ou des <strong>appartements</strong> en <strong>Grèce</strong>, en <strong>Italie</strong>, en <strong>Espagne</strong>, en <strong>Autriche</strong>, en <strong>Suisse</strong>, au <strong>Royaume-Uni</strong>, en <strong>Allemagne</strong>, dans les <strong>Pays baltes</strong>, en <strong>Serbie</strong>, au <strong>Monténégro</strong>, en <strong>Macédoine du Nord</strong>, en <strong>Bosnie-Herzégovine</strong>, en <strong>Albanie</strong> et à <strong>Chypre</strong> dans des <strong>destinations de vacances</strong> ou résidentielles, avec l'aide de nos collaborateurs, et nous offrons <strong>assistance et accompagnement</strong> pour l'<strong>achat</strong> puis pour la <strong>location</strong>.",
+          "Également pour les <strong>investisseurs</strong>, nous pouvons vous mettre en relation avec nos partenaires à <strong>Dubaï</strong> afin d'échanger sur les <strong>opportunités d'investissement</strong> à <strong>Dubaï</strong> ou dans les <strong>pays arabes</strong>."
+        ],
+        navLinks: [
+          { href: "#proprietati", label: "Propriétés" },
+          { href: "#adauga-proprietate", label: "Rubrique Visiteurs (Vente / Location / Concession)" },
+          { href: "#servicii", label: "Couverture & Investissements" },
+          { href: "#chestionar", label: "Questionnaire" }
+        ],
+        ctaProperties: "Voir les biens",
+        ctaVisitorForm: "Proposer un bien",
+        ctaQuestionnaire: "Remplir le questionnaire",
+        propSectionTitle: "Portefeuille de propriétés",
+        propSectionSubtitle: [
+          "Nous présentons des <strong>terrains</strong>, <strong>maisons</strong> et <strong>appartements</strong> en <strong>Vente</strong>, <strong>Location</strong> (y compris <strong>location longue durée</strong>) et <strong>Concession</strong>.",
+          "L'ouverture de chaque fiche lance automatiquement l'un de nos <strong>4 morceaux MP3</strong> en rotation."
+        ],
+        categoryRegimes: [
+          {
+            type: "teren",
+            title: "Terrains",
+            desc: "Disponibles en <strong>Vente</strong>, <strong>Location</strong> et <strong>Concession</strong>."
+          },
+          {
+            type: "casa",
+            title: "Maisons & Locations",
+            desc: "Offres en <strong>Vente</strong>, <strong>Location</strong> (y compris <strong>location longue durée</strong>) et <strong>Concession</strong>."
+          },
+          {
+            type: "apartament",
+            title: "Appartements & Locations",
+            desc: "Offres en <strong>Vente</strong>, <strong>Location</strong> (y compris <strong>location longue durée</strong>) et <strong>Concession</strong>."
+          }
+        ],
+        typeFilterLabel: "Filtrer par catégorie :",
+        regimeFilterLabel: "Filtrer par régime :",
+        filterTypeAll: "Toutes les catégories",
+        filterTypeLand: "Terrains",
+        filterTypeHouse: "Maisons",
+        filterTypeApartment: "Appartements",
+        filterRegimeAll: "Tous les régimes",
+        filterRegimeSale: "Vente",
+        filterRegimeRent: "Location (incl. longue durée)",
+        filterRegimeConcession: "Concession",
+        typeLabels: {
+          teren: "Terrain",
+          casa: "Maison",
+          apartament: "Appartement"
+        },
+        regimeLabels: {
+          vanzare: "Vente",
+          inchiriere: "Location / Longue durée",
+          concesiune: "Concession"
+        },
+        viewDetails: "Voir les détails",
+        inquireProperty: "Envoyer sur WhatsApp",
+        closeModal: "Fermer ×",
+        audioPause: "Pause",
+        audioPlay: "Lancer la musique",
+        audioTrack: "Piste",
+        emptyProperties: "Aucun bien disponible pour cette sélection pour le moment.",
+        visitorSectionTitle: "Rubrique visiteurs — Proposer à la Vente, Location ou Concession",
+        visitorSectionSubtitle: [
+          "Vous avez un bien à <strong>vendre</strong>, en <strong>location longue durée</strong> ou en <strong>concession</strong> ?",
+          "Remplissez le formulaire court et envoyez-le directement par <strong>WhatsApp</strong> ou par <strong>Email</strong> à <strong>acasa@armonia.llc</strong>."
+        ],
+        visitorRubricInfo: [
+          "<p><strong>Rubrique dédiée aux propriétaires et visiteurs :</strong> transmettez facilement les infos pour <strong>Vente</strong>, <strong>Location</strong> (y compris <strong>location longue durée</strong>) ou <strong>Concession</strong> sans alourdir la page.</p>"
+        ],
+        lblVRegime: "Régime de l'offre",
+        lblVType: "Type de bien",
+        lblVLocation: "Localité / Zone / Pays",
+        lblVArea: "Surface",
+        lblVPrice: "Prix / Loyer / Redevance",
+        lblVContact: "Votre contact (WhatsApp / Téléphone / Email)",
+        lblVNotes: "Brèves précisions (ex. : location longue durée, raccordements, état)",
+        phVLocation: "Ex. : Vatra Dornei, Suceava, Grèce...",
+        phVArea: "Ex. : 850 m², 120 m² habitables...",
+        phVPrice: "Ex. : 450 €/mois longue durée, 65 000 €...",
+        phVContact: "Nom et WhatsApp / téléphone / email",
+        phVNotes: "Précisez location longue durée ou autres détails utiles...",
+        visitorSendWa: "Envoyer sur WhatsApp",
+        visitorSendEmail: "Envoyer par Email (acasa@armonia.llc)",
+        visitorNeedInfo: "Veuillez indiquer au moins la localité et vos coordonnées avant l'envoi.",
+        servicesSectionTitle: "Nos zones d'intervention et partenariats",
+        servicesSectionSubtitle: [
+          "Nous offrons un <strong>conseil dédié</strong> pour les achats personnels et les <strong>investissements immobiliers</strong>."
+        ],
+        coverageCards: [
+          {
+            title: "Vatra Dornei et zones environnantes",
+            lines: [
+              "Nous sélectionnons des biens à <strong>Vatra Dornei</strong> et dans les <strong>zones environnantes</strong> à fort potentiel et au cadre naturel préservé.",
+              "Nous ciblons des <strong>terrains</strong>, <strong>maisons</strong> et <strong>appartements</strong> bien situés pour habiter, passer des vacances ou investir."
+            ]
+          },
+          {
+            title: "7 Départements en Roumanie",
+            lines: [
+              "Nous recherchons des <strong>terrains</strong>, <strong>maisons</strong> et <strong>appartements</strong> dans les départements de <strong>Iași</strong>, <strong>Suceava</strong>, <strong>Botoșani</strong>, <strong>Bistrița</strong>, <strong>Maramureș</strong>, <strong>Neamț</strong> et <strong>Harghita</strong>.",
+              "Nous couvrons les <strong>villes</strong>, les <strong>destinations de vacances</strong> et les <strong>zones rurales</strong>."
+            ]
+          },
+          {
+            title: "Destinations Européennes & Méditerranéennes",
+            lines: [
+              "Grâce à nos partenaires locaux, nous identifions des <strong>terrains</strong>, <strong>maisons</strong> et <strong>appartements</strong> en <strong>Grèce</strong>, <strong>Italie</strong>, <strong>Espagne</strong>, <strong>Autriche</strong>, <strong>Suisse</strong>, <strong>Royaume-Uni</strong>, <strong>Allemagne</strong>, dans les <strong>Pays baltes</strong>, en <strong>Serbie</strong>, au <strong>Monténégro</strong>, en <strong>Macédoine du Nord</strong>, en <strong>Bosnie-Herzégovine</strong>, en <strong>Albanie</strong> et à <strong>Chypre</strong>.",
+              "Nous assurons une <strong>assistance complète</strong> pour l'<strong>acquisition</strong> et ensuite pour la <strong>mise en location</strong>."
+            ]
+          },
+          {
+            title: "Investissements à Dubaï et dans les pays arabes",
+            lines: [
+              "Nous mettons les <strong>investisseurs</strong> en contact direct avec nos partenaires à <strong>Dubaï</strong>.",
+              "Nous étudions ensemble les <strong>opportunités d'investissement</strong> à <strong>Dubaï</strong> et dans les <strong>pays arabes</strong>."
+            ]
+          }
+        ],
+        quizSectionTitle: "Questionnaire de recherche immobilière",
+        quizSectionSubtitle: [
+          "Sélectionnez les options correspondant à votre projet.",
+          "Pour activer l'envoi par <strong>WhatsApp</strong> ou <strong>Email</strong>, veuillez répondre à au moins <strong>3 questions</strong>."
+        ],
+        questions: [
+          {
+            id: "q1",
+            title: "1. Quel type de bien recherchez-vous ?",
+            options: ["Terrain", "Maison", "Appartement", "Projet d'investissement"]
+          },
+          {
+            id: "q2",
+            title: "2. Quel régime préférez-vous ?",
+            options: ["Vente", "Location (incl. longue durée)", "Concession"]
+          },
+          {
+            id: "q3",
+            title: "3. Quelle zone préférez-vous ?",
+            options: [
+              "Vatra Dornei et zones environnantes",
+              "Départements Iași, Suceava, Botoșani, Bistrița, Maramureș, Neamț, Harghita",
+              "Europe (Grèce, Italie, Espagne, Autriche, Suisse, Royaume-Uni, Allemagne, Pays baltes, Serbie, Monténégro, Macédoine du Nord, Bosnie-Herzégovine, Albanie, Chypre)",
+              "Dubaï ou pays arabes (investissements)"
+            ]
+          },
+          {
+            id: "q4",
+            title: "4. Quel est votre budget ou loyer estimé ?",
+            options: ["Moins de 50 000 € / jusqu'à 500 €/mois", "50 000 € – 120 000 € / 500–1 000 €/mois", "120 000 € – 250 000 €", "Plus de 250 000 €"]
+          },
+          {
+            id: "q5",
+            title: "5. Quand souhaitez-vous concrétiser ?",
+            options: ["Sous 30 jours", "Dans 1 à 3 mois", "Dans 3 à 6 mois", "En phase d'exploration"]
+          }
+        ],
+        extraNotesLabel: "Détails supplémentaires (surface souhaitée, longue durée, raccordements, localité ou autres critères) :",
+        extraNotesPlaceholder: "Indiquez ici toute précision utile pour notre équipe...",
+        statusMissing: (count) =>
+          `Vous avez répondu à <strong>${count} sur un minimum de 3 questions</strong> requises pour activer l'envoi.`,
+        statusReady: (count) =>
+          `Vous avez répondu à <strong>${count} questions</strong> — vous pouvez maintenant envoyer votre demande via <strong>WhatsApp</strong> ou <strong>Email</strong>.`,
+        sendWhatsapp: "Envoyer sur WhatsApp",
+        sendEmail: "Envoyer par Email",
+        footerRight: [
+          "Couverture : <strong>Vatra Dornei</strong>, <strong>Roumanie</strong>, <strong>Europe</strong> et <strong>Dubaï</strong>.",
+          "Email : <a href='mailto:acasa@armonia.llc'>acasa@armonia.llc</a>."
+        ]
+      },
+
+      de: {
+        badge: "Grundstücke • Häuser • Wohnungen • Kauf • Miete • Konzession",
+        heroTitle: "Sorgfältig ausgewählte Immobilien in Vatra Dornei, in Rumänien und an internationalen Standorten",
+        heroParagraphs: [
+          "<strong>Orte</strong> für Sie und Ihre Liebsten, in <strong>märchenhaften Bergregionen</strong> in <strong>stetiger Entwicklung</strong>, ohne ihre <strong>natürliche Schönheit</strong> zu beeinträchtigen — in <strong>Vatra Dornei</strong> und den <strong>umliegenden Gebieten</strong>.",
+          "Für Sie können wir <strong>Grundstücke</strong>, <strong>Häuser</strong> oder <strong>Wohnungen</strong> in den Kreisen <strong>Iași</strong>, <strong>Suceava</strong>, <strong>Botoșani</strong>, <strong>Bistrița</strong>, <strong>Maramureș</strong>, <strong>Neamț</strong> und <strong>Harghita</strong>, in <strong>Städten</strong>, in <strong>Urlaubsregionen</strong> oder in <strong>ländlichen Gebieten</strong> finden.",
+          "Für Sie können wir mithilfe unserer Partner <strong>Grundstücke</strong>, <strong>Häuser</strong> oder <strong>Wohnungen</strong> in <strong>Griechenland</strong>, <strong>Italien</strong>, <strong>Spanien</strong>, <strong>Österreich</strong>, der <strong>Schweiz</strong>, <strong>Großbritannien</strong>, <strong>Deutschland</strong>, den <strong>Baltischen Staaten</strong>, <strong>Serbien</strong>, <strong>Montenegro</strong>, <strong>Nordmazedonien</strong>, <strong>Bosnien und Herzegowina</strong>, <strong>Albanien</strong> und <strong>Zypern</strong> in <strong>Urlaubs-</strong> oder Wohnregionen ermitteln und bieten <strong>Begleitung und Unterstützung</strong> beim <strong>Kauf</strong> sowie anschließend bei der <strong>Vermietung</strong>.",
+          "Ebenso verbinden wir <strong>Investoren</strong> mit unseren Partnern in <strong>Dubai</strong>, um <strong>Investitionsmöglichkeiten</strong> in <strong>Dubai</strong> oder den <strong>arabischen Ländern</strong> zu besprechen."
+        ],
+        navLinks: [
+          { href: "#proprietati", label: "Immobilien" },
+          { href: "#adauga-proprietate", label: "Besucher-Rubrik (Kauf / Miete / Konzession)" },
+          { href: "#servicii", label: "Regionen & Investments" },
+          { href: "#chestionar", label: "Fragebogen" }
+        ],
+        ctaProperties: "Immobilien ansehen",
+        ctaVisitorForm: "Immobilie anbieten",
+        ctaQuestionnaire: "Fragebogen ausfüllen",
+        propSectionTitle: "Immobilienportfolio",
+        propSectionSubtitle: [
+          "Wir zeigen <strong>Grundstücke</strong>, <strong>Häuser</strong> und <strong>Wohnungen</strong> zum <strong>Kauf</strong>, zur <strong>Miete</strong> (inklusive <strong>Langzeitmiete</strong>) und als <strong>Konzession</strong>.",
+          "Beim Öffnen einer Immobilie startet automatisch einer unserer <strong>4 MP3-Titel</strong> im Wechsel."
+        ],
+        categoryRegimes: [
+          {
+            type: "teren",
+            title: "Grundstücke",
+            desc: "Verfügbar für <strong>Kauf</strong>, <strong>Miete</strong> und <strong>Konzession</strong>."
+          },
+          {
+            type: "casa",
+            title: "Häuser & Vermietung",
+            desc: "Angebote für <strong>Kauf</strong>, <strong>Miete</strong> (inklusive <strong>Langzeitmiete</strong>) und <strong>Konzession</strong>."
+          },
+          {
+            type: "apartament",
+            title: "Wohnungen & Vermietung",
+            desc: "Angebote für <strong>Kauf</strong>, <strong>Miete</strong> (inklusive <strong>Langzeitmiete</strong>) und <strong>Konzession</strong>."
+          }
+        ],
+        typeFilterLabel: "Nach Kategorie filtern:",
+        regimeFilterLabel: "Nach Nutzungsart filtern:",
+        filterTypeAll: "Alle Kategorien",
+        filterTypeLand: "Grundstücke",
+        filterTypeHouse: "Häuser",
+        filterTypeApartment: "Wohnungen",
+        filterRegimeAll: "Alle Nutzungsarten",
+        filterRegimeSale: "Kauf / Verkauf",
+        filterRegimeRent: "Miete (inkl. Langzeit)",
+        filterRegimeConcession: "Konzession",
+        typeLabels: {
+          teren: "Grundstück",
+          casa: "Haus",
+          apartament: "Wohnung"
+        },
+        regimeLabels: {
+          vanzare: "Verkauf",
+          inchiriere: "Miete / Langzeit",
+          concesiune: "Konzession"
+        },
+        viewDetails: "Details ansehen",
+        inquireProperty: "Per WhatsApp senden",
+        closeModal: "Schließen ×",
+        audioPause: "Pause",
+        audioPlay: "Musik starten",
+        audioTrack: "Titel",
+        emptyProperties: "Für die aktuelle Auswahl sind derzeit keine Immobilien vorhanden.",
+        visitorSectionTitle: "Besucher-Rubrik — Für Verkauf, Miete oder Konzession anbieten",
+        visitorSectionSubtitle: [
+          "Haben Sie eine Immobilie zum <strong>Verkauf</strong>, zur <strong>Langzeitmiete</strong> oder als <strong>Konzession</strong>?",
+          "Füllen Sie das Kurzformular aus und senden Sie es direkt per <strong>WhatsApp</strong> oder <strong>E-Mail</strong> an <strong>acasa@armonia.llc</strong>."
+        ],
+        visitorRubricInfo: [
+          "<p><strong>Eigene Rubrik für Eigentümer und Besucher:</strong> senden Sie kompakte Angaben für <strong>Verkauf</strong>, <strong>Miete</strong> (inklusive <strong>Langzeitmiete</strong>) oder <strong>Konzession</strong>, ohne die Seite zu belasten.</p>"
+        ],
+        lblVRegime: "Angebotsart",
+        lblVType: "Immobilienart",
+        lblVLocation: "Ort / Region / Land",
+        lblVArea: "Fläche",
+        lblVPrice: "Preis / Miete / Gebühr",
+        lblVContact: "Ihr Kontakt (WhatsApp / Telefon / E-Mail)",
+        lblVNotes: "Kurzbeschreibung (z. B. Langzeitmiete, Anschlüsse, Zustand)",
+        phVLocation: "Z. B. Vatra Dornei, Suceava, Griechenland...",
+        phVArea: "Z. B. 850 m², 120 m² Wohnfläche...",
+        phVPrice: "Z. B. 450 €/Monat Langzeit, 65.000 €...",
+        phVContact: "Name und WhatsApp / Telefon / E-Mail",
+        phVNotes: "Langzeitmiete oder weitere wichtige Infos angeben...",
+        visitorSendWa: "Per WhatsApp senden",
+        visitorSendEmail: "Per E-Mail senden (acasa@armonia.llc)",
+        visitorNeedInfo: "Bitte geben Sie vor dem Senden mindestens Ort und Kontaktdaten an.",
+        servicesSectionTitle: "Unsere Regionen & Partnerschaften",
+        servicesSectionSubtitle: [
+          "Wir bieten <strong>persönliche Beratung</strong> sowohl für Eigennutzer als auch für <strong>Immobilieninvestoren</strong>."
+        ],
+        coverageCards: [
+          {
+            title: "Vatra Dornei & umliegende Gebiete",
+            lines: [
+              "Wir wählen Immobilien in <strong>Vatra Dornei</strong> und den <strong>umliegenden Gebieten</strong> mit hohem Potenzial und unberührter Natur aus.",
+              "Unser Fokus liegt auf gut gelegenen <strong>Grundstücken</strong>, <strong>Häusern</strong> und <strong>Wohnungen</strong> zum Wohnen, für Ferien oder Tourismus."
+            ]
+          },
+          {
+            title: "7 Kreise in Rumänien",
+            lines: [
+              "Wir finden <strong>Grundstücke</strong>, <strong>Häuser</strong> und <strong>Wohnungen</strong> in <strong>Iași</strong>, <strong>Suceava</strong>, <strong>Botoșani</strong>, <strong>Bistrița</strong>, <strong>Maramureș</strong>, <strong>Neamț</strong> und <strong>Harghita</strong>.",
+              "Wir decken <strong>Städte</strong>, <strong>Urlaubsorte</strong> und <strong>ländliche Regionen</strong> ab."
+            ]
+          },
+          {
+            title: "Europäische & Mittelmeer-Regionen",
+            lines: [
+              "Über unsere Partner vor Ort vermitteln wir <strong>Grundstücke</strong>, <strong>Häuser</strong> und <strong>Wohnungen</strong> in <strong>Griechenland</strong>, <strong>Italien</strong>, <strong>Spanien</strong>, <strong>Österreich</strong>, der <strong>Schweiz</strong>, <strong>Großbritannien</strong>, <strong>Deutschland</strong>, den <strong>Baltischen Staaten</strong>, <strong>Serbien</strong>, <strong>Montenegro</strong>, <strong>Nordmazedonien</strong>, <strong>Bosnien und Herzegowina</strong>, <strong>Albanien</strong> und <strong>Zypern</strong>.",
+              "Wir bieten <strong>umfassende Unterstützung</strong> beim <strong>Erwerb</strong> und anschließend bei der <strong>Vermietung</strong>."
+            ]
+          },
+          {
+            title: "Investments in Dubai & arabischen Ländern",
+            lines: [
+              "Wir bringen <strong>Investoren</strong> direkt mit unseren Partnern in <strong>Dubai</strong> zusammen.",
+              "Gemeinsam prüfen wir <strong>Investitionsmöglichkeiten</strong> in <strong>Dubai</strong> und den <strong>arabischen Ländern</strong>."
+            ]
+          }
+        ],
+        quizSectionTitle: "Fragebogen zur Immobiliensuche",
+        quizSectionSubtitle: [
+          "Wählen Sie die Optionen aus, die zu Ihrem Vorhaben passen.",
+          "Um den Versand per <strong>WhatsApp</strong> oder <strong>E-Mail</strong> zu aktivieren, beantworten Sie bitte mindestens <strong>3 Fragen</strong>."
+        ],
+        questions: [
+          {
+            id: "q1",
+            title: "1. Welche Art von Immobilie suchen Sie?",
+            options: ["Grundstück", "Haus", "Wohnung", "Investitionsprojekt"]
+          },
+          {
+            id: "q2",
+            title: "2. Welche Nutzungsart bevorzugen Sie?",
+            options: ["Kauf / Verkauf", "Miete (inkl. Langzeit)", "Konzession"]
+          },
+          {
+            id: "q3",
+            title: "3. Welche Region bevorzugen Sie?",
+            options: [
+              "Vatra Dornei und umliegende Gebiete",
+              "Kreise Iași, Suceava, Botoșani, Bistrița, Maramureș, Neamț, Harghita",
+              "Europa (Griechenland, Italien, Spanien, Österreich, Schweiz, Großbritannien, Deutschland, Baltikum, Serbien, Montenegro, Nordmazedonien, Bosnien und Herzegowina, Albanien, Zypern)",
+              "Dubai oder arabische Länder (Investments)"
+            ]
+          },
+          {
+            id: "q4",
+            title: "4. Wie hoch ist Ihr geschätztes Budget oder die Miete?",
+            options: ["Unter 50.000 € / bis 500 €/Monat", "50.000 € – 120.000 € / 500–1.000 €/Monat", "120.000 € – 250.000 €", "Über 250.000 €"]
+          },
+          {
+            id: "q5",
+            title: "5. Wann möchten Sie den Schritt umsetzen?",
+            options: ["Innerhalb von 30 Tagen", "In 1 – 3 Monaten", "In 3 – 6 Monaten", "Derzeit nur Marktübersicht"]
+          }
+        ],
+        extraNotesLabel: "Zusätzliche Angaben (gewünschte Fläche, Langzeitmiete, Anschlüsse, Ort oder weitere Wünsche):",
+        extraNotesPlaceholder: "Schreiben Sie hier weitere Details für unser Team...",
+        statusMissing: (count) =>
+          `Sie haben <strong>${count} von mindestens 3 erforderlichen Fragen</strong> beantwortet, um den Versand zu aktivieren.`,
+        statusReady: (count) =>
+          `Sie haben <strong>${count} Fragen</strong> beantwortet — Sie können Ihre Anfrage jetzt per <strong>WhatsApp</strong> oder <strong>E-Mail</strong> senden.`,
+        sendWhatsapp: "Per WhatsApp senden",
+        sendEmail: "Per E-Mail senden",
+        footerRight: [
+          "Regionen: <strong>Vatra Dornei</strong>, <strong>Rumänien</strong>, <strong>Europa</strong> und <strong>Dubai</strong>.",
+          "E-Mail: <a href='mailto:acasa@armonia.llc'>acasa@armonia.llc</a>."
+        ]
+      }
+    };
+
+    /* =====================================================================
+       3. GESTIONARE PROPRIETĂȚI DIN proprietati.json (TIP + REGIM)
+       ===================================================================== */
+    let currentLang = "ro";
+    let currentTypeFilter = "all";
+    let currentRegimeFilter = "all";
+    let allProperties = [];
+
+    function normalizeType(rawType = "") {
+      const val = String(rawType).toLowerCase();
+      if (val.includes("apart")) return "apartament";
+      if (val.includes("cas") || val.includes("vil") || val.includes("hous")) return "casa";
+      return "teren";
+    }
+
+    function normalizeRegime(rawRegime = "") {
+      const val = String(rawRegime).toLowerCase();
+      if (val.includes("conces")) return "concesiune";
+      if (val.includes("inchir") || val.includes("chir") || val.includes("rent") || val.includes("miet") || val.includes("locat")) {
+        return "inchiriere";
+      }
+      return "vanzare";
+    }
+
+    function isExcludedLocation(item) {
+      const haystack = `${item.localitate || ""} ${item.zona || ""} ${item.titlu || ""}`.toLowerCase();
+      return EXCLUDED_COMMUNES.some((commune) => haystack.includes(commune));
+    }
+
+    function sanitizeImages(item) {
+      const rawList = Array.isArray(item.poze)
+        ? item.poze
+        : Array.isArray(item.imagini)
+        ? item.imagini
+        : [];
+      const cleaned = rawList.filter(
+        (src) => src && !String(src).toLowerCase().endsWith("/d.jpg") && String(src).toLowerCase() !== "d.jpg"
+      );
+      return cleaned.length ? cleaned : ["./poze/Generic.jpg"];
+    }
+
+    async function loadProperties() {
+      try {
+        const response = await fetch("./proprietati.json", { cache: "no-store" });
+        if (!response.ok) throw new Error("Nu s-a putut încărca proprietati.json");
+        const data = await response.json();
+        const list = Array.isArray(data) ? data : Array.isArray(data.proprietati) ? data.proprietati : [];
+
+        allProperties = list
+          .filter((item) => !isExcludedLocation(item))
+          .map((item, idx) => ({
+            id: item.id || `prop-${idx + 1}`,
+            tip: normalizeType(item.tip || item.categorie),
+            regim: normalizeRegime(item.regim || item.tranzactie || item.status),
+            titlu: item.titlu || item.nume || `Proprietate #${idx + 1}`,
+            localitate: item.localitate || item.zona || "Vatra Dornei",
+            suprafata: item.suprafata || "",
+            pret: item.pret || "",
+            descriere: item.descriere || "",
+            poze: sanitizeImages(item)
+          }));
+      } catch (err) {
+        allProperties = [];
+      }
+      renderProperties();
+    }
+
+    function formatSentencesAsParagraphs(text) {
+      if (!text) return "";
+      const parts = String(text)
+        .split(/(?<=[.!?])\s+(?=[A-ZĂÂÎȘȚ])/)
+        .map((s) => s.trim())
+        .filter(Boolean);
+      return parts.map((line) => `<p>${line}</p>`).join("");
+    }
+
+    function renderCategoryRegimes() {
+      const t = I18N[currentLang];
+      const grid = document.getElementById("categoryRegimesGrid");
+      const regimes = ["vanzare", "inchiriere", "concesiune"];
+
+      grid.innerHTML = t.categoryRegimes
+        .map(
+          (cat) => `
+          <div class="regime-card">
+            <h3>${cat.title}</h3>
+            <p>${cat.desc}</p>
+            <div class="regime-pills">
+              ${regimes
+                .map(
+                  (reg) => `
+                  <button
+                    type="button"
+                    class="regime-pill-btn"
+                    data-quick-type="${cat.type}"
+                    data-quick-regime="${reg}"
+                  >
+                    ${t.regimeLabels[reg]}
+                  </button>
+                `
+                )
+                .join("")}
+            </div>
+          </div>
+        `
+        )
         .join("");
 
-      listEl.querySelectorAll("[data-galerie-idx], [data-galerie-btn]").forEach((el) => {
-        const deschideDupaIndex = () => {
-          const i = Number(el.dataset.galerieIdx ?? el.dataset.galerieBtn);
-          if (!Number.isNaN(i) && filtrate[i]) {
-            deschideGalerie(filtrate[i]);
-          }
-        };
-        el.addEventListener("click", deschideDupaIndex);
-        el.addEventListener("keydown", (e) => {
-          if (e.key === "Enter" || e.key === " ") {
-            e.preventDefault();
-            deschideDupaIndex();
-          }
+      grid.querySelectorAll("[data-quick-type]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          currentTypeFilter = btn.getAttribute("data-quick-type");
+          currentRegimeFilter = btn.getAttribute("data-quick-regime");
+          syncFilterButtons();
+          renderProperties();
         });
       });
     }
 
-    filterButtons.forEach((btn) => {
-      btn.addEventListener("click", () => {
-        filtruActiv = btn.dataset.filter;
-
-        filterButtons.forEach((b) => {
-          const isSelected = b === btn;
-          b.classList.toggle("is-active", isSelected);
-          b.setAttribute("aria-pressed", String(isSelected));
-        });
-
-        randareProprietati();
+    function syncFilterButtons() {
+      document.querySelectorAll("#typeFilterBar .filter-btn").forEach((b) => {
+        b.classList.toggle("active", b.getAttribute("data-type") === currentTypeFilter);
       });
-    });
-
-    fetch("./proprietati.json")
-      .then((res) => {
-        if (!res.ok) throw new Error("Nu s-a putut încărca proprietati.json");
-        return res.json();
-      })
-      .then((data) => {
-        toateProprietatile = Array.isArray(data) && data.length ? data : PROPRIETATI_FALLBACK;
-        randareProprietati();
-      })
-      .catch(() => {
-        toateProprietatile = PROPRIETATI_FALLBACK;
-        randareProprietati();
+      document.querySelectorAll("#regimeFilterBar .filter-btn").forEach((b) => {
+        b.classList.toggle("active", b.getAttribute("data-regime") === currentRegimeFilter);
       });
-
-    const formChestionar = document.getElementById("form-chestionar");
-    const detaliiInput = document.getElementById("detalii-chestionar");
-    const previzualizareEl = document.getElementById("previzualizare-raspuns");
-    const statusEl = document.getElementById("status-chestionar");
-    const btnWaChestionar = document.getElementById("trimite-whatsapp-chestionar");
-    const btnEmailChestionar = document.getElementById("trimite-email-chestionar");
-    const btnCopiazaChestionar = document.getElementById("copiaza-chestionar");
-
-    function colecteazaChestionar() {
-      const parti = [];
-      const intrebariLipsa = [];
-
-      for (let i = 1; i <= 9; i++) {
-        const bifate = Array.from(formChestionar.querySelectorAll(`input[name="q${i}"]:checked`)).map(
-          (el) => el.value
-        );
-        if (bifate.length === 0) {
-          intrebariLipsa.push(i);
-        } else {
-          parti.push(`${i}- ${bifate.join(", ")}`);
-        }
-      }
-
-      const codFormat = parti.join("; ");
-      const detalii = (detaliiInput.value || "").trim();
-      const mesajComplet = detalii
-        ? `Chestionar terenuri: ${codFormat}\n\nDetalii și întrebări: ${detalii}`
-        : `Chestionar terenuri: ${codFormat}`;
-
-      return {
-        valid: intrebariLipsa.length === 0,
-        intrebariLipsa,
-        codFormat,
-        mesajComplet
-      };
     }
 
-    function actualizeazaPrevizualizare() {
-      const stare = colecteazaChestionar();
-      if (!stare.codFormat) {
-        previzualizareEl.textContent =
-          "Format răspuns: selectează cel puțin o variantă la fiecare dintre cele 9 întrebări (ex: 1- a, c; 2-b; ...).";
+    function renderProperties() {
+      const t = I18N[currentLang];
+      const grid = document.getElementById("propertiesGrid");
+
+      const filtered = allProperties.filter((p) => {
+        const matchType = currentTypeFilter === "all" || p.tip === currentTypeFilter;
+        const matchRegime = currentRegimeFilter === "all" || p.regim === currentRegimeFilter;
+        return matchType && matchRegime;
+      });
+
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="info-card"><p>${t.emptyProperties}</p></div>`;
         return;
       }
-      const detalii = (detaliiInput.value || "").trim();
-      previzualizareEl.textContent = detalii
-        ? `Răspuns: ${stare.codFormat} | Detalii: ${detalii}`
-        : `Răspuns: ${stare.codFormat}`;
+
+      grid.innerHTML = filtered
+        .map(
+          (prop) => `
+          <article class="property-card">
+            <img
+              class="property-thumb"
+              src="${prop.poze[0]}"
+              alt="${prop.titlu}"
+              onerror="this.onerror=null;this.src='./poze/Generic.jpg';"
+            />
+            <div class="property-body">
+              <div class="badges-row">
+                <span class="property-tag">${t.typeLabels[prop.tip] || prop.tip}</span>
+                <span class="regime-tag">${t.regimeLabels[prop.regim] || prop.regim}</span>
+              </div>
+              <h3 class="property-title">${prop.titlu}</h3>
+              <p class="property-meta">
+                <strong>${prop.localitate}</strong>${prop.suprafata ? ` • <strong>${prop.suprafata}</strong>` : ""}
+              </p>
+              <div class="property-footer">
+                <span class="property-price">${prop.pret ? `<strong>${prop.pret}</strong>` : ""}</span>
+                <button type="button" class="btn btn-primary" data-open-id="${prop.id}">
+                  ${t.viewDetails}
+                </button>
+              </div>
+            </div>
+          </article>
+        `
+        )
+        .join("");
+
+      grid.querySelectorAll("[data-open-id]").forEach((btn) => {
+        btn.addEventListener("click", () => openPropertyModal(btn.getAttribute("data-open-id")));
+      });
     }
 
-    formChestionar.addEventListener("change", () => {
-      statusEl.textContent = "";
-      actualizeazaPrevizualizare();
+    function openPropertyModal(propId) {
+      const prop = allProperties.find((item) => String(item.id) === String(propId));
+      if (!prop) return;
+
+      const t = I18N[currentLang];
+      const waMessage = encodeURIComponent(
+        `Bună ziua (WhatsApp Armonia LLC)! Mă interesează proprietatea: ${prop.titlu} (${t.regimeLabels[prop.regim] || prop.regim}, ${prop.localitate}).`
+      );
+
+      const galleryHtml = prop.poze
+        .map(
+          (src, idx) => `
+          <img
+            src="${src}"
+            alt="${prop.titlu} - ${idx + 1}"
+            onerror="this.onerror=null;this.src='./poze/Generic.jpg';"
+          />
+        `
+        )
+        .join("");
+
+      const waButtonsHtml = WHATSAPP_NUMBERS
+        .map(
+          (w) => `
+          <a
+            class="btn btn-whatsapp"
+            href="https://wa.me/${w.raw}?text=${waMessage}"
+            target="_blank"
+            rel="noopener"
+          >
+            ${t.inquireProperty} (${w.code}: ${w.display})
+          </a>
+        `
+        )
+        .join("");
+
+      document.getElementById("modalContent").innerHTML = `
+        <div class="badges-row">
+          <span class="property-tag">${t.typeLabels[prop.tip] || prop.tip}</span>
+          <span class="regime-tag">${t.regimeLabels[prop.regim] || prop.regim}</span>
+        </div>
+        <h2 style="color: var(--primary); margin: 0.4rem 0 0.75rem;">${prop.titlu}</h2>
+        <p><strong>${prop.localitate}</strong>${prop.suprafata ? ` • <strong>${prop.suprafata}</strong>` : ""}${prop.pret ? ` • <strong>${prop.pret}</strong>` : ""}</p>
+        <div class="modal-gallery">${galleryHtml}</div>
+        <div>${formatSentencesAsParagraphs(prop.descriere)}</div>
+        <div style="margin-top: 1.25rem; display: flex; flex-wrap: wrap; gap: 0.65rem;">
+          ${waButtonsHtml}
+        </div>
+      `;
+
+      document.getElementById("propertyModal").classList.add("open");
+      playNextPropertyTrack();
+    }
+
+    function closePropertyModal() {
+      document.getElementById("propertyModal").classList.remove("open");
+      stopPropertyAudio();
+    }
+
+    document.getElementById("closeModalBtn").addEventListener("click", closePropertyModal);
+    document.getElementById("propertyModal").addEventListener("click", (e) => {
+      if (e.target.id === "propertyModal") closePropertyModal();
     });
 
-    detaliiInput.addEventListener("input", () => {
-      statusEl.textContent = "";
-      actualizeazaPrevizualizare();
-    });
+    /* =====================================================================
+       4. FORMULAR SCURT VIZITATORI (VÂNZARE / ÎNCHIRIERE / CONCESIUNE)
+       ===================================================================== */
+    function populateVisitorSelects() {
+      const t = I18N[currentLang];
+      const regimeSel = document.getElementById("vRegime");
+      const typeSel = document.getElementById("vType");
 
-    function valideazaSauAvertizeaza(stare) {
-      if (!stare.valid) {
-        statusEl.textContent = `Obligatoriu: alege minim o variantă la fiecare întrebare. Încă lipsesc întrebările: ${stare.intrebariLipsa.join(", ")}.`;
-        return false;
+      const prevRegime = regimeSel.value || "vanzare";
+      const prevType = typeSel.value || "teren";
+
+      regimeSel.innerHTML = `
+        <option value="vanzare">${t.regimeLabels.vanzare}</option>
+        <option value="inchiriere">${t.regimeLabels.inchiriere}</option>
+        <option value="concesiune">${t.regimeLabels.concesiune}</option>
+      `;
+      regimeSel.value = prevRegime;
+
+      typeSel.innerHTML = `
+        <option value="teren">${t.typeLabels.teren}</option>
+        <option value="casa">${t.typeLabels.casa}</option>
+        <option value="apartament">${t.typeLabels.apartament}</option>
+      `;
+      typeSel.value = prevType;
+    }
+
+    function buildVisitorSubmissionText() {
+      const t = I18N[currentLang];
+      const regimeVal = document.getElementById("vRegime").value;
+      const typeVal = document.getElementById("vType").value;
+      const location = document.getElementById("vLocation").value.trim();
+      const area = document.getElementById("vArea").value.trim();
+      const price = document.getElementById("vPrice").value.trim();
+      const contact = document.getElementById("vContact").value.trim();
+      const notes = document.getElementById("vNotes").value.trim();
+
+      if (!location || !contact) {
+        alert(t.visitorNeedInfo);
+        return null;
       }
-      return true;
+
+      return [
+        "Propunere proprietate de la vizitator — Armonia LLC",
+        `Regim: ${t.regimeLabels[regimeVal] || regimeVal}`,
+        `Tip: ${t.typeLabels[typeVal] || typeVal}`,
+        `Localitate / Zonă / Țară: ${location}`,
+        area ? `Suprafață: ${area}` : "",
+        price ? `Preț / Chirie / Redevență: ${price}` : "",
+        `Contact: ${contact}`,
+        notes ? `Detalii: ${notes}` : ""
+      ]
+        .filter(Boolean)
+        .join("\n");
     }
 
-    btnWaChestionar.addEventListener("click", () => {
-      const stare = colecteazaChestionar();
-      if (!valideazaSauAvertizeaza(stare)) return;
-      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(stare.mesajComplet)}`;
-      window.open(url, "_blank", "noopener,noreferrer");
-      statusEl.textContent = "S-a deschis WhatsApp cu răspunsul pregătit.";
+    document.getElementById("visitorSendWaBtn").addEventListener("click", () => {
+      const msg = buildVisitorSubmissionText();
+      if (!msg) return;
+      window.open(`https://wa.me/${WHATSAPP_NUMBERS[0].raw}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
     });
 
-    btnEmailChestionar.addEventListener("click", () => {
-      const stare = colecteazaChestionar();
-      if (!valideazaSauAvertizeaza(stare)) return;
-      const subject = encodeURIComponent("Chestionar terenuri — Armonia Land Life");
-      const body = encodeURIComponent(stare.mesajComplet);
-      window.location.href = `mailto:${EMAIL_CONTACT}?subject=${subject}&body=${body}`;
-      statusEl.textContent = "S-a deschis aplicația de email cu răspunsul pregătit.";
+    document.getElementById("visitorSendEmailBtn").addEventListener("click", () => {
+      const msg = buildVisitorSubmissionText();
+      if (!msg) return;
+      const subject = encodeURIComponent("Propunere proprietate vizitator — Armonia LLC");
+      window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${encodeURIComponent(msg)}`;
     });
 
-    btnCopiazaChestionar.addEventListener("click", async () => {
-      const stare = colecteazaChestionar();
-      if (!valideazaSauAvertizeaza(stare)) return;
-      try {
-        await navigator.clipboard.writeText(stare.mesajComplet);
-        statusEl.textContent = "Răspunsul a fost copiat. Îl poți lipi prin SMS, WhatsApp sau Email.";
-      } catch {
-        statusEl.textContent = stare.mesajComplet;
+    /* =====================================================================
+       5. CHESTIONAR — MINIM 3 ÎNTREBĂRI RĂSPUNSE & FĂRĂ BUTON DE COPIERE
+       ===================================================================== */
+    function renderQuestionnaire() {
+      const t = I18N[currentLang];
+      const container = document.getElementById("questionsContainer");
+
+      container.innerHTML = t.questions
+        .map(
+          (q) => `
+          <div class="question-block" data-question-id="${q.id}">
+            <div class="question-title">${q.title}</div>
+            <div class="options-list">
+              ${q.options
+                .map(
+                  (opt) => `
+                  <label class="option-item">
+                    <input type="checkbox" name="${q.id}" value="${opt}" />
+                    <span>${opt}</span>
+                  </label>
+                `
+                )
+                .join("")}
+            </div>
+          </div>
+        `
+        )
+        .join("");
+
+      container.querySelectorAll("input[type='checkbox']").forEach((checkbox) => {
+        checkbox.addEventListener("change", updateQuestionnaireState);
+      });
+
+      updateQuestionnaireState();
+    }
+
+    function getAnsweredQuestionsData() {
+      const t = I18N[currentLang];
+      const answered = [];
+
+      t.questions.forEach((q) => {
+        const checked = Array.from(
+          document.querySelectorAll(`input[name="${q.id}"]:checked`)
+        ).map((el) => el.value);
+
+        if (checked.length > 0) {
+          answered.push({
+            question: q.title,
+            answers: checked
+          });
+        }
+      });
+
+      return answered;
+    }
+
+    function updateQuestionnaireState() {
+      const t = I18N[currentLang];
+      const answered = getAnsweredQuestionsData();
+      const count = answered.length;
+      const isValid = count >= 3;
+
+      const statusBox = document.getElementById("validationStatus");
+      statusBox.classList.toggle("valid", isValid);
+      statusBox.innerHTML = isValid ? t.statusReady(count) : t.statusMissing(count);
+
+      document.getElementById("sendWhatsappBtn").disabled = !isValid;
+      document.getElementById("sendEmailBtn").disabled = !isValid;
+    }
+
+    function buildQuestionnaireMessage() {
+      const answered = getAnsweredQuestionsData();
+      const notes = document.getElementById("extraDetails").value.trim();
+
+      const lines = [
+        "Solicitare proprietate — Armonia LLC",
+        "",
+        ...answered.map((item) => `${item.question}\n- ${item.answers.join(", ")}`)
+      ];
+
+      if (notes) {
+        lines.push("", `Detalii suplimentare:\n${notes}`);
       }
+
+      return lines.join("\n");
+    }
+
+    document.getElementById("sendWhatsappBtn").addEventListener("click", () => {
+      if (getAnsweredQuestionsData().length < 3) return;
+      const text = encodeURIComponent(buildQuestionnaireMessage());
+      window.open(`https://wa.me/${WHATSAPP_NUMBERS[0].raw}?text=${text}`, "_blank", "noopener");
     });
 
-    const anEl = document.getElementById("an-curent");
-    if (anEl) {
-      anEl.textContent = String(new Date().getFullYear());
+    document.getElementById("sendEmailBtn").addEventListener("click", () => {
+      if (getAnsweredQuestionsData().length < 3) return;
+      const subject = encodeURIComponent("Solicitare proprietate — Armonia LLC");
+      const body = encodeURIComponent(buildQuestionnaireMessage());
+      window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
+    });
+
+    /* =====================================================================
+       6. RANDARE INTERFAȚĂ ȘI SCHIMBARE LIMBĂ
+       ===================================================================== */
+    function renderFooterWhatsapps() {
+      const waLinks = WHATSAPP_NUMBERS
+        .map((w) => `${w.code}: <a href="https://wa.me/${w.raw}" target="_blank" rel="noopener">${w.display}</a>`)
+        .join(" | ");
+
+      document.getElementById("footerLeft").innerHTML = `
+        <p><strong>Armonia LLC</strong> — Consultanță și identificare proprietăți.</p>
+        <p>WhatsApp: ${waLinks}.</p>
+      `;
     }
+
+    function applyLanguage(lang) {
+      currentLang = I18N[lang] ? lang : "ro";
+      document.documentElement.lang = currentLang;
+
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        btn.classList.toggle("active", btn.getAttribute("data-lang") === currentLang);
+      });
+
+      const t = I18N[currentLang];
+      document.getElementById("quickNav").innerHTML = t.navLinks
+        .map((item) => `<a href="${item.href}">${item.label}</a>`)
+        .join("");
+
+      document.getElementById("heroBadge").textContent = t.badge;
+      document.getElementById("heroTitle").textContent = t.heroTitle;
+      document.getElementById("heroCopy").innerHTML = t.heroParagraphs.map((p) => `<p>${p}</p>`).join("");
+      document.getElementById("ctaProperties").textContent = t.ctaProperties;
+      document.getElementById("ctaVisitorForm").textContent = t.ctaVisitorForm;
+      document.getElementById("ctaQuestionnaire").textContent = t.ctaQuestionnaire;
+
+      document.getElementById("propSectionTitle").textContent = t.propSectionTitle;
+      document.getElementById("propSectionSubtitle").innerHTML = t.propSectionSubtitle.map((p) => `<p>${p}</p>`).join("");
+
+      document.getElementById("typeFilterLabel").textContent = t.typeFilterLabel;
+      document.getElementById("regimeFilterLabel").textContent = t.regimeFilterLabel;
+      document.getElementById("filterTypeAll").textContent = t.filterTypeAll;
+      document.getElementById("filterTypeLand").textContent = t.filterTypeLand;
+      document.getElementById("filterTypeHouse").textContent = t.filterTypeHouse;
+      document.getElementById("filterTypeApartment").textContent = t.filterTypeApartment;
+
+      document.getElementById("filterRegimeAll").textContent = t.filterRegimeAll;
+      document.getElementById("filterRegimeSale").textContent = t.filterRegimeSale;
+      document.getElementById("filterRegimeRent").textContent = t.filterRegimeRent;
+      document.getElementById("filterRegimeConcession").textContent = t.filterRegimeConcession;
+
+      document.getElementById("visitorSectionTitle").textContent = t.visitorSectionTitle;
+      document.getElementById("visitorSectionSubtitle").innerHTML = t.visitorSectionSubtitle.map((p) => `<p>${p}</p>`).join("");
+      document.getElementById("visitorRubricInfo").innerHTML = t.visitorRubricInfo.join("");
+      document.getElementById("lblVRegime").textContent = t.lblVRegime;
+      document.getElementById("lblVType").textContent = t.lblVType;
+      document.getElementById("lblVLocation").textContent = t.lblVLocation;
+      document.getElementById("lblVArea").textContent = t.lblVArea;
+      document.getElementById("lblVPrice").textContent = t.lblVPrice;
+      document.getElementById("lblVContact").textContent = t.lblVContact;
+      document.getElementById("lblVNotes").textContent = t.lblVNotes;
+      document.getElementById("vLocation").placeholder = t.phVLocation;
+      document.getElementById("vArea").placeholder = t.phVArea;
+      document.getElementById("vPrice").placeholder = t.phVPrice;
+      document.getElementById("vContact").placeholder = t.phVContact;
+      document.getElementById("vNotes").placeholder = t.phVNotes;
+      document.getElementById("visitorSendWaBtn").textContent = t.visitorSendWa;
+      document.getElementById("visitorSendEmailBtn").textContent = t.visitorSendEmail;
+
+      document.getElementById("servicesSectionTitle").textContent = t.servicesSectionTitle;
+      document.getElementById("servicesSectionSubtitle").innerHTML = t.servicesSectionSubtitle.map((p) => `<p>${p}</p>`).join("");
+      document.getElementById("coverageGrid").innerHTML = t.coverageCards
+        .map(
+          (card) => `
+          <div class="info-card">
+            <h3>${card.title}</h3>
+            ${card.lines.map((line) => `<p>${line}</p>`).join("")}
+          </div>
+        `
+        )
+        .join("");
+
+      document.getElementById("quizSectionTitle").textContent = t.quizSectionTitle;
+      document.getElementById("quizSectionSubtitle").innerHTML = t.quizSectionSubtitle.map((p) => `<p>${p}</p>`).join("");
+      document.getElementById("extraNotesLabel").textContent = t.extraNotesLabel;
+      document.getElementById("extraDetails").placeholder = t.extraNotesPlaceholder;
+      document.getElementById("sendWhatsappBtn").textContent = t.sendWhatsapp;
+      document.getElementById("sendEmailBtn").textContent = t.sendEmail;
+      document.getElementById("closeModalBtn").textContent = t.closeModal;
+
+      renderFooterWhatsapps();
+      document.getElementById("footerRight").innerHTML = t.footerRight.map((p) => `<p>${p}</p>`).join("");
+
+      populateVisitorSelects();
+      renderCategoryRegimes();
+      renderProperties();
+      renderQuestionnaire();
+    }
+
+    document.querySelectorAll(".lang-btn").forEach((btn) => {
+      btn.addEventListener("click", () => applyLanguage(btn.getAttribute("data-lang")));
+    });
+
+    document.querySelectorAll("#typeFilterBar .filter-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        currentTypeFilter = btn.getAttribute("data-type");
+        syncFilterButtons();
+        renderProperties();
+      });
+    });
+
+    document.querySelectorAll("#regimeFilterBar .filter-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        currentRegimeFilter = btn.getAttribute("data-regime");
+        syncFilterButtons();
+        renderProperties();
+      });
+    });
+
+    // Inițializare
+    renderHeaderWhatsapps();
+    applyLanguage("ro");
+    loadProperties();
   </script>
 </body>
 </html>
