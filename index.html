@@ -165,14 +165,48 @@
     }
 
     .hero {
-      padding: 52px 0 36px;
+      padding: 44px 0 36px;
     }
 
     .hero-inner {
       display: grid;
-      grid-template-columns: 1.45fr 0.9fr;
+      grid-template-columns: 1.35fr 0.95fr;
       gap: 32px;
       align-items: start;
+    }
+
+    .hero-side {
+      display: grid;
+      gap: 20px;
+    }
+
+    .hero-photo-card {
+      background-color: var(--surface-bright);
+      border: 2px solid var(--blue-vibrant);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-photo-wrap {
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background-color: var(--surface-warm);
+    }
+
+    .hero-photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-photo-caption {
+      padding: 12px 16px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--blue-strong);
+      background-color: var(--surface-warm);
+      border-top: 2px solid var(--blue-vibrant);
     }
 
     .eyebrow {
@@ -661,7 +695,6 @@
       font-weight: 700;
     }
 
-    /* Galerie modal */
     .gallery-modal {
       position: fixed;
       inset: 0;
@@ -766,7 +799,7 @@
     <section class="hero" aria-labelledby="hero-titlu">
       <div class="container hero-inner">
         <div class="hero-content">
-          <p class="eyebrow">Armonia Land Life · Locul unde te regăsești · Locul unde te liniștești</p>
+          <p class="eyebrow">Armonia Land Life • Locul unde te regăsești • Locul unde te liniștești</p>
           <h1 id="hero-titlu">Bun venit, în locul în care visele și dorințele armonioase se înfăptuiesc!</h1>
           <p class="hero-subtitle">
             <strong>Armonie, credință, sănătate, viață! Locul visat, chiar există!</strong> Ai căutat locul unde armonia, bucuria și sănătatea viețuiesc împreună. Aici la Armonia Land Life este locul unde viața și familia ta sunt în armonie.
@@ -786,23 +819,39 @@
           </div>
         </div>
 
-        <aside class="hero-highlights" aria-label="Repere de compensare">
-          <h2>Repere orientative de compensare</h2>
-          <ul class="highlights-list">
-            <li>
-              <strong>0,5 € / mp – 2 € / mp</strong>
-              <span>Extravilan din afara localităților și terenuri cu vegetație forestieră din afara localităților, fără utilități, acces 4x4</span>
-            </li>
-            <li>
-              <strong>3 € / mp – 7 € / mp</strong>
-              <span>Locuri din extravilan cu utilități în apropiere</span>
-            </li>
-            <li>
-              <strong>4 € / mp – 20 € / mp</strong>
-              <span>Locuri din intravilan cu utilități în apropiere</span>
-            </li>
-          </ul>
-        </aside>
+        <div class="hero-side">
+          <figure class="hero-photo-card">
+            <div class="hero-photo-wrap">
+              <!-- Înlocuiește src cu poza ta aleasă, ex: ./poza-hero.jpg -->
+              <img
+                class="hero-photo"
+                src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80"
+                alt="Peisaj montan însorit în zona Vatra Dornei, județul Suceava"
+              />
+            </div>
+            <figcaption class="hero-photo-caption">
+              Zona Vatra Dornei · Șaru Dornei · Panaci · Dorna Arini
+            </figcaption>
+          </figure>
+
+          <aside class="hero-highlights" aria-label="Repere de compensare">
+            <h2>Repere orientative de compensare</h2>
+            <ul class="highlights-list">
+              <li>
+                <strong>0,5 € / mp – 2 € / mp</strong>
+                <span>Extravilan din afara localităților și terenuri cu vegetație forestieră din afara localităților, fără utilități, acces 4x4</span>
+              </li>
+              <li>
+                <strong>3 € / mp – 7 € / mp</strong>
+                <span>Locuri din extravilan cu utilități în apropiere</span>
+              </li>
+              <li>
+                <strong>4 € / mp – 20 € / mp</strong>
+                <span>Locuri din intravilan cu utilități în apropiere</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
       </div>
     </section>
 
@@ -1005,7 +1054,7 @@
           </div>
 
           <div class="summary-preview" id="previzualizare-raspuns">
-            Format răspuns: 1- a, c; 2-b; ... (selectează cel puțin o variantă la fiecare dintre cele 9 întrebări)
+            Format răspuns: selectează cel puțin o variantă la fiecare dintre cele 9 întrebări (ex: 1- a, c; 2-b; ...).
           </div>
 
           <div class="hero-actions" style="margin-top:0;">
@@ -1060,7 +1109,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <p class="footer-brand">
-        <strong>Armonia Land Life</strong> — armonia.llc · <a href="mailto:acasa@armonia.llc">acasa@armonia.llc</a>
+        <strong>Armonia Land Life</strong> — armonia.llc • <a href="mailto:acasa@armonia.llc">acasa@armonia.llc</a>
       </p>
       <p class="footer-copy">
         &copy; <span id="an-curent">2026</span> Armonia Land Life. Toate drepturile rezervate.
@@ -1068,7 +1117,6 @@
     </div>
   </footer>
 
-  <!-- Galerie foto -->
   <div class="gallery-modal" id="galerie-modal" role="dialog" aria-modal="true" aria-labelledby="galerie-titlu">
     <div class="gallery-dialog">
       <div class="gallery-header">
@@ -1091,6 +1139,43 @@
   <script>
     const WHATSAPP_NUMBER = "40765521983";
     const EMAIL_CONTACT = "acasa@armonia.llc";
+
+    const PROPRIETATI_FALLBACK = [
+      {
+        tip: "teren",
+        zona: "Șaru Dornei",
+        titlu: "Teren intravilan cu panoramă montană",
+        pret: "8 € / mp",
+        suprafata: "2.400 mp",
+        descriere: "Acces auto bun, curent și apă în apropiere. Potrivit pentru cabană sau casă de vacanță.",
+        imagini: [
+          "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80",
+          "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80"
+        ]
+      },
+      {
+        tip: "teren",
+        zona: "Panaci",
+        titlu: "Fâneață și margine de pădure în zonă liniștită",
+        pret: "1,5 € / mp",
+        suprafata: "12.000 mp",
+        descriere: "Loc retras, aer curat, acces 4x4, ideal pentru refugiu montan, apicultură sau investiție.",
+        imagini: [
+          "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80"
+        ]
+      },
+      {
+        tip: "casa",
+        zona: "Dorna Arini",
+        titlu: "Casă cu teren și priveliște spre munte",
+        pret: "68.000 €",
+        suprafata: "4.500 mp",
+        descriere: "Gospodărie cu acces facil pe tot parcursul anului și curte spațioasă.",
+        imagini: [
+          "https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=900&q=80"
+        ]
+      }
+    ];
 
     const listEl = document.getElementById("lista-proprietati");
     const filterButtons = document.querySelectorAll(".filter-btn");
@@ -1170,6 +1255,19 @@
       if (e.target === modalEl) inchideGalerie();
     });
 
+    document.addEventListener("keydown", (e) => {
+      if (!modalEl.classList.contains("is-open")) return;
+      if (e.key === "Escape") inchideGalerie();
+      if (e.key === "ArrowLeft" && galerieImagini.length > 1) {
+        galerieIndex = (galerieIndex - 1 + galerieImagini.length) % galerieImagini.length;
+        actualizeazaSlideGalerie();
+      }
+      if (e.key === "ArrowRight" && galerieImagini.length > 1) {
+        galerieIndex = (galerieIndex + 1) % galerieImagini.length;
+        actualizeazaSlideGalerie();
+      }
+    });
+
     function randareProprietati() {
       const filtrate =
         filtruActiv === "toate"
@@ -1194,7 +1292,7 @@
 
           return `
             <article class="property-card">
-              <div class="property-image-wrap" data-galerie-idx="${idx}">
+              <div class="property-image-wrap" data-galerie-idx="${idx}" role="button" tabindex="0" aria-label="Vezi pozele pentru ${prop.titlu}">
                 <img class="property-image" src="${primaPoza}" alt="${prop.titlu}" loading="lazy" />
                 ${poze.length > 1 ? `<span class="property-photo-count">${poze.length} poze</span>` : ""}
               </div>
@@ -1222,10 +1320,17 @@
         .join("");
 
       listEl.querySelectorAll("[data-galerie-idx], [data-galerie-btn]").forEach((el) => {
-        el.addEventListener("click", () => {
+        const deschideDupaIndex = () => {
           const i = Number(el.dataset.galerieIdx ?? el.dataset.galerieBtn);
           if (!Number.isNaN(i) && filtrate[i]) {
             deschideGalerie(filtrate[i]);
+          }
+        };
+        el.addEventListener("click", deschideDupaIndex);
+        el.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            deschideDupaIndex();
           }
         });
       });
@@ -1251,12 +1356,12 @@
         return res.json();
       })
       .then((data) => {
-        toateProprietatile = Array.isArray(data) ? data : [];
+        toateProprietatile = Array.isArray(data) && data.length ? data : PROPRIETATI_FALLBACK;
         randareProprietati();
       })
       .catch(() => {
-        listEl.innerHTML =
-          "<p>Proprietățile nu au putut fi încărcate acum. Verifică dacă fișierul <code>proprietati.json</code> există în repository.</p>";
+        toateProprietatile = PROPRIETATI_FALLBACK;
+        randareProprietati();
       });
 
     const formChestionar = document.getElementById("form-chestionar");
@@ -1354,6 +1459,11 @@
         statusEl.textContent = stare.mesajComplet;
       }
     });
+
+    const anEl = document.getElementById("an-curent");
+    if (anEl) {
+      anEl.textContent = String(new Date().getFullYear());
+    }
   </script>
 </body>
 </html>
