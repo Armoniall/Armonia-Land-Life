@@ -45,7 +45,6 @@
       font-weight: 700;
     }
 
-    /* Header & Navigation */
     header {
       background: linear-gradient(135deg, #172b22 0%, #244234 100%);
       color: #ffffff;
@@ -158,7 +157,6 @@
       background: rgba(255, 255, 255, 0.18);
     }
 
-    /* Hero */
     .hero {
       padding-top: 2rem;
     }
@@ -256,7 +254,6 @@
       cursor: not-allowed;
     }
 
-    /* Main Sections */
     main {
       padding: 2.5rem 1.5rem 4rem;
     }
@@ -277,7 +274,6 @@
       margin-bottom: 0.35rem;
     }
 
-    /* Filters */
     .filter-group-label {
       font-size: 0.9rem;
       font-weight: bold;
@@ -312,7 +308,6 @@
       border-color: var(--primary);
     }
 
-    /* Category Regimes Overview (Terenuri, Case, Apartamente -> Vânzare, Închiriere, Concesiune) */
     .regimes-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
@@ -362,7 +357,6 @@
       border-color: var(--accent);
     }
 
-    /* Property Cards Grid */
     .properties-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
@@ -458,7 +452,6 @@
       color: var(--primary);
     }
 
-    /* Visitor Submission Rubric & Compact Form */
     .visitor-card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -504,7 +497,6 @@
       resize: vertical;
     }
 
-    /* Services & Coverage Cards */
     .coverage-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -525,7 +517,6 @@
       margin-bottom: 0.75rem;
     }
 
-    /* Questionnaire */
     .questionnaire-box {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -621,7 +612,6 @@
       gap: 0.85rem;
     }
 
-    /* Property Detail Modal + Audio Controls */
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -708,7 +698,6 @@
       border: 1px solid var(--border);
     }
 
-    /* Footer */
     footer {
       background: #172b22;
       color: #e4e9e6;
@@ -776,7 +765,6 @@
   </header>
 
   <main class="container">
-    <!-- Proprietăți: Terenuri, Case, Apartamente | Vânzare, Închiriere, Concesiune -->
     <section id="proprietati">
       <div class="section-header">
         <h2 id="propSectionTitle"></h2>
@@ -804,7 +792,6 @@
       <div class="properties-grid" id="propertiesGrid"></div>
     </section>
 
-    <!-- Rubrică & Formular scurt pentru vizitatori: Vânzare, Închiriere, Concesiune -->
     <section id="adauga-proprietate">
       <div class="section-header">
         <h2 id="visitorSectionTitle"></h2>
@@ -860,7 +847,6 @@
       </div>
     </section>
 
-    <!-- Servicii & Arie de acoperire -->
     <section id="servicii">
       <div class="section-header">
         <h2 id="servicesSectionTitle"></h2>
@@ -870,7 +856,6 @@
       <div class="coverage-grid" id="coverageGrid"></div>
     </section>
 
-    <!-- Chestionar -->
     <section id="chestionar">
       <div class="section-header">
         <h2 id="quizSectionTitle"></h2>
@@ -904,7 +889,6 @@
     </div>
   </footer>
 
-  <!-- Modal Detalii Proprietate + Player Audio -->
   <div class="modal-backdrop" id="propertyModal" role="dialog" aria-modal="true">
     <div class="modal-card">
       <div class="modal-top">
@@ -920,9 +904,6 @@
   </div>
 
   <script>
-    /* =====================================================================
-       1. CONFIGURARE CONTACT WHATSAPP (RO, CH, UK), EMAIL & AUDIO (4 MP3)
-       ===================================================================== */
     const WHATSAPP_NUMBERS = [
       { code: "RO", display: "+40 765 521 983", raw: "40765521983" },
       { code: "CH", display: "+41 79 807 17 88", raw: "41798071788" },
@@ -1032,9 +1013,6 @@
         .join("");
     }
 
-    /* =====================================================================
-       2. CONȚINUT MULTILINGV (RO, EN, FR, DE) — FIECARE PROPOZIȚIE PE ALINEAT
-       ===================================================================== */
     const I18N = {
       ro: {
         badge: "Terenuri • Case • Apartamente • Vânzare • Închiriere • Concesiune",
@@ -1116,12 +1094,12 @@
         lblVLocation: "Localitatea / Zona / Țara",
         lblVArea: "Suprafața",
         lblVPrice: "Preț / Chirie / Redevență",
-        lblVContact: "Contactul tău (WhatsApp / Telefon / Email)",
+        lblVContact: "Contactul tău (WhatsApp / Email)",
         lblVNotes: "Detalii scurte (ex.: închiriere pe termen lung, utilități, stare)",
         phVLocation: "Ex.: Vatra Dornei, Suceava, Grecia...",
         phVArea: "Ex.: 850 mp, 120 mp utili...",
         phVPrice: "Ex.: 450 €/lună termen lung, 65.000 €...",
-        phVContact: "Nume și număr / email de contact",
+        phVContact: "Nume și WhatsApp / email",
         phVNotes: "Menționează dacă este închiriere pe termen lung sau alte detalii utile...",
         visitorSendWa: "Trimite pe WhatsApp",
         visitorSendEmail: "Trimite pe Email (acasa@armonia.llc)",
@@ -1291,12 +1269,12 @@
         lblVLocation: "Town / Area / Country",
         lblVArea: "Surface area",
         lblVPrice: "Price / Rent / Concession fee",
-        lblVContact: "Your contact (WhatsApp / Phone / Email)",
+        lblVContact: "Your contact (WhatsApp / Email)",
         lblVNotes: "Short notes (e.g. long-term rental, utilities, condition)",
         phVLocation: "E.g. Vatra Dornei, Suceava, Greece...",
         phVArea: "E.g. 850 sqm, 120 sqm interior...",
         phVPrice: "E.g. €450/mo long-term, €65,000...",
-        phVContact: "Name and WhatsApp / phone / email",
+        phVContact: "Name and WhatsApp / email",
         phVNotes: "Mention long-term rental or other useful details...",
         visitorSendWa: "Send via WhatsApp",
         visitorSendEmail: "Send via Email (acasa@armonia.llc)",
@@ -1466,12 +1444,12 @@
         lblVLocation: "Localité / Zone / Pays",
         lblVArea: "Surface",
         lblVPrice: "Prix / Loyer / Redevance",
-        lblVContact: "Votre contact (WhatsApp / Téléphone / Email)",
+        lblVContact: "Votre contact (WhatsApp / Email)",
         lblVNotes: "Brèves précisions (ex. : location longue durée, raccordements, état)",
         phVLocation: "Ex. : Vatra Dornei, Suceava, Grèce...",
         phVArea: "Ex. : 850 m², 120 m² habitables...",
         phVPrice: "Ex. : 450 €/mois longue durée, 65 000 €...",
-        phVContact: "Nom et WhatsApp / téléphone / email",
+        phVContact: "Nom et WhatsApp / email",
         phVNotes: "Précisez location longue durée ou autres détails utiles...",
         visitorSendWa: "Envoyer sur WhatsApp",
         visitorSendEmail: "Envoyer par Email (acasa@armonia.llc)",
@@ -1641,12 +1619,12 @@
         lblVLocation: "Ort / Region / Land",
         lblVArea: "Fläche",
         lblVPrice: "Preis / Miete / Gebühr",
-        lblVContact: "Ihr Kontakt (WhatsApp / Telefon / E-Mail)",
+        lblVContact: "Ihr Kontakt (WhatsApp / E-Mail)",
         lblVNotes: "Kurzbeschreibung (z. B. Langzeitmiete, Anschlüsse, Zustand)",
         phVLocation: "Z. B. Vatra Dornei, Suceava, Griechenland...",
         phVArea: "Z. B. 850 m², 120 m² Wohnfläche...",
         phVPrice: "Z. B. 450 €/Monat Langzeit, 65.000 €...",
-        phVContact: "Name und WhatsApp / Telefon / E-Mail",
+        phVContact: "Name und WhatsApp / E-Mail",
         phVNotes: "Langzeitmiete oder weitere wichtige Infos angeben...",
         visitorSendWa: "Per WhatsApp senden",
         visitorSendEmail: "Per E-Mail senden (acasa@armonia.llc)",
@@ -1737,9 +1715,6 @@
       }
     };
 
-    /* =====================================================================
-       3. GESTIONARE PROPRIETĂȚI DIN proprietati.json (TIP + REGIM)
-       ===================================================================== */
     let currentLang = "ro";
     let currentTypeFilter = "all";
     let currentRegimeFilter = "all";
@@ -1979,9 +1954,6 @@
       if (e.target.id === "propertyModal") closePropertyModal();
     });
 
-    /* =====================================================================
-       4. FORMULAR SCURT VIZITATORI (VÂNZARE / ÎNCHIRIERE / CONCESIUNE)
-       ===================================================================== */
     function populateVisitorSelects() {
       const t = I18N[currentLang];
       const regimeSel = document.getElementById("vRegime");
@@ -2047,9 +2019,6 @@
       window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${encodeURIComponent(msg)}`;
     });
 
-    /* =====================================================================
-       5. CHESTIONAR — MINIM 3 ÎNTREBĂRI RĂSPUNSE & FĂRĂ BUTON DE COPIERE
-       ===================================================================== */
     function renderQuestionnaire() {
       const t = I18N[currentLang];
       const container = document.getElementById("questionsContainer");
@@ -2147,9 +2116,6 @@
       window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
     });
 
-    /* =====================================================================
-       6. RANDARE INTERFAȚĂ ȘI SCHIMBARE LIMBĂ
-       ===================================================================== */
     function renderFooterWhatsapps() {
       const waLinks = WHATSAPP_NUMBERS
         .map((w) => `${w.code}: <a href="https://wa.me/${w.raw}" target="_blank" rel="noopener">${w.display}</a>`)
@@ -2264,7 +2230,6 @@
       });
     });
 
-    // Inițializare
     renderHeaderWhatsapps();
     applyLanguage("ro");
     loadProperties();
