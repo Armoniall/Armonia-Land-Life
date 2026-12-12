@@ -19,7 +19,6 @@
       --cmd-red: #b91c1c;
       --cmd-red-hover: #991b1b;
       --cmd-red-bright: #dc2626;
-      --cmd-red-soft: #fee2e2;
 
       --radius: 12px;
       --shadow: 0 8px 22px rgba(6, 27, 66, 0.12);
@@ -2029,8 +2028,7 @@
         notes ? `Detalii: ${notes}` : ""
       ]
         .filter(Boolean)
-        .join("
-");
+        .join("\n");
     }
 
     document.getElementById("visitorSendWaBtn").addEventListener("click", () => {
@@ -2120,17 +2118,14 @@
       const lines = [
         "Solicitare proprietate — Armonia LLC",
         "",
-        ...answered.map((item) => `${item.question}
-- ${item.answers.join(", ")}`)
+        ...answered.map((item) => `${item.question}\n- ${item.answers.join(", ")}`)
       ];
 
       if (notes) {
-        lines.push("", `Detalii suplimentare:
-${notes}`);
+        lines.push("", `Detalii suplimentare:\n${notes}`);
       }
 
-      return lines.join("
-");
+      return lines.join("\n");
     }
 
     document.getElementById("sendWhatsappBtn").addEventListener("click", () => {
