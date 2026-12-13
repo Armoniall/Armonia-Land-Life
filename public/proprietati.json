@@ -1,1 +1,79 @@
+[
+  {
+    "id": 1,
+    "tip": "teren",
+    "regim": "vanzare",
+    "titlu": "Terenuri extravilane sau forestiere (>1 ha) — zona Dornelor",
+    "zona": "Zona Vatra Dornei, jud. Suceava",
+    "pret": "0,5 – 2 € / mp",
+    "suprafata": "Peste 1 ha",
+    "descriere": "Terenuri extravilane sau forestiere cu suprafețe de peste 1 hectar, fără utilități, drum de acces pentru 4x4.",
+    "imagine": "poze/1.jpg",
+    "imagini": [
+      "poze/1.jpg",
+      "poze/2.jpg",
+      "poze/3.jpg",
+      "poze/4.jpg",
+      "poze/5.jpg",
+      "poze/6.jpg",
+      "poze/7.jpg"
+    ],
+    "melodie": "muzica/teren-1.mp3"
+  },
+  {
+    "id": 2,
+    "tip": "teren",
+    "regim": "vanzare",
+    "titlu": "Teren intravilan Panaci — 1.300 mp, drum județean",
+    "zona": "Panaci, jud. Suceava",
+    "pret": "15.000 €, ușor negociabil",
+    "suprafata": "1.300 mp",
+    "descriere": "Teren intravilan cu toate utilitățile zonei pe teren, acces facil în orice anotimp, la drum județean ce leagă Depresiunea Dornelor de Harghita.",
+    "imagine": "poze/a.jpg",
+    "imagini": [
+      "poze/a.jpg",
+      "poze/b.jpg",
+      "poze/c.jpg",
+      "poze/coordonatePanaciOS.jpg"
+    ],
+    "melodie": "muzica/teren-2.mp3"
+  },
+  {
+    "id": 3,
+    "tip": "teren",
+    "regim": "vanzare",
+    "titlu": "Teren intravilan Neagra Șarului — 1.300 mp, cu pârâu",
+    "zona": "Neagra Șarului, jud. Suceava",
+    "pret": "13.000 €, ușor negociabil",
+    "suprafata": "1.300 mp",
+    "descriere": "Teren intravilan cu toate utilitățile zonei pe teren, acces facil în orice anotimp, la drum comunal modernizat, pârâu pe proprietate.",
+    "imagine": "poze/g.jpg",
+    "imagini": [
+      "poze/g.jpg",
+      "poze/h.jpg",
+      "poze/i.jpg",
+      "poze/CoordonateNS.jpg"
+    ],
+    "melodie": "muzica/teren-3.mp3"
+  },
+  {
+    "id": 4,
+    "tip": "teren",
+    "regim": "vanzare",
+    "titlu": "Teren intravilan Glodu, com. Panaci — 14.000 mp cu construcții",
+    "zona": "Glodu, com. Panaci, jud. Suceava",
+    "pret": "75.000 €, ușor negociabil",
+    "suprafata": "14.000 mp",
+    "descriere": "Teren intravilan cu mai multe construcții utilizabile, toate utilitățile zonei pe teren, acces direct din drum comunal.",
+    "imagine": "poze/33.jpg",
+    "imagini": [
+      "poze/33.jpg",
+      "poze/44.jpg",
+      "poze/55.jpg",
+      "poze/66.jpg",
+      "poze/Coordonate14000mpGlodu.jpg"
+    ],
+    "melodie": "muzica/teren-4.mp3"
+  }
+]
 
