@@ -1,8 +1,7 @@
 {
   "name": "armonia-land-life",
   "compatibility_date": "2026-12-13",
-  "main": "index.html",
   "assets": {
-    "directory": "."
+    "directory": "public"
   }
 }
