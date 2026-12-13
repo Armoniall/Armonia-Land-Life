@@ -544,6 +544,42 @@
       resize: vertical;
     }
 
+    .gdpr-box {
+      margin-top: 1rem;
+      padding: 0.85rem 1rem;
+      border: 2px solid var(--yellow-border);
+      border-left: 5px solid var(--cmd-red);
+      border-radius: 8px;
+      background: var(--bg-yellow);
+    }
+
+    .gdpr-label {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      cursor: pointer;
+      font-size: 0.94rem;
+      color: var(--text-blue-dark);
+      font-weight: 600;
+      line-height: 1.55;
+    }
+
+    .gdpr-label input[type="checkbox"] {
+      margin-top: 0.25rem;
+      accent-color: var(--cmd-red);
+      width: 17px;
+      height: 17px;
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+
+    .gdpr-note {
+      margin-top: 0.45rem;
+      margin-bottom: 0;
+      font-size: 0.86rem;
+      color: var(--text-blue);
+    }
+
     .coverage-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -897,6 +933,14 @@
             <textarea id="vNotes" name="vNotes"></textarea>
           </div>
 
+          <div class="gdpr-box" role="group" aria-labelledby="lblVGdpr">
+            <label class="gdpr-label" for="vGdprConsent">
+              <input type="checkbox" id="vGdprConsent" name="vGdprConsent" required />
+              <span id="lblVGdpr"></span>
+            </label>
+            <p class="gdpr-note" id="visitorGdprNote"></p>
+          </div>
+
           <div class="submit-actions">
             <button type="button" class="btn" id="visitorSendWaBtn"></button>
             <button type="button" class="btn btn-secondary" id="visitorSendEmailBtn"></button>
@@ -1053,9 +1097,12 @@
         phVPrice: "Ex.: 450 €/lună termen lung, 65.000 €...",
         phVContact: "Nume și WhatsApp / email",
         phVNotes: "Menționează dacă este închiriere pe termen lung sau alte detalii utile...",
+        lblVGdpr: "Sunt de acord cu prelucrarea datelor personale și a informațiilor despre proprietate (GDPR) în scopul analizării și gestionării solicitării mele prin ARMONIA LAND LIFE.",
+        visitorGdprNote: "Datele introduse sunt folosite exclusiv pentru comunicarea privind oferta/solicitarea ta la acasa@armonia.llc sau pe WhatsApp.",
         visitorSendWa: "Trimite pe WhatsApp",
         visitorSendEmail: "Trimite pe Email (acasa@armonia.llc)",
         visitorNeedInfo: "Completează cel puțin localitatea și datele de contact înainte de trimitere.",
+        visitorNeedGdpr: "Bifează acordul GDPR înainte de a trimite propunerea de proprietate.",
         servicesSectionTitle: "Ariile noastre de acoperire și parteneriate",
         servicesSectionSubtitle: [
           "Oferim <strong>consultanță dedicată</strong> atât pentru achiziții personale, cât și pentru <strong>investiții imobiliare</strong>."
@@ -1186,9 +1233,12 @@
         phVPrice: "E.g. €450/mo long-term, €65,000...",
         phVContact: "Name and WhatsApp / email",
         phVNotes: "Mention long-term rental or other useful details...",
+        lblVGdpr: "I agree to the processing of my personal data and property details (GDPR) so ARMONIA LAND LIFE can review and handle my submission.",
+        visitorGdprNote: "Submitted details are used solely to respond to your offer/inquiry via acasa@armonia.llc or WhatsApp.",
         visitorSendWa: "Send via WhatsApp",
         visitorSendEmail: "Send via Email (acasa@armonia.llc)",
         visitorNeedInfo: "Please fill in at least the location and your contact details before sending.",
+        visitorNeedGdpr: "Please check the GDPR consent box before submitting your property.",
         servicesSectionTitle: "Our Coverage Areas & Partnerships",
         servicesSectionSubtitle: [
           "We provide <strong>dedicated advisory</strong> for both personal acquisitions and <strong>real estate investments</strong>."
@@ -1319,9 +1369,12 @@
         phVPrice: "Ex. : 450 €/mois longue durée, 65 000 €...",
         phVContact: "Nom et WhatsApp / email",
         phVNotes: "Précisez location longue durée ou autres détails utiles...",
+        lblVGdpr: "J'accepte le traitement de mes données personnelles et des informations sur le bien (RGPD) afin qu'ARMONIA LAND LIFE étudie et traite ma demande.",
+        visitorGdprNote: "Les informations saisies servent uniquement au suivi de votre offre ou demande via acasa@armonia.llc ou WhatsApp.",
         visitorSendWa: "Envoyer sur WhatsApp",
         visitorSendEmail: "Envoyer par Email (acasa@armonia.llc)",
         visitorNeedInfo: "Veuillez indiquer au moins la localité et vos coordonnées avant l'envoi.",
+        visitorNeedGdpr: "Veuillez cocher l'accord RGPD avant d'envoyer la proposition.",
         servicesSectionTitle: "Nos zones d'intervention et partenariats",
         servicesSectionSubtitle: [
           "Nous offrons un <strong>conseil dédié</strong> pour les achats personnels et les <strong>investissements immobiliers</strong>."
@@ -1452,9 +1505,12 @@
         phVPrice: "Z. B. 450 €/Monat Langzeit, 65.000 €...",
         phVContact: "Name und WhatsApp / E-Mail",
         phVNotes: "Langzeitmiete oder weitere wichtige Infos angeben...",
+        lblVGdpr: "Ich stimme der Verarbeitung meiner personenbezogenen Daten und Immobilienangaben (DSGVO) zur Bearbeitung meiner Anfrage durch ARMONIA LAND LIFE zu.",
+        visitorGdprNote: "Ihre Angaben werden ausschließlich zur Bearbeitung Ihres Angebots/ Ihrer Anfrage über acasa@armonia.llc oder WhatsApp genutzt.",
         visitorSendWa: "Per WhatsApp senden",
         visitorSendEmail: "Per E-Mail senden (acasa@armonia.llc)",
         visitorNeedInfo: "Bitte geben Sie vor dem Senden mindestens Ort und Kontaktdaten an.",
+        visitorNeedGdpr: "Bitte bestätigen Sie vor dem Senden die DSGVO-Einwilligung.",
         servicesSectionTitle: "Unsere Regionen & Partnerschaften",
         servicesSectionSubtitle: [
           "Wir bieten <strong>persönliche Beratung</strong> sowohl für Eigennutzer als auch für <strong>Immobilieninvestoren</strong>."
@@ -1585,9 +1641,12 @@
         phVPrice: "Ej.: 450 €/mes largo plazo, 65.000 €...",
         phVContact: "Nombre y WhatsApp / correo",
         phVNotes: "Indique alquiler a largo plazo u otros detalles útiles...",
+        lblVGdpr: "Acepto el tratamiento de mis datos personales y de la información de la propiedad (RGPD) para que ARMONIA LAND LIFE revise y gestione mi solicitud.",
+        visitorGdprNote: "Los datos introducidos se utilizan únicamente para atender su oferta o consulta por acasa@armonia.llc o WhatsApp.",
         visitorSendWa: "Enviar por WhatsApp",
         visitorSendEmail: "Enviar por Correo (acasa@armonia.llc)",
         visitorNeedInfo: "Complete al menos la localidad y sus datos de contacto antes de enviar.",
+        visitorNeedGdpr: "Marque la casilla de consentimiento RGPD antes de enviar.",
         servicesSectionTitle: "Nuestras áreas de cobertura y alianzas",
         servicesSectionSubtitle: [
           "Ofrecemos <strong>asesoramiento dedicado</strong> tanto para compras personales como para <strong>inversiones inmobiliarias</strong>."
@@ -1718,9 +1777,12 @@
         phVPrice: "Напр.: 450 €/мес долгосрочно, 65 000 €...",
         phVContact: "Имя и WhatsApp / email",
         phVNotes: "Укажите долгосрочную аренду или другие важные детали...",
+        lblVGdpr: "Я согласен на обработку моих персональных данных и сведений об объекте (GDPR) для рассмотрения и обработки моего обращения в ARMONIA LAND LIFE.",
+        visitorGdprNote: "Данные используются только для связи по вашему предложению/заявке через acasa@armonia.llc или WhatsApp.",
         visitorSendWa: "Отправить в WhatsApp",
         visitorSendEmail: "Отправить по Email (acasa@armonia.llc)",
         visitorNeedInfo: "Перед отправкой укажите хотя бы населённый пункт и контактные данные.",
+        visitorNeedGdpr: "Перед отправкой подтвердите согласие GDPR.",
         servicesSectionTitle: "География работы и партнёрства",
         servicesSectionSubtitle: [
           "Мы предоставляем <strong>персональный консалтинг</strong> для личных покупок и <strong>инвестиций в недвижимость</strong>."
@@ -1851,9 +1913,12 @@
         phVPrice: "例如：长租 450 €/月、65,000 €...",
         phVContact: "姓名及 WhatsApp / 邮箱",
         phVNotes: "请注明是否长租或其他补充信息...",
+        lblVGdpr: "我同意 ARMONIA LAND LIFE 按照 GDPR 规定处理我的个人数据及房源信息，用于审核与跟进我的提交。",
+        visitorGdprNote: "所填信息仅用于通过 acasa@armonia.llc 或 WhatsApp 回复您的房源/咨询。",
         visitorSendWa: "通过 WhatsApp 发送",
         visitorSendEmail: "通过邮件发送 (acasa@armonia.llc)",
         visitorNeedInfo: "发送前请至少填写地点和联系方式。",
+        visitorNeedGdpr: "提交房源前请先勾选 GDPR 同意框。",
         servicesSectionTitle: "服务区域与合作伙伴",
         servicesSectionSubtitle: [
           "为个人置业与<strong>房地产投资</strong>提供<strong>专属顾问支持</strong>。"
@@ -2186,9 +2251,15 @@
       const price = document.getElementById("vPrice").value.trim();
       const contact = document.getElementById("vContact").value.trim();
       const notes = document.getElementById("vNotes").value.trim();
+      const gdprChecked = document.getElementById("vGdprConsent").checked;
 
       if (!location || !contact) {
         alert(t.visitorNeedInfo);
+        return null;
+      }
+
+      if (!gdprChecked) {
+        alert(t.visitorNeedGdpr);
         return null;
       }
 
@@ -2200,7 +2271,8 @@
         area ? `Suprafață: ${area}` : "",
         price ? `Preț / Chirie / Redevență: ${price}` : "",
         `Contact: ${contact}`,
-        notes ? `Detalii: ${notes}` : ""
+        notes ? `Detalii: ${notes}` : "",
+        "Acord GDPR: Da"
       ]
         .filter(Boolean)
         .join("\n");
@@ -2379,6 +2451,8 @@
       document.getElementById("vPrice").placeholder = t.phVPrice;
       document.getElementById("vContact").placeholder = t.phVContact;
       document.getElementById("vNotes").placeholder = t.phVNotes;
+      document.getElementById("lblVGdpr").textContent = t.lblVGdpr;
+      document.getElementById("visitorGdprNote").textContent = t.visitorGdprNote;
       document.getElementById("visitorSendWaBtn").textContent = t.visitorSendWa;
       document.getElementById("visitorSendEmailBtn").textContent = t.visitorSendEmail;
 
