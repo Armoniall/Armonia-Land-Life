@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Armonia Land life — Terenuri, Case &amp; Apartamente | Vatra Dornei &amp; Internațional</title>
+  <title>ARMONIA LAND LIFE — Terenuri, Case &amp; Apartamente | Vatra Dornei &amp; Internațional</title>
   <style>
     /* Paletă strictă de 3 culori vii: GALBEN viu (#fff275 / #ffe600), ALBASTRU intens (#0033cc / #001f80), ROȘU aprins (#e60000) */
     :root {
@@ -819,7 +819,7 @@
   <header>
     <div class="container">
       <div class="topbar">
-        <a href="#" class="brand">Armonia <span>Land life</span></a>
+        <a href="#" class="brand">ARMONIA <span>LAND LIFE</span></a>
 
         <div class="nav-actions">
           <div class="lang-switcher" role="group" aria-label="Language selector">
@@ -851,12 +851,12 @@
           </div>
         </div>
 
-        <aside class="generic-showcase" id="genericShowcase" aria-label="ARMONIA">
+        <aside class="generic-showcase" id="genericShowcase" aria-label="ARMONIA LAND LIFE">
           <div class="generic-frame">
             <img
               id="genericShowcaseImg"
               src="generic/Generic.jpg"
-              alt="ARMONIA"
+              alt="ARMONIA LAND LIFE"
               onerror="handleGenericError(this);"
             />
             <div class="generic-overlay-label" id="genericBrandLabel"><span class="armonia-ar">AR</span><span class="armonia-mon">MON</span><span class="armonia-ia">IA</span></div>
@@ -2548,7 +2548,7 @@
 
       const t = I18N[currentLang];
       const waMessage = encodeURIComponent(
-        `Bună ziua (WhatsApp Armonia Land life)! Mă interesează proprietatea: ${prop.titlu} (${t.regimeLabels[prop.regim] || prop.regim}, ${prop.localitate}).`
+        `Bună ziua (WhatsApp ARMONIA LAND LIFE)! Mă interesează proprietatea: ${prop.titlu} (${t.regimeLabels[prop.regim] || prop.regim}, ${prop.localitate}).`
       );
 
       const galleryHtml = prop.poze
@@ -2645,7 +2645,7 @@
       }
 
       return [
-        "Propunere proprietate de la vizitator — Armonia Land life",
+        "Propunere proprietate de la vizitator — ARMONIA LAND LIFE",
         `Regim: ${t.regimeLabels[regimeVal] || regimeVal}`,
         `Tip: ${t.typeLabels[typeVal] || typeVal}`,
         `Localitate / Zonă / Țară: ${location}`,
@@ -2667,7 +2667,7 @@
     document.getElementById("visitorSendEmailBtn").addEventListener("click", () => {
       const msg = buildVisitorSubmissionText();
       if (!msg) return;
-      const subject = encodeURIComponent("Propunere proprietate vizitator — Armonia Land life");
+      const subject = encodeURIComponent("Propunere proprietate vizitator — ARMONIA LAND LIFE");
       window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${encodeURIComponent(msg)}`;
     });
 
@@ -2743,7 +2743,7 @@
       const notes = document.getElementById("extraDetails").value.trim();
 
       const lines = [
-        "Solicitare proprietate — Armonia Land life",
+        "Solicitare proprietate — ARMONIA LAND LIFE",
         "",
         ...answered.map((item) => `${item.question}\n- ${item.answers.join(", ")}`)
       ];
@@ -2763,7 +2763,7 @@
 
     document.getElementById("sendEmailBtn").addEventListener("click", () => {
       if (getAnsweredQuestionsData().length < 3) return;
-      const subject = encodeURIComponent("Solicitare proprietate — Armonia Land life");
+      const subject = encodeURIComponent("Solicitare proprietate — ARMONIA LAND LIFE");
       const body = encodeURIComponent(buildQuestionnaireMessage());
       window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
     });
@@ -2774,7 +2774,7 @@
         .join(" | ");
 
       document.getElementById("footerLeft").innerHTML = `
-        <p><strong>Armonia Land life</strong> — Consultanță și identificare proprietăți.</p>
+        <p><strong>ARMONIA LAND LIFE</strong> — Consultanță și identificare proprietăți.</p>
         <p>WhatsApp: ${waLinks}.</p>
       `;
     }
