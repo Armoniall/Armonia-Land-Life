@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Armonia LLC — Terenuri, Case &amp; Apartamente | Vatra Dornei &amp; Internațional</title>
   <style>
-    /* Paletă strictă de 3 culori vii: GALBEN viu (#fff275), ALBASTRU intens (#0033cc), ROȘU aprins (#e60000) */
+    /* Paletă strictă de 3 culori vii: GALBEN viu (#fff275 / #ffe600), ALBASTRU intens (#0033cc / #001f80), ROȘU aprins (#e60000) */
     :root {
       --bg-yellow: #fff275;
       --surface-yellow: #ffe63b;
@@ -188,7 +188,7 @@
       border-color: var(--cmd-red);
     }
 
-    /* Hero + Rubrică Imagine Generică ARMONIA */
+    /* Hero + Imagine Generică ARMONIA suprapusă peste poză */
     .hero {
       padding-top: 2rem;
       display: grid;
@@ -233,7 +233,7 @@
       background: var(--bg-yellow);
       border: 3px solid var(--cmd-red);
       border-radius: var(--radius);
-      padding: 1rem;
+      padding: 0.65rem;
       box-shadow: var(--shadow);
     }
 
@@ -247,27 +247,40 @@
 
     .generic-frame img {
       width: 100%;
-      height: 225px;
+      height: 265px;
       object-fit: cover;
       display: block;
     }
 
     .generic-overlay-label {
-      position: static;
-      background: var(--cmd-red);
-      color: #fff799;
-      font-size: 1.35rem;
-      font-weight: bold;
-      letter-spacing: 0.16em;
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 2;
+      font-size: clamp(1.65rem, 2.8vw, 2.3rem);
+      font-weight: 900;
+      letter-spacing: 0.14em;
       text-align: center;
-      padding: 0.5rem 0.9rem;
-      border-top: 2px solid var(--yellow-border);
+      padding: 0.32rem 0.85rem;
+      border-radius: 10px;
+      background: rgba(0, 31, 128, 0.58);
+      border: 2px solid #ffe600;
+      white-space: nowrap;
+      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.75);
     }
 
-    .generic-caption {
-      margin-top: 0.7rem;
-      font-size: 0.9rem;
-      color: var(--text-blue-dark);
+    .armonia-ar {
+      color: #ff1a1a;
+    }
+
+    .armonia-mon {
+      color: #ffe600;
+    }
+
+    .armonia-ia {
+      color: #0055ff;
+      text-shadow: 0 0 4px #fff275, 0 2px 6px rgba(0, 0, 0, 0.85);
     }
 
     /* Comenzi / Butoane: doar nuanțe de ROȘU aprins cu scris galben luminos */
@@ -871,9 +884,8 @@
               alt="ARMONIA"
               onerror="handleGenericError(this);"
             />
-            <div class="generic-overlay-label" id="genericBrandLabel">ARMONIA</div>
+            <div class="generic-overlay-label" id="genericBrandLabel"><span class="armonia-ar">AR</span><span class="armonia-mon">MON</span><span class="armonia-ia">IA</span></div>
           </div>
-          <p class="generic-caption" id="genericShowcaseCaption"></p>
         </aside>
       </div>
     </div>
@@ -1029,10 +1041,19 @@
 
     /* Configurare centralizată pentru imaginea generică din folderul `generic/` */
     const GENERIC_CONFIG = {
-      brandText: "ARMONIA",
+      parts: {
+        ar: "AR",
+        mon: "MON",
+        ia: "IA"
+      },
       primaryPath: "generic/Generic.jpg",
       fallbackPaths: ["./generic/Generic.jpg", "generic/generic.jpg"]
     };
+
+    function renderArmoniaOverlayHtml() {
+      const { ar, mon, ia } = GENERIC_CONFIG.parts;
+      return `<span class="armonia-ar">${ar}</span><span class="armonia-mon">${mon}</span><span class="armonia-ia">${ia}</span>`;
+    }
 
     function handleGenericError(imgEl) {
       const step = Number(imgEl.dataset.genStep || "0");
@@ -1154,7 +1175,6 @@
           "Pentru dumneavoastră putem identifica <strong>terenuri</strong>, <strong>case</strong> sau <strong>apartamente</strong> în <strong>Grecia</strong>, <strong>Italia</strong>, <strong>Spania</strong>, <strong>Austria</strong>, <strong>Elveția</strong>, <strong>Marea Britanie</strong>, <strong>Germania</strong>, <strong>Țările Baltice</strong>, <strong>Serbia</strong>, <strong>Muntenegru</strong>, <strong>Macedonia de Nord</strong>, <strong>Bosnia-Herțegovina</strong>, <strong>Albania</strong> și <strong>Cipru</strong> în <strong>destinații de vacanță</strong> sau rezidențiale, cu ajutorul colaboratorilor noștri, și vă oferim <strong>asistență și suport</strong> pentru <strong>achiziții</strong> și ulterior pentru <strong>închiriere</strong>.",
           "De asemenea pentru <strong>investitori</strong>, vă putem pune în legătură cu partenerii noștri din <strong>Dubai</strong>, pentru a discuta despre <strong>oportunitățile de investiții</strong> din <strong>Dubai</strong> sau <strong>țările arabe</strong>."
         ],
-        genericCaption: "Imagine generică <strong>ARMONIA</strong> din folderul <code>generic/Generic.jpg</code> (poate fi înlocuită oricând fără a modifica pozele proprietăților din <code>poze/</code>).",
         navLinks: [
           { href: "#proprietati", label: "Proprietăți" },
           { href: "#adauga-proprietate", label: "Rubrică Vizitatori (Vânzare / Închiriere / Concesiune)" },
@@ -1330,7 +1350,6 @@
           "For you, we can identify <strong>land</strong>, <strong>houses</strong> or <strong>apartments</strong> in <strong>Greece</strong>, <strong>Italy</strong>, <strong>Spain</strong>, <strong>Austria</strong>, <strong>Switzerland</strong>, the <strong>United Kingdom</strong>, <strong>Germany</strong>, the <strong>Baltic States</strong>, <strong>Serbia</strong>, <strong>Montenegro</strong>, <strong>North Macedonia</strong>, <strong>Bosnia and Herzegovina</strong>, <strong>Albania</strong> and <strong>Cyprus</strong> in <strong>holiday</strong> or residential destinations, with the help of our partners, and we provide <strong>assistance and support</strong> for <strong>purchases</strong> and subsequently for <strong>rental management</strong>.",
           "Also for <strong>investors</strong>, we can connect you with our partners in <strong>Dubai</strong> to discuss <strong>investment opportunities</strong> in <strong>Dubai</strong> or the <strong>Arab countries</strong>."
         ],
-        genericCaption: "Generic <strong>ARMONIA</strong> image from <code>generic/Generic.jpg</code> (easily replaceable without touching property photos in <code>poze/</code>).",
         navLinks: [
           { href: "#proprietati", label: "Properties" },
           { href: "#adauga-proprietate", label: "Visitors Rubric (Sale / Rental / Concession)" },
@@ -1506,7 +1525,6 @@
           "Pour vous, nous pouvons identifier des <strong>terrains</strong>, des <strong>maisons</strong> ou des <strong>appartements</strong> en <strong>Grèce</strong>, en <strong>Italie</strong>, en <strong>Espagne</strong>, en <strong>Autriche</strong>, en <strong>Suisse</strong>, au <strong>Royaume-Uni</strong>, en <strong>Allemagne</strong>, dans les <strong>Pays baltes</strong>, en <strong>Serbie</strong>, au <strong>Monténégro</strong>, en <strong>Macédoine du Nord</strong>, en <strong>Bosnie-Herzégovine</strong>, en <strong>Albanie</strong> et à <strong>Chypre</strong> dans des <strong>destinations de vacances</strong> ou résidentielles, avec l'aide de nos collaborateurs, et nous offrons <strong>assistance et accompagnement</strong> pour l'<strong>achat</strong> puis pour la <strong>location</strong>.",
           "Également pour les <strong>investisseurs</strong>, nous pouvons vous mettre en relation avec nos partenaires à <strong>Dubaï</strong> afin d'échanger sur les <strong>opportunités d'investissement</strong> à <strong>Dubaï</strong> ou dans les <strong>pays arabes</strong>."
         ],
-        genericCaption: "Visuel générique <strong>ARMONIA</strong> depuis <code>generic/Generic.jpg</code> (modifiable facilement sans toucher aux photos dans <code>poze/</code>).",
         navLinks: [
           { href: "#proprietati", label: "Propriétés" },
           { href: "#adauga-proprietate", label: "Rubrique Visiteurs (Vente / Location / Concession)" },
@@ -1682,7 +1700,6 @@
           "Für Sie können wir mithilfe unserer Partner <strong>Grundstücke</strong>, <strong>Häuser</strong> oder <strong>Wohnungen</strong> in <strong>Griechenland</strong>, <strong>Italien</strong>, <strong>Spanien</strong>, <strong>Österreich</strong>, der <strong>Schweiz</strong>, <strong>Großbritannien</strong>, <strong>Deutschland</strong>, den <strong>Baltischen Staaten</strong>, <strong>Serbien</strong>, <strong>Montenegro</strong>, <strong>Nordmazedonien</strong>, <strong>Bosnien und Herzegowina</strong>, <strong>Albanien</strong> und <strong>Zypern</strong> in <strong>Urlaubs-</strong> oder Wohnregionen ermitteln und bieten <strong>Begleitung und Unterstützung</strong> beim <strong>Kauf</strong> sowie anschließend bei der <strong>Vermietung</strong>.",
           "Ebenso verbinden wir <strong>Investoren</strong> mit unseren Partnern in <strong>Dubai</strong>, um <strong>Investitionsmöglichkeiten</strong> in <strong>Dubai</strong> oder den <strong>arabischen Ländern</strong> zu besprechen."
         ],
-        genericCaption: "Generisches <strong>ARMONIA</strong>-Bild aus <code>generic/Generic.jpg</code> (leicht austauschbar, ohne Fotos in <code>poze/</code> zu berühren).",
         navLinks: [
           { href: "#proprietati", label: "Immobilien" },
           { href: "#adauga-proprietate", label: "Besucher-Rubrik (Kauf / Miete / Konzession)" },
@@ -1858,7 +1875,6 @@
           "Para usted, podemos identificar <strong>terrenos</strong>, <strong>casas</strong> o <strong>apartamentos</strong> en <strong>Grecia</strong>, <strong>Italia</strong>, <strong>España</strong>, <strong>Austria</strong>, <strong>Suiza</strong>, <strong>Reino Unido</strong>, <strong>Alemania</strong>, los <strong>Países Bálticos</strong>, <strong>Serbia</strong>, <strong>Montenegro</strong>, <strong>Macedonia del Norte</strong>, <strong>Bosnia y Herzegovina</strong>, <strong>Albania</strong> y <strong>Chipre</strong> en <strong>destinos vacacionales</strong> o residenciales, con la ayuda de nuestros colaboradores, y ofrecemos <strong>asistencia y apoyo</strong> en la <strong>compra</strong> y posteriormente en el <strong>alquiler</strong>.",
           "Asimismo, para <strong>inversores</strong>, podemos conectarle con nuestros socios en <strong>Dubái</strong> para tratar <strong>oportunidades de inversión</strong> en <strong>Dubái</strong> o en los <strong>países árabes</strong>."
         ],
-        genericCaption: "Imagen genérica <strong>ARMONIA</strong> desde <code>generic/Generic.jpg</code> (fácil de cambiar sin modificar las fotos en <code>poze/</code>).",
         navLinks: [
           { href: "#proprietati", label: "Propiedades" },
           { href: "#adauga-proprietate", label: "Rúbrica Visitantes (Venta / Alquiler / Concesión)" },
@@ -2034,7 +2050,6 @@
           "С помощью наших партнёров мы подбираем <strong>участки</strong>, <strong>дома</strong> и <strong>квартиры</strong> в <strong>Греции</strong>, <strong>Италии</strong>, <strong>Испании</strong>, <strong>Австрии</strong>, <strong>Швейцарии</strong>, <strong>Великобритании</strong>, <strong>Германии</strong>, <strong>странах Балтии</strong>, <strong>Сербии</strong>, <strong>Черногории</strong>, <strong>Северной Македонии</strong>, <strong>Боснии и Герцеговине</strong>, <strong>Албании</strong> и на <strong>Кипре</strong> для отдыха и проживания, оказывая <strong>сопровождение и поддержку</strong> при <strong>покупке</strong> и последующей <strong>аренде</strong>.",
           "Также для <strong>инвесторов</strong> мы организуем прямую связь с нашими партнёрами в <strong>Дубае</strong> для обсуждения <strong>инвестиционных возможностей</strong> в <strong>Дубае</strong> и <strong>арабских странах</strong>."
         ],
-        genericCaption: "Общее изображение <strong>ARMONIA</strong> из <code>generic/Generic.jpg</code> (легко заменяется без изменения фото объектов в <code>poze/</code>).",
         navLinks: [
           { href: "#proprietati", label: "Объекты" },
           { href: "#adauga-proprietate", label: "Раздел посетителей (Продажа / Аренда / Концессия)" },
@@ -2210,7 +2225,6 @@
           "依托当地合作伙伴，我们可为您发掘<strong>希腊</strong>、<strong>意大利</strong>、<strong>西班牙</strong>、<strong>奥地利</strong>、<strong>瑞士</strong>、<strong>英国</strong>、<strong>德国</strong>、<strong>波罗的海三国</strong>、<strong>塞尔维亚</strong>、<strong>黑山</strong>、<strong>北马其顿</strong>、<strong>波黑</strong>、<strong>阿尔巴尼亚</strong>和<strong>塞浦路斯</strong>的度假或居住型<strong>土地</strong>、<strong>房屋</strong>与<strong>公寓</strong>，并提供<strong>购房协助</strong>及后续<strong>租赁支持</strong>。",
           "同时，面向<strong>投资者</strong>，我们可直接对接<strong>迪拜</strong>合作伙伴，探讨<strong>迪拜</strong>及<strong>阿拉伯国家</strong>的<strong>投资机会</strong>。"
         ],
-        genericCaption: "来自 <code>generic/Generic.jpg</code> 的 <strong>ARMONIA</strong> 通用品牌图片（可随时更换，不影响 <code>poze/</code> 中的房源照片）。",
         navLinks: [
           { href: "#proprietati", label: "房源列表" },
           { href: "#adauga-proprietate", label: "访客发布（出售 / 租赁 / 特许）" },
@@ -2794,8 +2808,7 @@
       });
 
       const t = I18N[currentLang];
-      document.getElementById("genericBrandLabel").textContent = GENERIC_CONFIG.brandText;
-      document.getElementById("genericShowcaseCaption").innerHTML = t.genericCaption;
+      document.getElementById("genericBrandLabel").innerHTML = renderArmoniaOverlayHtml();
 
       document.getElementById("quickNav").innerHTML = t.navLinks
         .map((item) => `<a href="${item.href}">${item.label}</a>`)
