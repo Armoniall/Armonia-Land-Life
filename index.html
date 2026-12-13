@@ -74,23 +74,6 @@
       border-bottom: 2px solid var(--yellow-border);
     }
 
-    .brand-wrap {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.7rem;
-      text-decoration: none;
-    }
-
-    .brand-emblem {
-      width: 46px;
-      height: 46px;
-      border-radius: 10px;
-      object-fit: cover;
-      border: 2px solid var(--cmd-red);
-      background: var(--bg-yellow);
-      display: block;
-    }
-
     .brand {
       font-size: 1.6rem;
       font-weight: bold;
@@ -188,7 +171,7 @@
       border-color: var(--cmd-red);
     }
 
-    /* Hero + Imagine Generică ARMONIA poziționată jos, fără a obtura peisajul */
+    /* Hero + Imagine Generică ARMONIA (scris direct pe imagine, fără chenar, jos) */
     .hero {
       padding-top: 2rem;
       display: grid;
@@ -256,30 +239,32 @@
       position: absolute;
       left: 0;
       right: 0;
-      bottom: 0;
+      bottom: 0.5rem;
       z-index: 2;
-      font-size: 1.05rem;
+      font-size: 1.15rem;
       font-weight: 900;
-      letter-spacing: 0.14em;
+      letter-spacing: 0.16em;
       text-align: center;
-      padding: 0.28rem 0.6rem;
-      background: rgba(0, 31, 128, 0.72);
-      border-top: 2px solid #ffe600;
+      padding: 0.15rem 0.5rem;
+      background: transparent;
+      border: none;
       white-space: nowrap;
-      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.85);
+      pointer-events: none;
     }
 
     .armonia-ar {
       color: #ff1a1a;
+      text-shadow: 0 0 4px #fff275, 0 2px 6px rgba(0, 0, 0, 0.9);
     }
 
     .armonia-mon {
       color: #ffe600;
+      text-shadow: 0 0 4px #001f80, 0 2px 6px rgba(0, 0, 0, 0.9);
     }
 
     .armonia-ia {
-      color: #0055ff;
-      text-shadow: 0 0 3px #fff275, 0 1px 4px rgba(0, 0, 0, 0.9);
+      color: #0047ff;
+      text-shadow: 0 0 4px #fff275, 0 2px 6px rgba(0, 0, 0, 0.9);
     }
 
     /* Comenzi / Butoane: doar nuanțe de ROȘU aprins cu scris galben luminos */
@@ -834,16 +819,7 @@
   <header>
     <div class="container">
       <div class="topbar">
-        <div class="brand-wrap">
-          <img
-            id="brandEmblemImg"
-            class="brand-emblem"
-            src="generic/Generic.jpg"
-            alt="ARMONIA"
-            onerror="handleGenericError(this);"
-          />
-          <a href="#" class="brand">ARMONIA<span>.LLC</span></a>
-        </div>
+        <a href="#" class="brand">ARMONIA<span>.LLC</span></a>
 
         <div class="nav-actions">
           <div class="lang-switcher" role="group" aria-label="Language selector">
@@ -1038,7 +1014,7 @@
 
     const CONTACT_EMAIL = "acasa@armonia.llc";
 
-    /* Configurare centralizată pentru imaginea generică din folderul `generic/` */
+    /* Configurare imagine generică din folderul `generic/` */
     const GENERIC_CONFIG = {
       parts: {
         ar: "AR",
@@ -1064,6 +1040,7 @@
       }
     }
 
+    /* Configurare muzică: 4 piese MP3 în `muzica/` (`teren-1.mp3` .. `teren-4.mp3`), cu fallback în rădăcină */
     const AUDIO_FILES = [
       "teren-1.mp3",
       "teren-2.mp3",
@@ -1076,7 +1053,7 @@
     let fadeInterval = null;
     const bgAudio = new Audio();
     bgAudio.loop = true;
-    bgAudio.preload = "none";
+    bgAudio.preload = "auto";
 
     function fadeInAudio(audioEl, targetVolume = 0.32, durationMs = 1400) {
       if (fadeInterval) clearInterval(fadeInterval);
@@ -1137,6 +1114,10 @@
 
     document.getElementById("audioToggleBtn").addEventListener("click", () => {
       const t = I18N[currentLang];
+      if (!bgAudio.src) {
+        playNextPropertyTrack();
+        return;
+      }
       if (bgAudio.paused) {
         bgAudio.play()
           .then(() => {
@@ -2386,7 +2367,7 @@
         sendEmail: "通过邮件发送",
         footerRight: [
           "覆盖范围：<strong>瓦特拉多尔内</strong>、<strong>罗马尼亚</strong>、<strong>欧洲</strong>与<strong>迪拜</strong>。",
-          "邮箱：<a href='mailto:acasa@armonia.llc'>acasa@armonia.llc</a>。"
+          "邮箱：<a href='mailto:acasa@armonia.llc'>acasa@armonia.llc</a>."
         ]
       }
     };
